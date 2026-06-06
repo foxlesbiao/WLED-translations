@@ -1,0 +1,60 @@
+{
+  "edit.htm": {
+    "js:edit.htm:106:13ac279e": "上传文件",
+    "js:edit.htm:107:d7d44f0b": "清除",
+    "js:edit.htm:108:7ab456d2": "保存",
+    "js:edit.htm:109:3e318637": "返回控制",
+    "js:edit.htm:116:316361cb": "WLED 文件编辑器",
+    "js:edit.htm:240:5bf50a54": "由 @dedehai 制作",
+    "js:edit.htm:242:4b53c174": "由 @dedehai 制作 | 内存：${info.fs.u} KB / ${info.fs.t} KB",
+    "js:edit.htm:400:087111d9": "无效JSON！请修正。",
+    "js:edit.htm:442:dc20ccf3": "请输入文件名！"
+  },
+  "settings_pininfo.htm": {
+    "js:settings_pininfo.htm:42:f84ade24": "加载引脚信息时出错"
+  },
+  "settings_wifi.htm": {
+    "js:settings_wifi.htm:16:16380ec4": "扫描中...",
+    "js:settings_wifi.htm:81:15feb6b3": "其他网络...",
+    "js:settings_wifi.htm:90:77f25a22": "扫描"
+  },
+  "settings_um.htm": {
+    "js:settings_um.htm:53:098d98aa": "未安装用户模块。"
+  },
+  "settings_2D.htm": {
+    "js:settings_2D.htm:240:9833976c": "矩阵尺寸 (宽*高=LED数)："
+  },
+  "settings_leds.htm": {
+    "js:settings_leds.htm:106:8ed1c671": "抱歉，引脚 ${JSON.stringify(d.ro_gpio)} 仅支持输入。",
+    "js:settings_leds.htm:119:2659be93": "引脚冲突：${LC.name} 与 ${nList[j].name}！",
+    "js:settings_leds.htm:139:ddf259ef": "无效的总线配置",
+    "js:settings_leds.htm:147:d9c0df1b": "HUB75 错误：面板数 ≠ 行×列",
+    "js:settings_leds.htm:148:315a9b99": "HUB75 错误：高度 >= 64，仅允许单面板",
+    "js:settings_leds.htm:150:26a7ab01": "HUB75 更改需要重启",
+    "js:settings_leds.htm:306:a0b9c645": "<br>面板数量：",
+    "js:settings_leds.htm:307:0fbf6431": "行 x 列：",
+    "js:settings_leds.htm:475:c71afabe": "已用硬件通道：RMT ${usage.rmtUsed}/${maxRMT}, I2S ${usage.i2sUsed}/${maxI2S}",
+    "js:settings_leds.htm:751:02258034": "请先选择 JSON 文件！",
+    "js:settings_leds.htm:501:complex": "80% 的最大 LED 内存",
+    "js:settings_leds.htm:501:complex2": "警告：使用超过"
+  },
+  "settings_time.htm": {
+    "js:settings_time.htm:89:bc9d682e": "<thead><tr><th>启用</th><th>类型</th><th>时</th><th>分</th><th></th></tr></thead>"
+  },
+  "settings_ui.htm": {
+    "js:settings_ui.htm:125:fec84dc1": "&#9888; 设置JSON解析失败。(",
+    "js:settings_ui.htm:146:3cd0309a": "&#9888; 设置JSON保存失败。("
+  },
+  "update.htm": {
+    "js:update.htm:9:89728d5f": "回退!",
+    "js:update.htm:55:4cdfbc6d": "当前引导加载程序 SHA256：\\n",
+    "js:update.htm:62:6385f2b5": "未知",
+    "js:update.htm:63:f922acff": "未知",
+    "js:update.htm:81:c6663660": "此构建没有可用的发布仓库。",
+    "js:update.htm:85:d1becd1a": "正在检查 GitHub 最新版本...",
+    "js:update.htm:94:3e5b508d": "未找到固件 (*${assetSuffix})。可用版本: ${available}",
+    "js:update.htm:98:a0f84d1f": "正在下载 ${asset.name} (${Math.round(asset.size/1024)} KB)...",
+    "js:update.htm:107:b23eb9ac": "已下载 ${asset.name}。正在上传到设备...",
+    "js:update.htm:111:7b96534d": "自动更新失败："
+  }
+}

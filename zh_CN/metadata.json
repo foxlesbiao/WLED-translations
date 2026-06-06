@@ -1,0 +1,13 @@
+{
+  "locale": "zh_CN",
+  "language": "简体中文",
+  "version": "1.0.0",
+  "coverage": {
+    "layer1_html": "429/474",
+    "layer2_js": "40/474",
+    "layer3_effects": "216/216",
+    "layer4_palettes": "72/72"
+  },
+  "maintainer": "foxlesbiao",
+  "last_updated": "2026-06-06"
+}

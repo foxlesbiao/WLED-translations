@@ -1,0 +1,67 @@
+{
+  "edit.htm": {
+    "js:edit.htm:77:ef93d8c8": "<img src=",
+    "js:edit.htm:106:13ac279e": "Upload File",
+    "js:edit.htm:107:d7d44f0b": "Clear",
+    "js:edit.htm:108:7ab456d2": "Save",
+    "js:edit.htm:109:3e318637": "Back to the controls",
+    "js:edit.htm:116:316361cb": "WLED File Editor",
+    "js:edit.htm:240:5bf50a54": "by @dedehai",
+    "js:edit.htm:242:4b53c174": "by @dedehai | Memory: ${info.fs.u} KB / ${info.fs.t} KB",
+    "js:edit.htm:400:087111d9": "Invalid JSON! Please fix.",
+    "js:edit.htm:442:dc20ccf3": "Please enter a filename!"
+  },
+  "settings_pininfo.htm": {
+    "js:settings_pininfo.htm:42:f84ade24": "Error loading pin info"
+  },
+  "settings_wifi.htm": {
+    "js:settings_wifi.htm:16:16380ec4": "Scanning...",
+    "js:settings_wifi.htm:69:86273a5d": "${networks[i].ssid} (${networks[i].rssi} dBm)",
+    "js:settings_wifi.htm:81:15feb6b3": "Other network...",
+    "js:settings_wifi.htm:90:77f25a22": "Scan"
+  },
+  "settings_um.htm": {
+    "js:settings_um.htm:53:098d98aa": "No Usermods installed."
+  },
+  "settings_2D.htm": {
+    "js:settings_2D.htm:240:9833976c": "Matrix Dimensions (W*H=LC):"
+  },
+  "settings_leds.htm": {
+    "js:settings_leds.htm:106:8ed1c671": "Sorry, pins ${JSON.stringify(d.ro_gpio)} are input only.",
+    "js:settings_leds.htm:119:2659be93": "Pin conflict between ${LC.name}/${nList[j].name}!",
+    "js:settings_leds.htm:139:ddf259ef": "Invalid Bus-config",
+    "js:settings_leds.htm:147:d9c0df1b": "HUB75 error: panels≠rows×cols",
+    "js:settings_leds.htm:148:315a9b99": "HUB75 error: height >= 64, only single panel allowed",
+    "js:settings_leds.htm:150:26a7ab01": "HUB75 changes require a reboot",
+    "js:settings_leds.htm:306:a0b9c645": "<br>No. of Panels:",
+    "js:settings_leds.htm:307:0fbf6431": "rows x cols:",
+    "js:settings_leds.htm:475:c71afabe": "Hardware channels used: RMT ${usage.rmtUsed}/${maxRMT}, I2S ${usage.i2sUsed}/${maxI2S}",
+    "js:settings_leds.htm:751:02258034": "Please select a JSON file first!",
+    "js:settings_leds.htm:501:complex": "80% of max LED memory",
+    "js:settings_leds.htm:501:complex2": "WARNING: using over"
+  },
+  "settings_time.htm": {
+    "js:settings_time.htm:89:bc9d682e": "<thead><tr><th>En.</th><th>Type</th><th>Hour</th><th>Minute</th><th></th></tr></thead>"
+  },
+  "settings_dmx.htm": {
+    "js:settings_dmx.htm:14:54aa4514": "<span id=CH"
+  },
+  "settings_ui.htm": {
+    "js:settings_ui.htm:125:fec84dc1": "&#9888; Settings JSON parsing failed. (",
+    "js:settings_ui.htm:146:3cd0309a": "&#9888; Settings JSON saving failed. ("
+  },
+  "update.htm": {
+    "js:update.htm:9:89728d5f": "Revert!",
+    "js:update.htm:21:8bbb50c5": "${data.brand} ${data.ver} (${data.vid})",
+    "js:update.htm:40:f270c08d": "<a href=",
+    "js:update.htm:55:4cdfbc6d": "Current bootloader SHA256: \\n",
+    "js:update.htm:62:6385f2b5": "Unknown",
+    "js:update.htm:63:f922acff": "Unknown",
+    "js:update.htm:81:c6663660": "No release repository available for this build.",
+    "js:update.htm:85:d1becd1a": "Checking GitHub for latest release...",
+    "js:update.htm:94:3e5b508d": "Firmware not found (*${assetSuffix}). Available: ${available}",
+    "js:update.htm:98:a0f84d1f": "Downloading ${asset.name} (${Math.round(asset.size/1024)} KB)...",
+    "js:update.htm:107:b23eb9ac": "Downloaded ${asset.name}. Uploading to device...",
+    "js:update.htm:111:7b96534d": "Auto-update failed:"
+  }
+}
