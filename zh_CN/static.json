@@ -1,465 +1,3794 @@
 {
-  "welcome.htm": {
-    "html:html > head > title:text": "欢迎！",
-    "html:html > body > div:text": "在此连接您的本地 WiFi！",
-    "html:html > body > div > h1:text": "欢迎使用 WLED！",
-    "html:html > body > div > h3:text": "一款多功能 LED 控制工具",
-    "html:html > body > div > h4:text": "访问 wled.me 了解更多信息",
-    "html:html > body > div > b:text": "后续步骤：",
-    "html:html > body > div > button:nth-of-type(1):text": "WiFi 设置",
-    "html:html > body > div > i:text": "只是想在 AP 模式下试试？",
-    "html:html > body > div > button:nth-of-type(2):text": "进入控制界面！"
+  "html:404.htm:98202856": {
+    "en": "Not found",
+    "file": "404.htm",
+    "path": "html > head > title",
+    "type": "html_text",
+    "translation": ""
   },
-  "404.htm": {
-    "html:html > body > h1:text": "404 未找到",
-    "html:html > body > b:text": "Akemi 不知道你要去哪里...",
-    "html:html > body > button:text": "返回控制界面"
+  "html:404.htm:83e2ff50": {
+    "en": "404 Not Found",
+    "file": "404.htm",
+    "path": "html > body > h1",
+    "type": "html_text",
+    "translation": "404 未找到"
   },
-  "index.htm": {
-    "html:div#cv:text": "正在加载 WLED 界面...",
-    "html:html > body > noscript > div:text": "抱歉，WLED 界面需要 JavaScript！",
-    "html:button#buttonPower > p:text": "电源",
-    "html:button#buttonNl > p:text": "定时",
-    "html:button#buttonSync > p:text": "同步",
-    "html:button#buttonSr > p:text": "预览",
-    "html:button#buttonI > p:text": "信息",
-    "html:button#buttonNodes > p:text": "节点",
-    "html:div#top > div > div:nth-of-type(1) > button:nth-of-type(7) > p:text": "配置",
-    "html:button#buttonPcm > p:text": "PC 模式",
-    "html:div#briwrap > p:text": "亮度",
-    "html:div#hwrap > div:title": "色相",
-    "html:div#swrap > div:title": "饱和度",
-    "html:div#vwrap > div:title": "明度/亮度",
-    "html:div#kwrap > div:title": "色温",
-    "html:div#rwrap > div:title": "红色通道",
-    "html:div#gwrap > div:title": "绿色通道",
-    "html:div#bwrap > div:title": "蓝色通道",
-    "html:div#whibri:title": "白色通道",
-    "html:div#wbal > div:title": "白平衡",
-    "html:div#qcs-w > div:nth-of-type(11):title": "随机",
-    "html:button#csl0:title": "选择槽位",
-    "html:button#csl1:title": "选择槽位",
-    "html:button#csl2:title": "选择槽位",
-    "html:input#hexc:title": "十六进制 RGB",
-    "html:div#btns > div:nth-of-type(1) > button:title": "文件编辑器",
-    "html:div#btns > div:nth-of-type(1) > div:text": "文件",
-    "html:div#btns > div:nth-of-type(2) > button:title": "PixelForge",
-    "html:div#btns > div:nth-of-type(2) > div:text": "PixelForge",
-    "html:div#btns > div:nth-of-type(3) > button:title": "自定义调色板",
-    "html:div#btns > div:nth-of-type(3) > div:text": "调色板",
-    "html:p#pall:text": "调色板",
-    "html:div#palw > div:nth-of-type(1) > input:placeholder": "搜索",
-    "html:div#pallist > div > label > div > span:text": "加载中...",
-    "html:p#modeLabel:text": "特效模式",
-    "html:div#fxFind > input:placeholder": "搜索",
-    "html:label#filterPal:title": "使用调色板",
-    "html:label#filter0D:title": "单像素",
-    "html:label#filter1D:title": "1D",
-    "html:label#filter2D:title": "2D",
-    "html:label#filterVol:title": "音量",
-    "html:label#filterFreq:title": "频率",
-    "html:div#fxlist > div > label > div > span:text": "加载中...",
-    "html:div#slider0 > i:title": "冻结",
-    "html:div#slider0 > div:title": "特效速度",
-    "html:div#slider1 > i:title": "切换标签",
-    "html:div#slider1 > div:title": "特效强度",
-    "html:div#slider2 > div:title": "自定义 1",
-    "html:div#slider3 > div:title": "自定义 2",
-    "html:div#slider4 > div:title": "自定义 3",
-    "html:label#opt0:title": "选项 1",
-    "html:label#opt1:title": "选项 2",
-    "html:label#opt2:title": "选项 3",
-    "html:p#segLabel:text": "段",
-    "html:div#segcont:text": "加载中...",
-    "html:button#rsbtn:text": "重置段",
-    "html:div#Segments > p:nth-of-type(2):text": "过渡时间： s",
-    "html:input#tt:value": "0.7",
-    "html:select#bs > option:nth-of-type(1):text": "淡入淡出",
-    "html:select#bs > option:nth-of-type(2):text": "仙尘",
-    "html:select#bs > option:nth-of-type(3):text": "向右滑动",
-    "html:select#bs > option:nth-of-type(4):text": "向左滑动",
-    "html:select#bs > option:nth-of-type(5):text": "向右推移",
-    "html:select#bs > option:nth-of-type(6):text": "向左推移",
-    "html:select#bs > option:nth-of-type(7):text": "从外向内",
-    "html:select#bs > option:nth-of-type(8):text": "从内向外",
-    "html:select#bs > option:nth-of-type(9):text": "向上滑动",
-    "html:select#bs > option:nth-of-type(10):text": "向下滑动",
-    "html:select#bs > option:nth-of-type(11):text": "水平展开",
-    "html:select#bs > option:nth-of-type(12):text": "垂直展开",
-    "html:select#bs > option:nth-of-type(13):text": "向上推移",
-    "html:select#bs > option:nth-of-type(14):text": "向下推移",
-    "html:select#bs > option:nth-of-type(15):text": "左上滑动",
-    "html:select#bs > option:nth-of-type(16):text": "右上滑动",
-    "html:select#bs > option:nth-of-type(17):text": "右下滑动",
-    "html:select#bs > option:nth-of-type(18):text": "左下滑动",
-    "html:select#bs > option:nth-of-type(19):text": "向外扩散",
-    "html:select#bs > option:nth-of-type(20):text": "向内收缩",
-    "html:div#Presets > p:text": "预设",
-    "html:div#psFind > input:placeholder": "搜索",
-    "html:div#pcont > span:text": "加载中...",
-    "html:div#bot > button:nth-of-type(1) > p:text": "颜色",
-    "html:div#bot > button:nth-of-type(2) > p:text": "特效",
-    "html:div#bot > button:nth-of-type(3) > p:text": "段",
-    "html:div#bot > button:nth-of-type(4) > p:text": "预设",
-    "html:div#kv:text": "加载中...",
-    "html:div#info > div:nth-of-type(3) > button:nth-of-type(1):text": "刷新",
-    "html:div#info > div:nth-of-type(3) > button:nth-of-type(2):text": "实例列表",
-    "html:button#updBt:text": "更新 WLED",
-    "html:button#resetbtn:text": "重启 WLED",
-    "html:div#info > span:text": "由  和  精心打造，以及",
-    "html:div#info > span > a:nth-of-type(1):text": "Aircoookie",
-    "html:div#info > span > a:nth-of-type(2):text": "WLED 社区",
-    "html:div#ndlt:text": "WLED 实例",
-    "html:div#kn:text": "加载中...",
-    "html:div#nodes > div:nth-of-type(3) > button:text": "刷新",
-    "html:div#klv2D:text": "加载中...",
-    "html:div#rover:text": "要使用内置特效，请使用下方的覆盖按钮。\n\t按左上角的星标可返回实时模式。",
-    "html:div#rover > button:nth-of-type(1):text": "覆盖一次",
-    "html:div#rover > button:nth-of-type(2):text": "覆盖直到重启",
-    "html:div#rover > span:text": "为获得最佳性能，建议在不使用时关闭流媒体源。"
+  "html:404.htm:902452e8": {
+    "en": "Akemi does not know where you are headed...",
+    "file": "404.htm",
+    "path": "html > body > b",
+    "type": "html_text",
+    "translation": "Akemi 不知道你要去哪里..."
   },
-  "usermod.htm": {
-    "html:html > body:text": "未设置用户模块自定义网页。"
+  "html:404.htm:295dcff1": {
+    "en": "Back to controls",
+    "file": "404.htm",
+    "path": "html > body > button",
+    "type": "html_text",
+    "translation": "返回控制界面"
   },
-  "settings_pininfo.htm": {
-    "html:html > body > h2:text": "引脚信息",
-    "html:html > body > button:nth-of-type(1):text": "返回",
-    "html:div#pins:text": "加载中..."
+  "html:dmxmap.htm:4f135460": {
+    "en": "DMX Map",
+    "file": "dmxmap.htm",
+    "path": "html > head > title",
+    "type": "html_text",
+    "translation": ""
   },
-  "settings.htm": {
-    "html:button#b:text": "返回",
-    "html:html > body > button:nth-of-type(2):text": "WiFi 和网络",
-    "html:html > body > button:nth-of-type(3):text": "LED 和硬件",
-    "html:html > body > button:nth-of-type(4):text": "引脚信息",
-    "html:button#2dbtn:text": "2D 配置",
-    "html:html > body > button:nth-of-type(6):text": "用户界面",
-    "html:button#dmxbtn:text": "DMX 输出",
-    "html:html > body > button:nth-of-type(8):text": "同步接口",
-    "html:html > body > button:nth-of-type(9):text": "时间和宏",
-    "html:html > body > button:nth-of-type(10):text": "用户模块",
-    "html:html > body > button:nth-of-type(11):text": "安全和更新"
+  "html:dmxmap.htm:54a013ba": {
+    "en": "...",
+    "file": "dmxmap.htm",
+    "path": "div#map",
+    "type": "html_text",
+    "translation": ""
   },
-  "settings_wifi.htm": {
-    "html:form#form_s > div:nth-of-type(1) > button:nth-of-type(1):text": "返回",
-    "html:form#form_s > div:nth-of-type(1) > button:nth-of-type(2):text": "保存并连接",
-    "html:form#form_s > h2:text": "WiFi 和网络设置",
-    "html:form#form_s > button:nth-of-type(1):text": "返回",
-    "html:form#form_s > button:nth-of-type(2):text": "保存并连接",
-    "html:form#form_s > div:nth-of-type(4):text": "DNS 服务器地址:\n...\n\n\t\tmDNS 地址（留空则不启用 mDNS）:\n\t\thttp://  .local\n\t\t客户端 IP:",
-    "html:form#form_s > div:nth-of-type(4) > h3:text": "DNS 和 mDNS",
-    "html:form#form_s > div:nth-of-type(5):text": "AP SSID（留空则不启用 AP）: \n\t\t隐藏 AP 名称: \n\t\tAP 密码（留空则开放）: \n\t\t接入点 WiFi 信道: \n\t\tAP 开启方式:\n\t\t\n\t\tAP IP:",
-    "html:form#form_s > div:nth-of-type(5) > h3:text": "配置接入点",
-    "html:form#form_s > div:nth-of-type(5) > select > option:nth-of-type(1):text": "启动后无连接时",
-    "html:form#form_s > div:nth-of-type(5) > select > option:nth-of-type(2):text": "断开连接时",
-    "html:form#form_s > div:nth-of-type(5) > select > option:nth-of-type(3):text": "始终",
-    "html:form#form_s > div:nth-of-type(5) > select > option:nth-of-type(4):text": "从不（不推荐）",
-    "html:form#form_s > div:nth-of-type(5) > select > option:nth-of-type(5):text": "临时（启动后无连接时）",
-    "html:form#form_s > div:nth-of-type(6):text": "强制 802.11g 模式（仅 ESP8266）: \n\t\t禁用 WiFi 休眠:",
-    "html:form#form_s > div:nth-of-type(6) > h3:text": "WiFi 功率",
-    "html:form#form_s > div:nth-of-type(7) > h3:text": "ESP-NOW 无线",
-    "html:form#form_s > div:nth-of-type(5) > span:text": "未激活",
-    "html:form#form_s > div:nth-of-type(2) > h3:text": "无线网络",
-    "html:div#NoESPNOW > i:text": "此固件构建不包含 ESP-NOW 支持。",
-    "html:div#ESPNOW:text": "启用 ESP-NOW:",
-    "html:div#ESPNOW > i:text": "通过 ESP-NOW 监听事件\n\t\t\t\t\t如果不使用遥控器或 ESP-NOW 同步，请保持禁用，否则会增加功耗。",
-    "html:form#form_s > div:nth-of-type(6) > i:text": "禁用 WiFi 休眠会增加功耗\n\t\t但有助于解决连接问题和同步。",
-    "html:button#scan:text": "扫描",
-    "html:div#ethd > h3:text": "以太网类型",
-    "html:div#ethd > select > option:nth-of-type(2):text": "IoTorero/ESP32Deux/RGB2Go",
-    "html:div#ethd > select > option:nth-of-type(3):text": "ABC! WLED V43 及兼容型号",
-    "html:div#ethd > select > option:nth-of-type(4):text": "ESP32-POE",
-    "html:div#ethd > select > option:nth-of-type(5):text": "ESP32-POE-WROVER",
-    "html:div#ethd > select > option:nth-of-type(6):text": "KIT-VE",
-    "html:div#ethd > select > option:nth-of-type(7):text": "LILYGO T-POE Pro",
-    "html:div#ethd > select > option:nth-of-type(8):text": "QuinLED Uno/Quad",
-    "html:div#ethd > select > option:nth-of-type(9):text": "QuinLED Octa 及 T-ETH-POE",
-    "html:div#ethd > select > option:nth-of-type(10):text": "QuinLED v4 Uno/Quad",
-    "html:div#ethd > select > option:nth-of-type(11):text": "QuinLED v4 Octa",
-    "html:div#ethd > select > option:nth-of-type(12):text": "Serg74-ETH32",
-    "html:div#ethd > select > option:nth-of-type(13):text": "TwilightLord-ESP32",
-    "html:div#ethd > select > option:nth-of-type(14):text": "WESP32",
-    "html:div#ethd > select > option:nth-of-type(15):text": "WT32-ETH01",
-    "html:div#ethd > select > option:nth-of-type(16):text": "Gledopto",
-    "html:form#form_s > div:nth-of-type(4) > span:text": "未连接",
-    "html:form#form_s > div:nth-of-type(5) > input:nth-of-type(3):title": "为空或至少8个字符",
-    "html:div#tx:text": "最大发射功率:",
-    "html:div#tx > select > option:nth-of-type(1):text": "19.5 dBm",
-    "html:div#tx > select > option:nth-of-type(2):text": "19 dBm",
-    "html:div#tx > select > option:nth-of-type(3):text": "18.5 dBm",
-    "html:div#tx > select > option:nth-of-type(4):text": "17 dBm",
-    "html:div#tx > select > option:nth-of-type(5):text": "15 dBm",
-    "html:div#tx > select > option:nth-of-type(6):text": "13 dBm",
-    "html:div#tx > select > option:nth-of-type(7):text": "11 dBm",
-    "html:div#tx > select > option:nth-of-type(8):text": "8.5 dBm",
-    "html:div#tx > select > option:nth-of-type(9):text": "7 dBm",
-    "html:div#tx > select > option:nth-of-type(10):text": "5 dBm",
-    "html:div#tx > select > option:nth-of-type(11):text": "2 dBm",
-    "html:div#tx > i:text": "警告：修改发射功率可能导致设备无法访问。",
-    "html:div#rlc:text": "最后发现的设备: \n\n\t\t\t\t已链接 MAC（最多 10 个）:"
+  "html:edit.htm:a4097716": {
+    "en": "WLED File Editor",
+    "file": "edit.htm",
+    "path": "html > head > title",
+    "type": "html_text",
+    "translation": ""
   },
-  "settings_um.htm": {
-    "html:form#form_s > div:nth-of-type(2):text": "SDA:\n\t\t\tSCL:\n\n\n\t\t\tMOSI:\n\t\t\tMISO:\n\t\t\tSCLK:\n\n\t\t\t保存后重启?",
-    "html:span#lssuc:text": "✔ 配置已保存！",
-    "html:span#lserr:text": "⚠ 无法加载配置。",
-    "html:form#form_s > div:nth-of-type(2) > b:nth-of-type(1):text": "IC GPIO (硬件)",
-    "html:form#form_s > div:nth-of-type(2) > input:nth-of-type(1):placeholder": "SDA",
-    "html:form#form_s > div:nth-of-type(2) > input:nth-of-type(2):placeholder": "SCL",
-    "html:form#form_s > div:nth-of-type(2) > b:nth-of-type(2):text": "SPI GPIO (硬件)",
-    "html:form#form_s > div:nth-of-type(2) > i:nth-of-type(1):text": "仅在 ESP32 上可更改",
-    "html:form#form_s > div:nth-of-type(2) > input:nth-of-type(3):placeholder": "MOSI",
-    "html:form#form_s > div:nth-of-type(2) > input:nth-of-type(4):placeholder": "MISO",
-    "html:form#form_s > div:nth-of-type(2) > input:nth-of-type(5):placeholder": "SCLK",
-    "html:form#form_s > div:nth-of-type(2) > i:nth-of-type(2):text": "更改需要重启！",
-    "html:div#um:text": "加载设置中..."
+  "html:index.htm:9e302d27": {
+    "en": "WLED",
+    "file": "index.htm",
+    "path": "html > head > title",
+    "type": "html_text",
+    "translation": ""
   },
-  "settings_2D.htm": {
-    "html:select#somp > option:nth-of-type(1):text": "1D 灯带",
-    "html:select#somp > option:nth-of-type(2):text": "2D 矩阵",
-    "html:div#mpdiv > div:nth-of-type(1) > h3:text": "矩阵生成器",
-    "html:div#mxGen:text": "面板尺寸 (宽x高):  x \n\t\t\t水平面板数: \n\t\t\t垂直面板数: \n\t\t\t第1个面板: \n\t\t\t方向: \n\t\t\t蛇形排列:",
-    "html:div#mxGen > sup:text": "第",
-    "html:div#mxGen > select:nth-of-type(1) > option:nth-of-type(1):text": "底部",
-    "html:div#mxGen > select:nth-of-type(1) > option:nth-of-type(2):text": "底部",
-    "html:div#mxGen > select:nth-of-type(2) > option:nth-of-type(1):text": "右侧",
-    "html:div#mxGen > select:nth-of-type(2) > option:nth-of-type(2):text": "右侧",
-    "html:div#mxGen > select:nth-of-type(3) > option:nth-of-type(1):text": "垂直",
-    "html:div#mxGen > select:nth-of-type(3) > option:nth-of-type(2):text": "垂直",
-    "html:div#mxGen > i:text": "点击“生成”将创建 LED 面板布局，预先排列矩阵。上方的值会影响最终布局。\n\t\t\t\t警告：",
-    "html:div#mxGen > i > i:text": "不会",
-    "html:div#mxGen > button:text": "生成",
-    "html:div#mpdiv > div:nth-of-type(2):text": "面板数量：",
-    "html:div#mpdiv > div:nth-of-type(2) > h3:text": "面板设置",
-    "html:div#mpdiv > div:nth-of-type(2) > i:text": "矩阵由 1 个或多个物理 LED 面板组成。\n\t\t每个面板可以有不同的尺寸和/或不同的 LED 方向。",
-    "html:div#mpdiv > div:nth-of-type(3) > h3:text": "LED 面板布局",
-    "html:div#mpdiv > div:nth-of-type(5) > i:text": "注意：间隙文件是一个包含数组的文件，数组元素数量等于矩阵大小。\n\t\t\t值为 -1 表示该位置没有 LED。",
-    "html:div#mpdiv > div:nth-of-type(5) > i > b:text": ".json"
+  "html:index.htm:79be34a7": {
+    "en": "Loading WLED UI...",
+    "file": "index.htm",
+    "path": "div#cv",
+    "type": "html_text",
+    "translation": "正在加载 WLED 界面..."
   },
-  "settings_leds.htm": {
-    "html:div#json:text": "JSON 文件：",
-    "html:div#json > button:text": "上传",
-    "html:div#abl:text": "最大电源电流： mA",
-    "html:div#abl > i:text": "自动限制亮度以保持在限制范围内。\n\t\t\t\t如果直接从 ESP 5V 引脚供电，保持在 <1A 以下！\n\t\t\t\t使用多个输出时建议使用单输出限制器。\n\t\t\t\t模拟（PWM）和虚拟 LED 不能使用自动亮度限制。",
-    "html:div#psuMA:text": "电源最大电流：  mA",
-    "html:div#ppldis > i:text": "请确保为每个 LED 输出输入正确的值。\n\t\t\t\t如果使用多个输出但只有一个电源，请将电流值合理分配到各输出。",
-    "html:div#ampwarning:text": "⚠ 您的电源提供较大电流。\n\t\t\t\t为了提高安全性，\n\t\t\t\t请使用粗电缆、\n\t\t\t\t多路输出和保险丝。",
-    "html:div#mLC > h4:text": "LED 输出：",
-    "html:div#ledwarning:text": "⚠ 您可能会遇到稳定性或延迟问题。\n\t\t\t少于  个 LED 可获得最佳体验！",
-    "html:span#wreason:text": "每个输出最多 800 个 LED",
-    "html:div#color_order_mapping:text": "颜色顺序覆盖：",
-    "html:form#form_s > div:nth-of-type(3) > input:nth-of-type(3):placeholder": "2.2",
-    "html:div#wc:text": "全局覆盖自动计算白色通道：\n\t\t\t\n\n\t\t\t从 RGB 计算 CCT：\n\t\t\t使用的 CCT IC（Athom 15W）：\n\t\t\tCCT 混合",
-    "html:div#wc > select > option:nth-of-type(1):text": "精确",
-    "html:div#wc > select > option:nth-of-type(3):text": "最大",
-    "html:div#wc > select > option:nth-of-type(4):text": "精确",
-    "html:div#wc > select > option:nth-of-type(5):text": "双路",
-    "html:div#wc > select > option:nth-of-type(6):text": "最大",
-    "html:div#wc > small:text": "正值：叠加混合，负值：排他混合",
-    "html:div#wc > i:text": "使用双线（反极性）CCT 灯带时设为 0",
-    "html:form#form_s > div:nth-of-type(5) > select > option:nth-of-type(6):text": "JSON 遥控",
-    "html:form#form_s > div:nth-of-type(5) > select > option:nth-of-type(7):text": "6键黑色遥控器",
-    "html:form#form_s > div:nth-of-type(5) > select > option:nth-of-type(8):text": "9键红色遥控器",
-    "html:form#form_s > div:nth-of-type(5) > select > option:nth-of-type(9):text": "JSON 遥控器",
-    "html:form#form_s > h2:nth-of-type(3):text": "常规设置",
-    "html:form#form_s > div:nth-of-type(7) > i:text": "（如果使用启动预设点亮 LED，请禁用此项）",
-    "html:form#form_s > div:nth-of-type(9):text": "在  中使用谐波颜色：\n 周期时间：  秒",
-    "html:form#form_s > div:nth-of-type(9) > i:nth-of-type(1):text": "随机调色板",
-    "html:form#form_s > div:nth-of-type(9) > i:nth-of-type(2):text": "随机调色板",
-    "html:form#form_s > div:nth-of-type(10):text": "默认时长：  分钟\n\t\t默认目标亮度：\n\t\t模式：",
-    "html:form#form_s > div:nth-of-type(10) > h3:text": "定时灯光",
-    "html:form#form_s > div:nth-of-type(10) > select > option:nth-of-type(1):text": "日出",
-    "html:form#form_s > div:nth-of-type(10) > select > option:nth-of-type(2):text": "淡入淡出",
-    "html:form#form_s > div:nth-of-type(10) > select > option:nth-of-type(3):text": "渐变颜色",
-    "html:form#form_s > div:nth-of-type(10) > select > option:nth-of-type(4):text": "日出",
-    "html:form#form_s > div:nth-of-type(11):text": "调色板循环：\n\t\t\n\t\t目标刷新率：  FPS",
-    "html:form#form_s > div:nth-of-type(11) > select > option:nth-of-type(1):text": "无（不推荐）",
-    "html:form#form_s > div:nth-of-type(11) > select > option:nth-of-type(2):text": "线性（始终循环）",
-    "html:form#form_s > div:nth-of-type(11) > select > option:nth-of-type(3):text": "线性（从不循环）",
-    "html:form#form_s > div:nth-of-type(11) > select > option:nth-of-type(4):text": "无（不推荐）",
-    "html:div#fpsNone:text": "⚠ 无限制 FPS 模式为实验性功能 ⚠",
-    "html:div#fpsHigh:text": "⚠ 高 FPS 模式为实验性功能。",
-    "html:div#fpsWarn:text": "请先  WLED 配置和预设！",
-    "html:div#fpsWarn > a:text": "备份",
-    "html:div#cfg:text": "配置模板：",
-    "html:div#cfg > button:text": "返回"
+  "html:index.htm:e1bab3f5": {
+    "en": "Sorry, WLED UI needs JavaScript!",
+    "file": "index.htm",
+    "path": "html > body > noscript > div.overlay",
+    "type": "html_text",
+    "translation": ""
   },
-  "settings_sync.htm": {
-    "html:form#form_s:text": "为获得最佳效果，一次只使用其中一个服务。\n（或者，将第二个 ESP 连接到它们并使用 UDP 同步）",
-    "html:form#form_s > div:nth-of-type(7):text": "启用实例列表: \n使此实例可被发现:",
-    "html:form#form_s > div:nth-of-type(8):text": "接收 UDP 实时数据: \n仅使用主段: \n遵循 LED 映射: \n\n类型:\n\n\n组播: \n起始 Universe: \n 查看 !\n跳过乱序数据包: \nDMX 起始地址: \nDMX 段间距: \nE1.31 端口优先级: \nDMX 模式:\n\n\n超时:  ms\n强制最大亮度: \n禁用实时伽马校正: \n实时 LED 偏移:",
-    "html:form#form_s > div:nth-of-type(8) > h3:text": "实时",
-    "html:form#form_s > div:nth-of-type(9) > h3:text": "Alexa 语音助手",
-    "html:form#form_s > div:nth-of-type(11) > h3:text": "MQTT",
-    "html:form#form_s > div:nth-of-type(4) > table > tr:nth-of-type(2) > td:nth-of-type(1):text": "发送:",
-    "html:form#form_s > div:nth-of-type(4) > table > tr:nth-of-type(3) > td:nth-of-type(1):text": "接收:",
-    "html:form#form_s > div:nth-of-type(5) > nowrap:nth-of-type(1):text": "亮度,",
-    "html:form#form_s > div:nth-of-type(5) > nowrap:nth-of-type(2):text": "颜色,",
-    "html:form#form_s > div:nth-of-type(5) > nowrap:nth-of-type(3):text": "效果,",
-    "html:form#form_s > div:nth-of-type(5) > nowrap:nth-of-type(4):text": "和 调色板",
-    "html:form#form_s > div:nth-of-type(8) > h4:text": "网络 DMX 输入",
-    "html:form#form_s > div:nth-of-type(8) > select:nth-of-type(1) > option:nth-of-type(1):text": "E1.31 (sACN)",
-    "html:form#form_s > div:nth-of-type(8) > select:nth-of-type(1) > option:nth-of-type(2):text": "Art-Net",
-    "html:form#form_s > div:nth-of-type(8) > select:nth-of-type(1) > option:nth-of-type(3):text": "自定义端口",
-    "html:div#xp:text": "端口:",
-    "html:form#form_s > div:nth-of-type(8) > i:text": "需要重启。",
-    "html:form#form_s > div:nth-of-type(8) > a:nth-of-type(1):text": "LedFx",
-    "html:form#form_s > div:nth-of-type(8) > select:nth-of-type(2) > option:nth-of-type(1):text": "精确",
-    "html:form#form_s > div:nth-of-type(8) > select:nth-of-type(2) > option:nth-of-type(2):text": "单 RGB",
-    "html:form#form_s > div:nth-of-type(8) > select:nth-of-type(2) > option:nth-of-type(3):text": "单 DRGB",
-    "html:form#form_s > div:nth-of-type(8) > select:nth-of-type(2) > option:nth-of-type(4):text": "效果",
-    "html:form#form_s > div:nth-of-type(8) > select:nth-of-type(2) > option:nth-of-type(5):text": "效果 + 白",
-    "html:form#form_s > div:nth-of-type(8) > select:nth-of-type(2) > option:nth-of-type(6):text": "效果段",
-    "html:form#form_s > div:nth-of-type(8) > select:nth-of-type(2) > option:nth-of-type(7):text": "效果段 + 白",
-    "html:form#form_s > div:nth-of-type(8) > select:nth-of-type(2) > option:nth-of-type(8):text": "多 RGB",
-    "html:form#form_s > div:nth-of-type(8) > select:nth-of-type(2) > option:nth-of-type(9):text": "调光 + 多 RGB",
-    "html:form#form_s > div:nth-of-type(8) > select:nth-of-type(2) > option:nth-of-type(10):text": "多 RGBW",
-    "html:form#form_s > div:nth-of-type(8) > select:nth-of-type(2) > option:nth-of-type(11):text": "预设",
-    "html:form#form_s > div:nth-of-type(8) > a:nth-of-type(2):text": "E1.31 信息",
-    "html:div#dmxInput:text": "DMX RX 引脚: RO",
-    "html:div#dmxInput > h4:text": "有线 DMX 输入",
-    "html:div#dmxInput > br:nth-of-type(2):text": "DMX TX 引脚: DI",
-    "html:div#dmxInput > br:nth-of-type(2) > br:text": "DMX 使能引脚: RE+DE",
-    "html:div#dmxInput > br:nth-of-type(2) > br > br:text": "DMX 端口:",
-    "html:div#dmxInput > br:nth-of-type(2) > br > br > br > i:text": "需要重启才能生效。",
-    "html:div#dmxInputOff > i:text": "此固件构建不包含 DMX 输入支持。",
-    "html:div#dmxOnOffOutput > i:text": "此固件构建不包含 DMX 输出支持。",
-    "html:div#NoAlexa > i:text": "此固件构建不包含 Alexa 支持。",
-    "html:div#Alexa:text": "模拟 Alexa 设备: \nAlexa 调用名称: \n同时模拟设备以调用前  个预设",
-    "html:form#form_s > div:nth-of-type(10) > b:text": "MQTT 和 Hue 同步会连接到外部主机!\n这可能会影响 WLED 的响应速度。",
-    "html:div#NoMQTT > i:text": "此固件构建不包含 MQTT 支持。",
-    "html:div#MQTT:text": "启用 MQTT: \n代理: \n端口: \n\n用户名: \n密码: \n客户端 ID: \n设备主题: \n组主题: \n按钮按下时发布: \n保留亮度和颜色消息:",
-    "html:div#MQTT > b:text": "MQTT 凭据通过不安全的连接发送。\n切勿将 MQTT 密码用于其他服务!",
-    "html:div#MQTT > i:text": "需要重启才能生效。",
-    "html:div#MQTT > a:text": "MQTT 信息",
-    "html:form#form_s > div:nth-of-type(12) > h3:text": "Philips Hue",
-    "html:div#NoHue > em:text": "此固件构建不包含 Philips Hue 支持。",
-    "html:div#Hue:text": "轮询 Hue 灯  每  ms: \n然后接收  开/关,  亮度, 和  颜色\nHue 桥接器 IP:\n .\n .\n .\n\n\n（首次连接时）\nHue 状态:",
-    "html:div#Hue > i:text": "您可以在 Hue 应用的\"关于\"部分找到桥接器 IP 和灯号。",
-    "html:div#Hue > b:text": "按下桥接器上的链接按钮，然后保存此页面!",
-    "html:div#Hue > span:text": "此构建中已禁用",
-    "html:form#form_s > div:nth-of-type(13) > h3:text": "串口",
-    "html:div#NoSerial > em:text": "此固件构建不支持串口接口。",
-    "html:div#Serial:text": "波特率:",
-    "html:div#Serial > i:text": "保持 115200 以使用 Improv。部分主板可能不支持高速率。"
+  "html:index.htm:46eb51f2": {
+    "en": "Power",
+    "file": "index.htm",
+    "path": "button#buttonPower > p.tab-label",
+    "type": "html_text",
+    "translation": ""
   },
-  "settings_pin.htm": {
-    "html:form#form_s > div > button:nth-of-type(1):text": "返回",
-    "html:form#form_s > div > button:nth-of-type(2):text": "提交",
-    "html:form#form_s > div > h2:text": "请输入设置 PIN 码"
+  "html:index.htm:0625e011": {
+    "en": "Timer",
+    "file": "index.htm",
+    "path": "button#buttonNl > p.tab-label",
+    "type": "html_text",
+    "translation": ""
   },
-  "settings_time.htm": {
-    "html:form#form_s > i:nth-of-type(1):text": "预设可用作 JSON 和 HTTP API 命令的宏。\n\t在下方输入预设 ID。",
-    "html:form#form_s > i:nth-of-type(2):text": "使用 0 表示默认操作而非预设",
-    "html:form#form_s > h2:nth-of-type(1):text": "时间设置",
-    "html:form#form_s > div:nth-of-type(3) > h3:text": "时钟",
-    "html:form#form_s > h2:nth-of-type(2):text": "宏预设",
-    "html:form#form_s > div:nth-of-type(5) > a:text": "模拟按钮设置",
-    "html:form#form_s > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(1):text": "GMT(UTC)",
-    "html:form#form_s > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(2):text": "GMT/BST",
-    "html:form#form_s > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(3):text": "CET/CEST",
-    "html:form#form_s > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(4):text": "EET/EEST",
-    "html:form#form_s > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(5):text": "US-EST/EDT",
-    "html:form#form_s > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(6):text": "US-CST/CDT",
-    "html:form#form_s > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(7):text": "US-MST/MDT",
-    "html:form#form_s > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(8):text": "US-AZ",
-    "html:form#form_s > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(9):text": "US-PST/PDT",
-    "html:form#form_s > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(10):text": "CST (AWST, PHST)",
-    "html:form#form_s > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(11):text": "JST (KST)",
-    "html:form#form_s > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(12):text": "AEST/AEDT",
-    "html:form#form_s > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(13):text": "NZST/NZDT",
-    "html:form#form_s > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(14):text": "朝鲜",
-    "html:form#form_s > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(15):text": "IST (印度)",
-    "html:form#form_s > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(16):text": "CA-萨斯卡切温",
-    "html:form#form_s > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(17):text": "ACST",
-    "html:form#form_s > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(18):text": "ACST/ACDT",
-    "html:form#form_s > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(19):text": "HST (夏威夷)",
-    "html:form#form_s > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(20):text": "NOVT (新西伯利亚)",
-    "html:form#form_s > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(21):text": "AKST/AKDT (安克雷奇)",
-    "html:form#form_s > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(22):text": "MX-CST",
-    "html:form#form_s > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(23):text": "PKT (巴基斯坦)",
-    "html:form#form_s > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(24):text": "BRT (巴西利亚)",
-    "html:form#form_s > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(25):text": "AWST (珀斯)",
-    "html:form#form_s > div:nth-of-type(2) > span:text": "未知",
-    "html:button#locbtn:text": "获取位置",
-    "html:form#form_s > div:nth-of-type(2) > div:nth-of-type(1) > i:text": "(打开新标签页，仅在浏览器中有效)",
-    "html:div#cac:text": "首个 LED:  末个 LED: \n\t\t\t12点位 LED: \n\t\t\t显示 5 分钟刻度: \n\t\t\t秒针 (拖尾): \n\t\t\t仅在所有 LED 为纯黑时显示时钟叠加:",
-    "html:form#form_s > div:nth-of-type(3) > nowrap:nth-of-type(1):text": "20--",
-    "html:form#form_s > a:nth-of-type(1):text": "JSON API",
-    "html:form#form_s > a:nth-of-type(2):text": "HTTP API",
-    "html:form#form_s > div:nth-of-type(6) > div > button:text": "添加定时器"
+  "html:index.htm:e69cbfed": {
+    "en": "Sync",
+    "file": "index.htm",
+    "path": "button#buttonSync > p.tab-label",
+    "type": "html_text",
+    "translation": ""
   },
-  "settings_dmx.htm": {
-    "html:form#form_s > br:nth-of-type(5):text": "起始通道：",
-    "html:form#form_s > br:nth-of-type(5) > br:text": "起始通道间距： [  ]\n\n\nDMX 灯具起始 LED：",
-    "html:form#form_s > br:nth-of-type(5) > br > a:text": "信息",
-    "html:div#gapwarning:text": "警告：通道间距小于每灯具通道数。",
-    "html:div#gapwarning > br:text": "这将导致重叠。",
-    "html:form#form_s > br:nth-of-type(5) > br > button:nth-of-type(1):text": "DMX 映射",
-    "html:form#form_s > br:nth-of-type(5) > br > h3:text": "通道功能",
-    "html:form#form_s > br:nth-of-type(5) > br > button:nth-of-type(2):text": "返回",
-    "html:form#form_s > br:nth-of-type(5) > br > button:nth-of-type(3):text": "保存"
+  "html:index.htm:ff01b0e8": {
+    "en": "Peek",
+    "file": "index.htm",
+    "path": "button#buttonSr > p.tab-label",
+    "type": "html_text",
+    "translation": ""
   },
-  "settings_sec.htm": {
-    "html:form#form_s > div:nth-of-type(2) > i:text": "只有在禁用 OTA 锁定后才能更改此页面上的设置!",
-    "html:input#PIN:title": "请输入4位数字",
-    "html:form#form_s > div:nth-of-type(2) > div:nth-of-type(1):text": "⚠ 未加密传输。选择 PIN 码时请谨慎，不要使用银行卡、门禁、SIM 卡等 PIN 码!",
-    "html:form#form_s > div:nth-of-type(2) > b:text": "不使用时请禁用 OTA，否则攻击者可以重新刷写设备固件!",
-    "html:form#form_s > div:nth-of-type(2) > div:nth-of-type(2):text": "⚠ 未加密传输。同一网络上的攻击者可以截获表单数据!",
-    "html:div#OTA:text": "仅允许同一网络/WiFi 更新:",
-    "html:div#OTA > h3:text": "固件更新",
-    "html:div#OTA > button:text": "更新 WLED",
-    "html:div#aOTA:text": "启用 ArduinoOTA:",
-    "html:div#OTA > i:text": "⚠ 如果使用多个 VLAN（如 IoT 或访客网络），请设置 PIN 码或禁用此选项。\n\t\t\t禁用此选项会降低设备安全性。",
-    "html:div#backup > h3:text": "备份和恢复",
-    "html:div#backup > div:nth-of-type(1):text": "⚠ 恢复预设/配置将覆盖当前的预设/配置。\n\t\t错误的上传或配置可能需要恢复出厂设置或重新刷写 ESP。\n\t\t出于安全考虑，密码不会被备份。",
-    "html:a#bckcfg:text": "备份预设",
-    "html:div#backup > div:nth-of-type(2):text": "恢复预设",
-    "html:div#backup > div:nth-of-type(2) > button:text": "上传",
-    "html:a#bckpresets:text": "备份配置",
-    "html:div#backup > div:nth-of-type(3):text": "恢复配置",
-    "html:div#backup > div:nth-of-type(3) > button:text": "上传",
-    "html:form#form_s > div:nth-of-type(5) > a:nth-of-type(1):text": "WLED",
-    "html:form#form_s > div:nth-of-type(5) > a:nth-of-type(2):text": "贡献者、依赖项和特别感谢",
-    "html:form#form_s > div:nth-of-type(5) > i:text": "基于以下协议授权",
-    "html:form#form_s > div:nth-of-type(5) > i > a:text": "EUPL v1.2 许可证"
+  "html:index.htm:869e91ca": {
+    "en": "Info",
+    "file": "index.htm",
+    "path": "button#buttonI > p.tab-label",
+    "type": "html_text",
+    "translation": ""
   },
-  "settings_ui.htm": {
-    "html:form#form_s > div:nth-of-type(3):text": ": \n: \n: \n: \n: \n: \n: \n: \n: \n: \n\t\t讨厌深色模式: \n\n: \n: \n\n\n: \n: \n\t\t背景图片:  \n: \n\n\n\n:",
-    "html:form#form_s > div:nth-of-type(3) > i:text": "以下界面自定义设置同时关联WLED设备和当前浏览器。\n\t\t使用不同浏览器、设备或WLED IP地址时需要重新设置。\n\t\t刷新主界面以应用更改。",
-    "html:div#gen:text": "加载设置中...",
-    "html:form#form_s > div:nth-of-type(3) > h3:nth-of-type(1):text": "界面外观",
-    "html:span#idonthateyou > i:text": "为什么要这样呢？",
-    "html:div#skin:text": "自定义CSS:",
-    "html:div#skin > input:nth-of-type(2):value": "上传",
-    "html:form#form_s > div:nth-of-type(3) > h3:nth-of-type(2):text": "界面背景",
-    "html:form#form_s > div:nth-of-type(3) > input:nth-of-type(17):value": "移除",
-    "html:div#NoImage:text": "：\n：",
-    "html:div#NoImage > h4:text": "随机背景图片设置",
-    "html:div#holidays:text": "节假日:",
-    "html:div#holidays > input:nth-of-type(2):value": "上传",
-    "html:form#form_s > button:nth-of-type(3):text": "保存"
+  "html:index.htm:e37680eb": {
+    "en": "Nodes",
+    "file": "index.htm",
+    "path": "button#buttonNodes > p.tab-label",
+    "type": "html_text",
+    "translation": ""
   },
-  "update.htm": {
-    "html:div#toprow > div > button:title": "帮助",
-    "html:div#toprow > div > button:aria-label": "帮助",
-    "html:div#toprow > button:text": "返回",
-    "html:form#upd > div > h2:text": "WLED 固件更新",
-    "html:form#upd > div > p:text": "已安装版本: \n\t\t发行版:",
-    "html:form#upd > div > p > span:nth-of-type(1):text": "加载中...",
-    "html:form#upd > div > p > span:nth-of-type(2):text": "加载中...",
-    "html:span#Norelease-download:text": "最新发行版: 检查中...",
-    "html:span#release-download:text": "最新版本:",
-    "html:span#release-download > a > img:alt": "查看最新版本",
-    "html:button#autoUpdBtn:text": "自动更新",
-    "html:form#upd > div > h3:text": "手动上传",
-    "html:form#upd > div > label:text": "忽略固件验证",
-    "html:form#upd > div > button:text": "上传",
-    "html:button#rev:text": "回退更新",
-    "html:div#bootupd > h2:text": "引导加载程序更新",
-    "html:div#bootupd > form:text": "仅上传经过验证的 ESP32 引导加载程序文件!",
-    "html:div#bootupd > form > b:text": "警告：",
-    "html:div#bootupd > form > button:text": "更新引导加载程序",
-    "html:div#Noupd:text": "请不要关闭或刷新页面 :)",
-    "html:div#Noupd > b:text": "更新中...",
-    "html:button#backbtn:text": "返回"
+  "html:index.htm:9900dc0b": {
+    "en": "Config",
+    "file": "index.htm",
+    "path": "div#top > div.tab.top > div.btnwrap > button:nth-of-type(7) > p.tab-label",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:90321bb0": {
+    "en": "PC Mode",
+    "file": "index.htm",
+    "path": "button#buttonPcm > p.tab-label",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:562aed0f": {
+    "en": "Brightness",
+    "file": "index.htm",
+    "path": "div#briwrap > p.hd",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:04cf08c6": {
+    "en": "Hue",
+    "file": "index.htm",
+    "path": "div#hwrap > div.sliderwrap.il",
+    "type": "html_title",
+    "attr": "title",
+    "translation": ""
+  },
+  "html:index.htm:da3b9a2a": {
+    "en": "Saturation",
+    "file": "index.htm",
+    "path": "div#swrap > div.sliderwrap.il",
+    "type": "html_title",
+    "attr": "title",
+    "translation": ""
+  },
+  "html:index.htm:8e25e9bd": {
+    "en": "Value/Brightness",
+    "file": "index.htm",
+    "path": "div#vwrap > div.sliderwrap.il",
+    "type": "html_title",
+    "attr": "title",
+    "translation": ""
+  },
+  "html:index.htm:2afcbe27": {
+    "en": "Kelvin/Temperature",
+    "file": "index.htm",
+    "path": "div#kwrap > div.sliderwrap.il",
+    "type": "html_title",
+    "attr": "title",
+    "translation": ""
+  },
+  "html:index.htm:a6eee389": {
+    "en": "Red channel",
+    "file": "index.htm",
+    "path": "div#rwrap > div.sliderwrap.il",
+    "type": "html_title",
+    "attr": "title",
+    "translation": ""
+  },
+  "html:index.htm:6b01863f": {
+    "en": "Green channel",
+    "file": "index.htm",
+    "path": "div#gwrap > div.sliderwrap.il",
+    "type": "html_title",
+    "attr": "title",
+    "translation": ""
+  },
+  "html:index.htm:d459b34e": {
+    "en": "Blue channel",
+    "file": "index.htm",
+    "path": "div#bwrap > div.sliderwrap.il",
+    "type": "html_title",
+    "attr": "title",
+    "translation": ""
+  },
+  "html:index.htm:1640e30f": {
+    "en": "White channel",
+    "file": "index.htm",
+    "path": "div#whibri",
+    "type": "html_title",
+    "attr": "title",
+    "translation": "白色通道"
+  },
+  "html:index.htm:87003658": {
+    "en": "White balance",
+    "file": "index.htm",
+    "path": "div#wbal > div.sliderwrap.il",
+    "type": "html_title",
+    "attr": "title",
+    "translation": ""
+  },
+  "html:index.htm:1aad64bf": {
+    "en": "Random",
+    "file": "index.htm",
+    "path": "div#qcs-w > div.qcs",
+    "type": "html_title",
+    "attr": "title",
+    "translation": ""
+  },
+  "html:index.htm:f8eb40b4": {
+    "en": "Select slot",
+    "file": "index.htm",
+    "path": "button#csl0",
+    "type": "html_title",
+    "attr": "title",
+    "translation": "选择槽位"
+  },
+  "html:index.htm:c0938bbd": {
+    "en": "Select slot",
+    "file": "index.htm",
+    "path": "button#csl1",
+    "type": "html_title",
+    "attr": "title",
+    "translation": "选择槽位"
+  },
+  "html:index.htm:40caaa3c": {
+    "en": "Select slot",
+    "file": "index.htm",
+    "path": "button#csl2",
+    "type": "html_title",
+    "attr": "title",
+    "translation": "选择槽位"
+  },
+  "html:index.htm:bbae83f7": {
+    "en": "Hex RGB",
+    "file": "index.htm",
+    "path": "input#hexc",
+    "type": "html_title",
+    "attr": "title",
+    "translation": "十六进制 RGB"
+  },
+  "html:index.htm:fc3ca4d5": {
+    "en": "File editor",
+    "file": "index.htm",
+    "path": "div#btns > div:nth-of-type(1) > button.btn.btn-xs",
+    "type": "html_title",
+    "attr": "title",
+    "translation": ""
+  },
+  "html:index.htm:73c73a18": {
+    "en": "Files",
+    "file": "index.htm",
+    "path": "div#btns > div:nth-of-type(1) > div.iconlabel",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:deef1d39": {
+    "en": "PixelForge",
+    "file": "index.htm",
+    "path": "div#btns > div:nth-of-type(2) > button.btn.btn-xs",
+    "type": "html_title",
+    "attr": "title",
+    "translation": ""
+  },
+  "html:index.htm:749149c2": {
+    "en": "PixelForge",
+    "file": "index.htm",
+    "path": "div#btns > div:nth-of-type(2) > div.iconlabel",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:7d43fd5d": {
+    "en": "Custom palettes",
+    "file": "index.htm",
+    "path": "div#btns > div:nth-of-type(3) > button.btn.btn-xs",
+    "type": "html_title",
+    "attr": "title",
+    "translation": ""
+  },
+  "html:index.htm:4a887fcf": {
+    "en": "Palettes",
+    "file": "index.htm",
+    "path": "div#btns > div:nth-of-type(3) > div.iconlabel",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:47d560de": {
+    "en": "Color palette",
+    "file": "index.htm",
+    "path": "p#pall",
+    "type": "html_text",
+    "translation": "调色板"
+  },
+  "html:index.htm:7c633d28": {
+    "en": "Search",
+    "file": "index.htm",
+    "path": "div#palw > div.staytop.fnd > input",
+    "type": "html_placeholder",
+    "attr": "placeholder",
+    "translation": ""
+  },
+  "html:index.htm:aa89fe3b": {
+    "en": "Loading...",
+    "file": "index.htm",
+    "path": "div#pallist > div.lstI > label.radio.schkl > div.lstIcontent > span.lstIname",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:4ad4d9ee": {
+    "en": "Effect mode",
+    "file": "index.htm",
+    "path": "p#modeLabel",
+    "type": "html_text",
+    "translation": "特效模式"
+  },
+  "html:index.htm:16a23f77": {
+    "en": "Search",
+    "file": "index.htm",
+    "path": "div#fxFind > input",
+    "type": "html_placeholder",
+    "attr": "placeholder",
+    "translation": "搜索"
+  },
+  "html:index.htm:bc11e24f": {
+    "en": "Uses palette",
+    "file": "index.htm",
+    "path": "label#filterPal",
+    "type": "html_title",
+    "attr": "title",
+    "translation": "使用调色板"
+  },
+  "html:index.htm:8fb9533d": {
+    "en": "Single pixel",
+    "file": "index.htm",
+    "path": "label#filter0D",
+    "type": "html_title",
+    "attr": "title",
+    "translation": "单像素"
+  },
+  "html:index.htm:e3f668e9": {
+    "en": "1D",
+    "file": "index.htm",
+    "path": "label#filter1D",
+    "type": "html_title",
+    "attr": "title",
+    "translation": "1D"
+  },
+  "html:index.htm:ca78babf": {
+    "en": "2D",
+    "file": "index.htm",
+    "path": "label#filter2D",
+    "type": "html_title",
+    "attr": "title",
+    "translation": "2D"
+  },
+  "html:index.htm:08012dc3": {
+    "en": "Volume",
+    "file": "index.htm",
+    "path": "label#filterVol",
+    "type": "html_title",
+    "attr": "title",
+    "translation": "音量"
+  },
+  "html:index.htm:13176902": {
+    "en": "Frequency",
+    "file": "index.htm",
+    "path": "label#filterFreq",
+    "type": "html_title",
+    "attr": "title",
+    "translation": "频率"
+  },
+  "html:index.htm:209e1228": {
+    "en": "Loading...",
+    "file": "index.htm",
+    "path": "div#fxlist > div.lstI > label.radio.schkl > div.lstIcontent > span.lstIname",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:1ea888fa": {
+    "en": "Freeze",
+    "file": "index.htm",
+    "path": "div#slider0 > i.icons.slider-icon",
+    "type": "html_title",
+    "attr": "title",
+    "translation": ""
+  },
+  "html:index.htm:be24a3db": {
+    "en": "Effect speed",
+    "file": "index.htm",
+    "path": "div#slider0 > div.sliderwrap.il",
+    "type": "html_title",
+    "attr": "title",
+    "translation": ""
+  },
+  "html:index.htm:5d181952": {
+    "en": "Toggle labels",
+    "file": "index.htm",
+    "path": "div#slider1 > i.icons.slider-icon",
+    "type": "html_title",
+    "attr": "title",
+    "translation": ""
+  },
+  "html:index.htm:d43be3ac": {
+    "en": "Effect intensity",
+    "file": "index.htm",
+    "path": "div#slider1 > div.sliderwrap.il",
+    "type": "html_title",
+    "attr": "title",
+    "translation": ""
+  },
+  "html:index.htm:f7bdfa6a": {
+    "en": "Custom 1",
+    "file": "index.htm",
+    "path": "div#slider2 > div.sliderwrap.il",
+    "type": "html_title",
+    "attr": "title",
+    "translation": ""
+  },
+  "html:index.htm:285e6ac6": {
+    "en": "Custom 2",
+    "file": "index.htm",
+    "path": "div#slider3 > div.sliderwrap.il",
+    "type": "html_title",
+    "attr": "title",
+    "translation": ""
+  },
+  "html:index.htm:43cc069f": {
+    "en": "Custom 3",
+    "file": "index.htm",
+    "path": "div#slider4 > div.sliderwrap.il",
+    "type": "html_title",
+    "attr": "title",
+    "translation": ""
+  },
+  "html:index.htm:4e3e4911": {
+    "en": "Check 1",
+    "file": "index.htm",
+    "path": "label#opt0",
+    "type": "html_title",
+    "attr": "title",
+    "translation": "选项 1"
+  },
+  "html:index.htm:5e61efbb": {
+    "en": "Check 2",
+    "file": "index.htm",
+    "path": "label#opt1",
+    "type": "html_title",
+    "attr": "title",
+    "translation": "选项 2"
+  },
+  "html:index.htm:1bda7cde": {
+    "en": "Check 3",
+    "file": "index.htm",
+    "path": "label#opt2",
+    "type": "html_title",
+    "attr": "title",
+    "translation": "选项 3"
+  },
+  "html:index.htm:204fb98a": {
+    "en": "Segments",
+    "file": "index.htm",
+    "path": "p#segLabel",
+    "type": "html_text",
+    "translation": "段"
+  },
+  "html:index.htm:09a1950a": {
+    "en": "Loading...",
+    "file": "index.htm",
+    "path": "div#segcont",
+    "type": "html_text",
+    "translation": "加载中..."
+  },
+  "html:index.htm:10f62353": {
+    "en": "Reset segments",
+    "file": "index.htm",
+    "path": "button#rsbtn",
+    "type": "html_text",
+    "translation": "重置段"
+  },
+  "html:index.htm:77193517": {
+    "en": "Transition:  s",
+    "file": "index.htm",
+    "path": "div#Segments > p:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:9ebcf097": {
+    "en": "Fade",
+    "file": "index.htm",
+    "path": "select#bs > option:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:5b841b49": {
+    "en": "Fairy Dust",
+    "file": "index.htm",
+    "path": "select#bs > option:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:1bc17e7d": {
+    "en": "Swipe right",
+    "file": "index.htm",
+    "path": "select#bs > option:nth-of-type(3)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:6d4cb8d3": {
+    "en": "Swipe left",
+    "file": "index.htm",
+    "path": "select#bs > option:nth-of-type(4)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:76a643c8": {
+    "en": "Push right",
+    "file": "index.htm",
+    "path": "select#bs > option:nth-of-type(5)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:1aafafc0": {
+    "en": "Push left",
+    "file": "index.htm",
+    "path": "select#bs > option:nth-of-type(6)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:bf051b19": {
+    "en": "Outside-in",
+    "file": "index.htm",
+    "path": "select#bs > option:nth-of-type(7)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:a177f0c8": {
+    "en": "Inside-out",
+    "file": "index.htm",
+    "path": "select#bs > option:nth-of-type(8)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:d0e10d58": {
+    "en": "Swipe up",
+    "file": "index.htm",
+    "path": "select#bs > option:nth-of-type(9)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:89d2bdf4": {
+    "en": "Swipe down",
+    "file": "index.htm",
+    "path": "select#bs > option:nth-of-type(10)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:c1723141": {
+    "en": "Open H",
+    "file": "index.htm",
+    "path": "select#bs > option:nth-of-type(11)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:63162c0d": {
+    "en": "Open V",
+    "file": "index.htm",
+    "path": "select#bs > option:nth-of-type(12)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:ca78947c": {
+    "en": "Push up",
+    "file": "index.htm",
+    "path": "select#bs > option:nth-of-type(13)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:c421cff4": {
+    "en": "Push down",
+    "file": "index.htm",
+    "path": "select#bs > option:nth-of-type(14)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:bb42fcd1": {
+    "en": "Swipe TL",
+    "file": "index.htm",
+    "path": "select#bs > option:nth-of-type(15)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:86a44f6e": {
+    "en": "Swipe TR",
+    "file": "index.htm",
+    "path": "select#bs > option:nth-of-type(16)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:94e65315": {
+    "en": "Swipe BR",
+    "file": "index.htm",
+    "path": "select#bs > option:nth-of-type(17)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:bbd87b98": {
+    "en": "Swipe BL",
+    "file": "index.htm",
+    "path": "select#bs > option:nth-of-type(18)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:ecd696fa": {
+    "en": "Circular Out",
+    "file": "index.htm",
+    "path": "select#bs > option:nth-of-type(19)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:2f5cd84f": {
+    "en": "Circular In",
+    "file": "index.htm",
+    "path": "select#bs > option:nth-of-type(20)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:f2f95c79": {
+    "en": "Presets",
+    "file": "index.htm",
+    "path": "div#Presets > p.labels.hd",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:b1ccd231": {
+    "en": "Search",
+    "file": "index.htm",
+    "path": "div#psFind > input",
+    "type": "html_placeholder",
+    "attr": "placeholder",
+    "translation": "搜索"
+  },
+  "html:index.htm:de35eaec": {
+    "en": "Loading...",
+    "file": "index.htm",
+    "path": "div#pcont > span",
+    "type": "html_text",
+    "translation": "加载中..."
+  },
+  "html:index.htm:98c0d921": {
+    "en": "Colors",
+    "file": "index.htm",
+    "path": "div#bot > button.tablinks > p.tab-label",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:3ac6d4e9": {
+    "en": "Effects",
+    "file": "index.htm",
+    "path": "div#bot > button.tablinks > p.tab-label",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:914a678b": {
+    "en": "Segments",
+    "file": "index.htm",
+    "path": "div#bot > button.tablinks > p.tab-label",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:8ee51f1f": {
+    "en": "Presets",
+    "file": "index.htm",
+    "path": "div#bot > button.tablinks > p.tab-label",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:f809f9b4": {
+    "en": "Loading...",
+    "file": "index.htm",
+    "path": "div#kv",
+    "type": "html_text",
+    "translation": "加载中..."
+  },
+  "html:index.htm:d92aa4c7": {
+    "en": "Refresh",
+    "file": "index.htm",
+    "path": "div#info > div:nth-of-type(3) > button.btn.ibtn",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:0496e465": {
+    "en": "Instance List",
+    "file": "index.htm",
+    "path": "div#info > div:nth-of-type(3) > button.btn.ibtn",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:2ac0aeb6": {
+    "en": "Update WLED",
+    "file": "index.htm",
+    "path": "button#updBt",
+    "type": "html_text",
+    "translation": "更新 WLED"
+  },
+  "html:index.htm:a9dc0497": {
+    "en": "Reboot WLED",
+    "file": "index.htm",
+    "path": "button#resetbtn",
+    "type": "html_text",
+    "translation": "重启 WLED"
+  },
+  "html:index.htm:22cc8773": {
+    "en": "Made with  by  and the",
+    "file": "index.htm",
+    "path": "div#info > span.h",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:ac290534": {
+    "en": "❤︎",
+    "file": "index.htm",
+    "path": "span#heart",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:30ad92f4": {
+    "en": "Aircoookie",
+    "file": "index.htm",
+    "path": "div#info > span.h > a:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:79717b08": {
+    "en": "WLED community",
+    "file": "index.htm",
+    "path": "div#info > span.h > a:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:2a4182dc": {
+    "en": "WLED instances",
+    "file": "index.htm",
+    "path": "div#ndlt",
+    "type": "html_text",
+    "translation": "WLED 实例"
+  },
+  "html:index.htm:c805962d": {
+    "en": "Loading...",
+    "file": "index.htm",
+    "path": "div#kn",
+    "type": "html_text",
+    "translation": "加载中..."
+  },
+  "html:index.htm:697861f6": {
+    "en": "Refresh",
+    "file": "index.htm",
+    "path": "div#nodes > div:nth-of-type(3) > button.btn.ibtn",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:a697dc05": {
+    "en": "Loading...",
+    "file": "index.htm",
+    "path": "div#klv2D",
+    "type": "html_text",
+    "translation": "加载中..."
+  },
+  "html:index.htm:a297d748": {
+    "en": "To use built-in effects, use an override button below.\n\tYou can return to realtime mode by pressing the star in the top left corner.",
+    "file": "index.htm",
+    "path": "div#rover",
+    "type": "html_text",
+    "translation": "要使用内置特效，请使用下方的覆盖按钮。\n\t按左上角的星标可返回实时模式。"
+  },
+  "html:index.htm:b7d52153": {
+    "en": "Override once",
+    "file": "index.htm",
+    "path": "div#rover > button.btn.ibtn",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:a86c39d5": {
+    "en": "Override until reboot",
+    "file": "index.htm",
+    "path": "div#rover > button.btn.ibtn",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:index.htm:48fb5977": {
+    "en": "For best performance, it is recommended to turn off the streaming source when not in use.",
+    "file": "index.htm",
+    "path": "div#rover > span.h",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:liveview.htm:41ea8155": {
+    "en": "WLED Live Preview",
+    "file": "liveview.htm",
+    "path": "html > head > title",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:liveviewws2D.htm:ba2165e0": {
+    "en": "WLED Live Preview",
+    "file": "liveviewws2D.htm",
+    "path": "html > head > title",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:msg.htm:721880d0": {
+    "en": "WLED Message",
+    "file": "msg.htm",
+    "path": "html > head > title",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:msg.htm:4f5ee060": {
+    "en": "Sample Detail.",
+    "file": "msg.htm",
+    "path": "html > body",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:msg.htm:e4b766da": {
+    "en": "Sample Message.",
+    "file": "msg.htm",
+    "path": "html > body > h2",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings.htm:ada7e225": {
+    "en": "WLED Settings",
+    "file": "settings.htm",
+    "path": "html > head > title",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings.htm:6e60c1ae": {
+    "en": "Back",
+    "file": "settings.htm",
+    "path": "button#b",
+    "type": "html_text",
+    "translation": "返回"
+  },
+  "html:settings.htm:6c3eedf1": {
+    "en": "WiFi & Network",
+    "file": "settings.htm",
+    "path": "html > body > button:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings.htm:9864b89b": {
+    "en": "LED & Hardware",
+    "file": "settings.htm",
+    "path": "html > body > button:nth-of-type(3)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings.htm:a37e0c4a": {
+    "en": "Pin Info",
+    "file": "settings.htm",
+    "path": "html > body > button:nth-of-type(4)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings.htm:107a4799": {
+    "en": "2D Configuration",
+    "file": "settings.htm",
+    "path": "button#2dbtn",
+    "type": "html_text",
+    "translation": "2D 配置"
+  },
+  "html:settings.htm:cfd32a66": {
+    "en": "User Interface",
+    "file": "settings.htm",
+    "path": "html > body > button:nth-of-type(6)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings.htm:426755f2": {
+    "en": "DMX Output",
+    "file": "settings.htm",
+    "path": "button#dmxbtn",
+    "type": "html_text",
+    "translation": "DMX 输出"
+  },
+  "html:settings.htm:400ce1df": {
+    "en": "Sync Interfaces",
+    "file": "settings.htm",
+    "path": "html > body > button:nth-of-type(8)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings.htm:d6628a62": {
+    "en": "Time & Macros",
+    "file": "settings.htm",
+    "path": "html > body > button:nth-of-type(9)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings.htm:26ee8498": {
+    "en": "Usermods",
+    "file": "settings.htm",
+    "path": "html > body > button:nth-of-type(10)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings.htm:14d53a41": {
+    "en": "Security & Updates",
+    "file": "settings.htm",
+    "path": "html > body > button:nth-of-type(11)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_2D.htm:a51f57c5": {
+    "en": "2D Set-up",
+    "file": "settings_2D.htm",
+    "path": "html > head > title",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_2D.htm:c8200ccc": {
+    "en": "Back",
+    "file": "settings_2D.htm",
+    "path": "form#form_s > div.toprow > button:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_2D.htm:bb135d39": {
+    "en": "Save",
+    "file": "settings_2D.htm",
+    "path": "form#form_s > div.toprow > button:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_2D.htm:f853062d": {
+    "en": "2D setup",
+    "file": "settings_2D.htm",
+    "path": "form#form_s > h2",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_2D.htm:4f9f9aaf": {
+    "en": "Strip or panel:",
+    "file": "settings_2D.htm",
+    "path": "form#form_s > div.sec",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_2D.htm:99ce0b62": {
+    "en": "1D Strip",
+    "file": "settings_2D.htm",
+    "path": "select#somp > option:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_2D.htm:3865a016": {
+    "en": "2D Matrix",
+    "file": "settings_2D.htm",
+    "path": "select#somp > option:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_2D.htm:69b1ccb8": {
+    "en": "Matrix Generator",
+    "file": "settings_2D.htm",
+    "path": "div#mpdiv > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_2D.htm:459aa487": {
+    "en": "Panel dimensions (WxH):  x \n\t\t\tHorizontal panels: \n\t\t\tVertical panels: \n\t\t\t1 panel: \n\t\t\tOrientation: \n\t\t\tSerpentine:",
+    "file": "settings_2D.htm",
+    "path": "div#mxGen",
+    "type": "html_text",
+    "translation": "面板尺寸 (宽x高):  x \n\t\t\t水平面板数: \n\t\t\t垂直面板数: \n\t\t\t第1个面板: \n\t\t\t方向: \n\t\t\t蛇形排列:"
+  },
+  "html:settings_2D.htm:4b07ea4d": {
+    "en": "st",
+    "file": "settings_2D.htm",
+    "path": "div#mxGen > sup",
+    "type": "html_text",
+    "translation": "第"
+  },
+  "html:settings_2D.htm:3d6628db": {
+    "en": "Top",
+    "file": "settings_2D.htm",
+    "path": "div#mxGen > select:nth-of-type(1) > option:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_2D.htm:e15a23d4": {
+    "en": "Bottom",
+    "file": "settings_2D.htm",
+    "path": "div#mxGen > select:nth-of-type(1) > option:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_2D.htm:0203f172": {
+    "en": "Left",
+    "file": "settings_2D.htm",
+    "path": "div#mxGen > select:nth-of-type(2) > option:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_2D.htm:36a545f5": {
+    "en": "Right",
+    "file": "settings_2D.htm",
+    "path": "div#mxGen > select:nth-of-type(2) > option:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_2D.htm:797dd777": {
+    "en": "Horizontal",
+    "file": "settings_2D.htm",
+    "path": "div#mxGen > select:nth-of-type(3) > option:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_2D.htm:1109b6bb": {
+    "en": "Vertical",
+    "file": "settings_2D.htm",
+    "path": "div#mxGen > select:nth-of-type(3) > option:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_2D.htm:97c8fea3": {
+    "en": "Pressing Populate will create LED panel layout with pre-arranged matrix.Values above  affect final layout.\n\t\t\t\tWARNING: You may need to update each panel parameters after they are generated.",
+    "file": "settings_2D.htm",
+    "path": "div#mxGen > i.warn",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_2D.htm:e22aaf21": {
+    "en": "will not",
+    "file": "settings_2D.htm",
+    "path": "div#mxGen > i.warn > i",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_2D.htm:88f140cd": {
+    "en": "Populate",
+    "file": "settings_2D.htm",
+    "path": "div#mxGen > button",
+    "type": "html_text",
+    "translation": "生成"
+  },
+  "html:settings_2D.htm:9da1c3ac": {
+    "en": "Number of panels:",
+    "file": "settings_2D.htm",
+    "path": "div#mpdiv > div.sec",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_2D.htm:73a1cf69": {
+    "en": "Panel set-up",
+    "file": "settings_2D.htm",
+    "path": "div#mpdiv > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_2D.htm:0d0058a0": {
+    "en": "A matrix is made of 1 or more physical LED panels.\n\t\tEach panel can be of different size and/or have different LED orientation and/or starting point and/or layout.",
+    "file": "settings_2D.htm",
+    "path": "div#mpdiv > div.sec > i",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_2D.htm:0097ce01": {
+    "en": "LED panel layout",
+    "file": "settings_2D.htm",
+    "path": "div#mpdiv > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_2D.htm:1c0d123a": {
+    "en": "Gap file:",
+    "file": "settings_2D.htm",
+    "path": "div#json",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_2D.htm:3a6963bf": {
+    "en": "Upload",
+    "file": "settings_2D.htm",
+    "path": "div#json > button.sml",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_2D.htm:813e9645": {
+    "en": "Note: Gap file is a  file containing an array with number of elements equal to the matrix size.\n\t\t\tA value of -1 means that pixel at that position is missing, a value of 0 means never paint that pixel, and 1 means regular pixel.",
+    "file": "settings_2D.htm",
+    "path": "div#mpdiv > div.sec > i",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_2D.htm:6795fa94": {
+    "en": ".json",
+    "file": "settings_2D.htm",
+    "path": "div#mpdiv > div.sec > i > b",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_2D.htm:e359a2a0": {
+    "en": "Back",
+    "file": "settings_2D.htm",
+    "path": "form#form_s > button:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_2D.htm:60063a51": {
+    "en": "Save",
+    "file": "settings_2D.htm",
+    "path": "form#form_s > button:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_dmx.htm:c9a561de": {
+    "en": "DMX Settings",
+    "file": "settings_dmx.htm",
+    "path": "html > head > title",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_dmx.htm:bb913c1d": {
+    "en": "Proxy Universe  from E1.31 to DMX (0=disabled)\n\n\n\nChannels per fixture (15 max): \nStart channel: \nSpacing between start channels:  [  ]\n\n\nDMX fixtures start LED:",
+    "file": "settings_dmx.htm",
+    "path": "form#form_s",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_dmx.htm:b222d051": {
+    "en": "Back",
+    "file": "settings_dmx.htm",
+    "path": "form#form_s > div.toprow > button:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_dmx.htm:59ca239c": {
+    "en": "Save",
+    "file": "settings_dmx.htm",
+    "path": "form#form_s > div.toprow > button:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_dmx.htm:e864fe3d": {
+    "en": "Imma firin ma lazer (if it has DMX support)",
+    "file": "settings_dmx.htm",
+    "path": "form#form_s > h2",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_dmx.htm:428142fe": {
+    "en": "This will disable the LED data output to DMX configurable below",
+    "file": "settings_dmx.htm",
+    "path": "form#form_s > i:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_dmx.htm:5a8f3069": {
+    "en": "Number of fixtures is taken from LED config page",
+    "file": "settings_dmx.htm",
+    "path": "form#form_s > i:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_dmx.htm:08a8d2b4": {
+    "en": "info",
+    "file": "settings_dmx.htm",
+    "path": "form#form_s > a",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_dmx.htm:3918bfa4": {
+    "en": "WARNING: Channel gap is lower than channels per fixture.This will cause overlap.",
+    "file": "settings_dmx.htm",
+    "path": "div#gapwarning",
+    "type": "html_text",
+    "translation": "警告：通道间距小于每灯具通道数。"
+  },
+  "html:settings_dmx.htm:9c923446": {
+    "en": "DMX Map",
+    "file": "settings_dmx.htm",
+    "path": "form#form_s > button:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_dmx.htm:3b9e73bf": {
+    "en": "Channel functions",
+    "file": "settings_dmx.htm",
+    "path": "form#form_s > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_dmx.htm:7d7569c6": {
+    "en": "Back",
+    "file": "settings_dmx.htm",
+    "path": "form#form_s > button:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_dmx.htm:85dd10fb": {
+    "en": "Save",
+    "file": "settings_dmx.htm",
+    "path": "form#form_s > button:nth-of-type(3)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:3f09749f": {
+    "en": "LED Settings",
+    "file": "settings_leds.htm",
+    "path": "html > head > title",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:4ac2141b": {
+    "en": "Back",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.toprow > button:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:03b9e87c": {
+    "en": "Save",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.toprow > button:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:014269bb": {
+    "en": "LED setup",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > h2:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:b4d2cd40": {
+    "en": "Total LEDs:  \n\n\n\n\n\t\tGlobal brightness factor:  %\n\t\tEnable automatic brightness limiter: \n\n\n\n\n\n\t\tLED memory usage:  /  B\n\n\n\n\n\t\tShow Advanced Settings \n\t\tMake a segment for each output: \n\t\tCustom bus start indices:",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:04d35e2c": {
+    "en": "Recommended power supply for brightest white:",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec > i",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:1f61bc38": {
+    "en": "Use per-output limiter:",
+    "file": "settings_leds.htm",
+    "path": "div#abl",
+    "type": "html_text",
+    "translation": "最大电源电流： mA"
+  },
+  "html:settings_leds.htm:947cb71a": {
+    "en": "Automatically limits brightness to stay close to the limit.\n\t\t\t\tKeep at <1A if powering LEDs directly from the ESP 5V pin!\n\t\t\t\tIf using multiple outputs it is recommended to use per-output limiter.\n\t\t\t\tAnalog (PWM) and virtual LEDs cannot use automatic brightness limiter.",
+    "file": "settings_leds.htm",
+    "path": "div#abl > i",
+    "type": "html_text",
+    "translation": "自动限制亮度以保持在限制范围内。\n\t\t\t\t如果直接从 ESP 5V 引脚供电，保持在 <1A 以下！\n\t\t\t\t使用多个输出时建议使用单输出限制器。\n\t\t\t\t模拟（PWM）和虚拟 LED 不能使用自动亮度限制。"
+  },
+  "html:settings_leds.htm:205d8140": {
+    "en": "Maximum PSU Current:  mA",
+    "file": "settings_leds.htm",
+    "path": "div#psuMA",
+    "type": "html_text",
+    "translation": "电源最大电流：  mA"
+  },
+  "html:settings_leds.htm:c0a0f711": {
+    "en": "Make sure you enter correct value for each LED output.\n\t\t\t\tIf using multiple outputs with only one PSU, distribute its power proportionally amongst outputs.",
+    "file": "settings_leds.htm",
+    "path": "div#ppldis > i",
+    "type": "html_text",
+    "translation": "请确保为每个 LED 输出输入正确的值。\n\t\t\t\t如果使用多个输出但只有一个电源，请将电流值合理分配到各输出。"
+  },
+  "html:settings_leds.htm:503723a4": {
+    "en": "⚠ Your power supply provides high current.\n\t\t\t\tTo improve the safety of your setup,\n\t\t\t\tplease use thick cables,\n\t\t\t\tmultiple power injection points and a fuse!",
+    "file": "settings_leds.htm",
+    "path": "div#ampwarning",
+    "type": "html_text",
+    "translation": "⚠ 您的电源提供较大电流。\n\t\t\t\t为了提高安全性，\n\t\t\t\t请使用粗电缆、\n\t\t\t\t多路输出和保险丝。"
+  },
+  "html:settings_leds.htm:c10c1578": {
+    "en": "LED outputs:",
+    "file": "settings_leds.htm",
+    "path": "div#mLC > h4",
+    "type": "html_text",
+    "translation": "LED 输出："
+  },
+  "html:settings_leds.htm:e3d69979": {
+    "en": "⚠ You might run into stability or lag issues.\n\t\t\tUse less than  for the best experience!",
+    "file": "settings_leds.htm",
+    "path": "div#ledwarning",
+    "type": "html_text",
+    "translation": "⚠ 您可能会遇到稳定性或延迟问题。\n\t\t\t少于  个 LED 可获得最佳体验！"
+  },
+  "html:settings_leds.htm:35953ff4": {
+    "en": "800 LEDs per output",
+    "file": "settings_leds.htm",
+    "path": "span#wreason",
+    "type": "html_text",
+    "translation": "每个输出最多 800 个 LED"
+  },
+  "html:settings_leds.htm:a811d45d": {
+    "en": "Color Order Override:",
+    "file": "settings_leds.htm",
+    "path": "div#color_order_mapping",
+    "type": "html_text",
+    "translation": "颜色顺序覆盖："
+  },
+  "html:settings_leds.htm:8eaa6016": {
+    "en": "Use Gamma correction for color:  (strongly recommended)\n\t\tUse Gamma correction for brightness:  (not recommended)\n\t\tUse Gamma value: \n\t\tWhite Balance correction:",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:fef7f938": {
+    "en": "Color & White",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:05d4b8bd": {
+    "en": "2.2",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec > input.m",
+    "type": "html_placeholder",
+    "attr": "placeholder",
+    "translation": ""
+  },
+  "html:settings_leds.htm:a60e6710": {
+    "en": "Global override for Auto-calculate white:\n\t\t\t\n\n\t\t\tCalculate CCT from RGB: \n\t\t\tCCT IC used (Athom 15W): \n\t\t\tCCT blending (±100%):  %",
+    "file": "settings_leds.htm",
+    "path": "div#wc",
+    "type": "html_text",
+    "translation": "全局覆盖自动计算白色通道：\n\t\t\t\n\n\t\t\t从 RGB 计算 CCT：\n\t\t\t使用的 CCT IC（Athom 15W）：\n\t\t\tCCT 混合"
+  },
+  "html:settings_leds.htm:abf8263b": {
+    "en": "Brighter",
+    "file": "settings_leds.htm",
+    "path": "div#wc > select > option:nth-of-type(3)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:39803596": {
+    "en": "Accurate",
+    "file": "settings_leds.htm",
+    "path": "div#wc > select > option:nth-of-type(4)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:b37c7274": {
+    "en": "Dual",
+    "file": "settings_leds.htm",
+    "path": "div#wc > select > option:nth-of-type(5)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:4ff99dc5": {
+    "en": "Max",
+    "file": "settings_leds.htm",
+    "path": "div#wc > select > option:nth-of-type(6)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:a04867ca": {
+    "en": "Positive: additive blend, Negative: exclusive blend",
+    "file": "settings_leds.htm",
+    "path": "div#wc > small",
+    "type": "html_text",
+    "translation": "正值：叠加混合，负值：排他混合"
+  },
+  "html:settings_leds.htm:db678cfc": {
+    "en": "Set to 0 when using 2-wire (reverse polarity) CCT strips",
+    "file": "settings_leds.htm",
+    "path": "div#wc > i.warn",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:bce14e7f": {
+    "en": "Hardware setup",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > h2:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:b7498c8f": {
+    "en": "Disable internal pull-up/down: \n\t\tTouch threshold:",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:485fd0e7": {
+    "en": "Buttons",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:cf428aa4": {
+    "en": "IR GPIO: \n\t\tApply IR change to main segment only:",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:6e7eaf8a": {
+    "en": "IR Remote",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:5e0eebe0": {
+    "en": "Remote disabled",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec > select > option:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:24c5541c": {
+    "en": "24-key RGB",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec > select > option:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:70c01b35": {
+    "en": "24-key with CT",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec > select > option:nth-of-type(3)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:7cdf6979": {
+    "en": "40-key blue",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec > select > option:nth-of-type(4)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:8b224d73": {
+    "en": "44-key RGB",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec > select > option:nth-of-type(5)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:3b285e2d": {
+    "en": "21-key RGB",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec > select > option:nth-of-type(6)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:b2f9ffa5": {
+    "en": "6-key black",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec > select > option:nth-of-type(7)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:1a830868": {
+    "en": "9-key red",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec > select > option:nth-of-type(8)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:8bd05185": {
+    "en": "JSON remote",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec > select > option:nth-of-type(9)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:9a033102": {
+    "en": "JSON file:",
+    "file": "settings_leds.htm",
+    "path": "div#json",
+    "type": "html_text",
+    "translation": "JSON 文件："
+  },
+  "html:settings_leds.htm:30ce87b4": {
+    "en": "Upload",
+    "file": "settings_leds.htm",
+    "path": "div#json > button.sml",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:8b000b7d": {
+    "en": "IR info",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec > a",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:69fbcdca": {
+    "en": "Relay GPIO: \n\t\tInvert  Open drain",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:10798c2b": {
+    "en": "Relay",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:e9c9c944": {
+    "en": "General settings",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > h2:nth-of-type(3)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:84f1f5c0": {
+    "en": "Turn LEDs on after power up/reset: \n\t\twith brightness:  (1-255)\n\n\t\tApply preset  at boot (0 = none)",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:969b3914": {
+    "en": "Power up",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:41f2b253": {
+    "en": "(disable if using boot preset to turn LEDs on)",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec > i",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:d41598fd": {
+    "en": "Default transition time:  ms",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:53a7f227": {
+    "en": "Transitions",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:d3aa1b01": {
+    "en": "Use harmonic colors in : \n Cycle Time:  s",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:6b567057": {
+    "en": "Random Palettes",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:2993911f": {
+    "en": "Random palettes",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec > i:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:e09fae4e": {
+    "en": "Random Palette",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec > i:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:159975db": {
+    "en": "Default duration:  min\n\t\tDefault target brightness: \n\t\tMode:",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:68f0e49a": {
+    "en": "Timed light",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:67e67ac4": {
+    "en": "Wait and set",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec > select > option:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:b5ef3a22": {
+    "en": "Fade",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec > select > option:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:6da89752": {
+    "en": "Fade Color",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec > select > option:nth-of-type(3)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:3fa18789": {
+    "en": "Sunrise",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec > select > option:nth-of-type(4)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:c6388680": {
+    "en": "Palette wrapping:\n\t\t\n\t\tTarget refresh rate:  FPS",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:8cd58236": {
+    "en": "Advanced",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:f092fdf7": {
+    "en": "Linear (wrap if moving)",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec > select > option:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:4c8b8c09": {
+    "en": "Linear (always wrap)",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec > select > option:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:b3657b02": {
+    "en": "Linear (never wrap)",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec > select > option:nth-of-type(3)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:97851d24": {
+    "en": "None (not recommended)",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > div.sec > select > option:nth-of-type(4)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:2d953ff8": {
+    "en": "⚠ Unlimited FPS Mode is experimental ⚠",
+    "file": "settings_leds.htm",
+    "path": "div#fpsNone",
+    "type": "html_text",
+    "translation": "⚠ 无限制 FPS 模式为实验性功能 ⚠"
+  },
+  "html:settings_leds.htm:6094259e": {
+    "en": "⚠ High FPS Mode is experimental.",
+    "file": "settings_leds.htm",
+    "path": "div#fpsHigh",
+    "type": "html_text",
+    "translation": "⚠ 高 FPS 模式为实验性功能。"
+  },
+  "html:settings_leds.htm:cb99ce6d": {
+    "en": "Please  WLED configuration and presets first!",
+    "file": "settings_leds.htm",
+    "path": "div#fpsWarn",
+    "type": "html_text",
+    "translation": "请先  WLED 配置和预设！"
+  },
+  "html:settings_leds.htm:e545562d": {
+    "en": "backup",
+    "file": "settings_leds.htm",
+    "path": "div#fpsWarn > a.lnk",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:e343ba0a": {
+    "en": "Config template:",
+    "file": "settings_leds.htm",
+    "path": "div#cfg",
+    "type": "html_text",
+    "translation": "配置模板："
+  },
+  "html:settings_leds.htm:18eb069c": {
+    "en": "Apply",
+    "file": "settings_leds.htm",
+    "path": "div#cfg > button.sml",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:aede248e": {
+    "en": "Back",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > button:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_leds.htm:611406f6": {
+    "en": "Save",
+    "file": "settings_leds.htm",
+    "path": "form#form_s > button:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_pin.htm:cc969aff": {
+    "en": "PIN required",
+    "file": "settings_pin.htm",
+    "path": "html > head > title",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_pin.htm:569d0976": {
+    "en": "Please enter settings PIN code",
+    "file": "settings_pin.htm",
+    "path": "form#form_s > div.sec > h2",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_pin.htm:d5fbcdd7": {
+    "en": "Back",
+    "file": "settings_pin.htm",
+    "path": "form#form_s > div.sec > button:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_pin.htm:20f10a70": {
+    "en": "Submit",
+    "file": "settings_pin.htm",
+    "path": "form#form_s > div.sec > button:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_pininfo.htm:1537a7ee": {
+    "en": "Pin Info",
+    "file": "settings_pininfo.htm",
+    "path": "html > head > title",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_pininfo.htm:16079906": {
+    "en": "Back",
+    "file": "settings_pininfo.htm",
+    "path": "html > body > button:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_pininfo.htm:520dfea4": {
+    "en": "Pin Info",
+    "file": "settings_pininfo.htm",
+    "path": "html > body > h2",
+    "type": "html_text",
+    "translation": "引脚信息"
+  },
+  "html:settings_pininfo.htm:40007fb3": {
+    "en": "Loading...",
+    "file": "settings_pininfo.htm",
+    "path": "div#pins",
+    "type": "html_text",
+    "translation": "加载中..."
+  },
+  "html:settings_sec.htm:4c0a3967": {
+    "en": "Security & Update Setup",
+    "file": "settings_sec.htm",
+    "path": "html > head > title",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sec.htm:eb6ae173": {
+    "en": "Back",
+    "file": "settings_sec.htm",
+    "path": "form#form_s > div.toprow > button:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sec.htm:d0d218f2": {
+    "en": "Save",
+    "file": "settings_sec.htm",
+    "path": "form#form_s > div.toprow > button:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sec.htm:8f849ae9": {
+    "en": "Security & Update Setup",
+    "file": "settings_sec.htm",
+    "path": "form#form_s > h2",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sec.htm:f9ab8cde": {
+    "en": "Settings PIN: \n\n\t\tLock wireless (OTA) software update: \n\t\tPassphrase: \n\t\tTo enable OTA, for security reasons you need to also enter the correct password!\n\t\tThe password should be changed when OTA is enabled.\n\n\n\t\tDeny access to WiFi settings if locked: \n\t\tFactory reset: \n\t\tAll settings and presets will be erased.",
+    "file": "settings_sec.htm",
+    "path": "form#form_s > div.sec",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sec.htm:d793dba1": {
+    "en": "Please enter a 4 digit number",
+    "file": "settings_sec.htm",
+    "path": "input#PIN",
+    "type": "html_title",
+    "attr": "title",
+    "translation": "请输入4位数字"
+  },
+  "html:settings_sec.htm:2e6a17bc": {
+    "en": "⚠ Unencrypted transmission. Be prudent when selecting PIN, do NOT use your banking, door, SIM, etc. pin!",
+    "file": "settings_sec.htm",
+    "path": "form#form_s > div.sec > div.warn",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sec.htm:af864072": {
+    "en": "Disable OTA when not in use, otherwise an attacker can reflash device software!",
+    "file": "settings_sec.htm",
+    "path": "form#form_s > div.sec > b",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sec.htm:a91ca5a8": {
+    "en": "Settings on this page are only changeable if OTA lock is disabled!",
+    "file": "settings_sec.htm",
+    "path": "form#form_s > div.sec > i",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sec.htm:189e0af3": {
+    "en": "⚠ Unencrypted transmission. An attacker on the same network can intercept form data!",
+    "file": "settings_sec.htm",
+    "path": "form#form_s > div.sec > div.warn",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sec.htm:1d15ca11": {
+    "en": "Only allow update from same network/WiFi:",
+    "file": "settings_sec.htm",
+    "path": "div#OTA",
+    "type": "html_text",
+    "translation": "仅允许同一网络/WiFi 更新:"
+  },
+  "html:settings_sec.htm:486c4bc0": {
+    "en": "Software Update",
+    "file": "settings_sec.htm",
+    "path": "div#OTA > h3",
+    "type": "html_text",
+    "translation": "固件更新"
+  },
+  "html:settings_sec.htm:cf7ad253": {
+    "en": "Update WLED",
+    "file": "settings_sec.htm",
+    "path": "div#OTA > button",
+    "type": "html_text",
+    "translation": "更新 WLED"
+  },
+  "html:settings_sec.htm:7448b482": {
+    "en": "Enable ArduinoOTA:",
+    "file": "settings_sec.htm",
+    "path": "div#aOTA",
+    "type": "html_text",
+    "translation": "启用 ArduinoOTA:"
+  },
+  "html:settings_sec.htm:a2c78602": {
+    "en": "⚠ If you are using multiple VLANs (i.e. IoT or guest network) either set PIN or disable this option.\n\t\t\tDisabling this option will make your device less secure.",
+    "file": "settings_sec.htm",
+    "path": "div#OTA > i.warn",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sec.htm:38d41fda": {
+    "en": "Backup & Restore",
+    "file": "settings_sec.htm",
+    "path": "div#backup > h3",
+    "type": "html_text",
+    "translation": "备份和恢复"
+  },
+  "html:settings_sec.htm:f4bff68c": {
+    "en": "⚠ Restoring presets/configuration will OVERWRITE your current presets/configuration.\n\t\tIncorrect upload or configuration may require a factory reset or re-flashing of your ESP.\n\t\tFor security reasons, passwords are not backed up.",
+    "file": "settings_sec.htm",
+    "path": "div#backup > div.warn",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sec.htm:b800bac7": {
+    "en": "Backup presets",
+    "file": "settings_sec.htm",
+    "path": "a#bckcfg",
+    "type": "html_text",
+    "translation": "备份预设"
+  },
+  "html:settings_sec.htm:c6205e6d": {
+    "en": "Restore presets",
+    "file": "settings_sec.htm",
+    "path": "div#backup > div:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sec.htm:831c2d84": {
+    "en": "Upload",
+    "file": "settings_sec.htm",
+    "path": "div#backup > div:nth-of-type(2) > button",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sec.htm:e3fb5a66": {
+    "en": "Backup configuration",
+    "file": "settings_sec.htm",
+    "path": "a#bckpresets",
+    "type": "html_text",
+    "translation": "备份配置"
+  },
+  "html:settings_sec.htm:bdfb127d": {
+    "en": "Restore configuration",
+    "file": "settings_sec.htm",
+    "path": "div#backup > div:nth-of-type(3)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sec.htm:d787df97": {
+    "en": "Upload",
+    "file": "settings_sec.htm",
+    "path": "div#backup > div:nth-of-type(3) > button",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sec.htm:8615715a": {
+    "en": "version ##VERSION##\n\n\t\tA huge thank you to everyone who helped me create WLED!\n\t\t(c) 2016-2024 Christian Schwinne \n\n\t\tInstalled version:",
+    "file": "settings_sec.htm",
+    "path": "form#form_s > div.sec",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sec.htm:dc940274": {
+    "en": "About",
+    "file": "settings_sec.htm",
+    "path": "form#form_s > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sec.htm:7d7dbc44": {
+    "en": "WLED",
+    "file": "settings_sec.htm",
+    "path": "form#form_s > div.sec > a:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sec.htm:a7d49d0e": {
+    "en": "Contributors, dependencies and special thanks",
+    "file": "settings_sec.htm",
+    "path": "form#form_s > div.sec > a:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sec.htm:1c063e41": {
+    "en": "Licensed under the",
+    "file": "settings_sec.htm",
+    "path": "form#form_s > div.sec > i",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sec.htm:df6e96a5": {
+    "en": "EUPL v1.2 license",
+    "file": "settings_sec.htm",
+    "path": "form#form_s > div.sec > i > a",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sec.htm:e000b45c": {
+    "en": "WLED ##VERSION##",
+    "file": "settings_sec.htm",
+    "path": "form#form_s > div.sec > span.sip",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sec.htm:389d2897": {
+    "en": "Back",
+    "file": "settings_sec.htm",
+    "path": "form#form_s > button:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sec.htm:333000b4": {
+    "en": "Save",
+    "file": "settings_sec.htm",
+    "path": "form#form_s > button:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:61522e14": {
+    "en": "Sync Settings",
+    "file": "settings_sync.htm",
+    "path": "html > head > title",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:96528e89": {
+    "en": "For best results, only use one of these services at a time.\n(alternatively, connect a second ESP to them and use the UDP sync)",
+    "file": "settings_sync.htm",
+    "path": "form#form_s",
+    "type": "html_text",
+    "translation": "为获得最佳效果，一次只使用其中一个服务。\n（或者，将第二个 ESP 连接到它们并使用 UDP 同步）"
+  },
+  "html:settings_sync.htm:8dd247d8": {
+    "en": "Back",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.toprow > button:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:c87672ff": {
+    "en": "Save",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.toprow > button:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:ef57876a": {
+    "en": "Sync setup",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > h2",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:9c5b688d": {
+    "en": "UDP Port: \n2nd Port:",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:2665a2f8": {
+    "en": "WLED Broadcast",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:ae99d756": {
+    "en": "ESP-NOW",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:42778ef1": {
+    "en": "Disabled. Enable ESP-NOW in WiFi settings.",
+    "file": "settings_sync.htm",
+    "path": "div#NoESPNOW > i.warn",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:81ce592a": {
+    "en": "Use ESP-NOW sync:",
+    "file": "settings_sync.htm",
+    "path": "div#ESPNOW",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:18f2d6b3": {
+    "en": "(in AP mode or no WiFi)",
+    "file": "settings_sync.htm",
+    "path": "div#ESPNOW > i",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:c9fac3f4": {
+    "en": "Sync groups",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:07db2dc5": {
+    "en": "Send:",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > table > tr:nth-of-type(2) > td:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:0e04025a": {
+    "en": "Receive:",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > table > tr:nth-of-type(3) > td:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:6c25e73d": {
+    "en": "Segment options,  bounds",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:ba5a60a0": {
+    "en": "Receive",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:c7f4229e": {
+    "en": "Brightness,",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > nowrap:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:24b95b2c": {
+    "en": "Color,",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > nowrap:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:da615213": {
+    "en": "Effects,",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > nowrap:nth-of-type(3)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:218b3a81": {
+    "en": "and Palette",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > nowrap:nth-of-type(4)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:82ab9fd6": {
+    "en": "Enable Sync on start: \nSend notifications on direct change: \nSend notifications on button press or IR: \nSend Alexa notifications: \nSend Philips Hue change notifications: \nUDP packet retransmissions:",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:103304db": {
+    "en": "Send",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:11f61dfb": {
+    "en": "Reboot required to apply changes.",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > i.warn",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:dbf0594a": {
+    "en": "Enable instance list: \nMake this instance discoverable:",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:5885cc45": {
+    "en": "Instance List",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:eb379ec7": {
+    "en": "Receive UDP realtime: \nUse main segment only: \nRespect LED Maps: \n\nType:\n\n\nMulticast: \nStart universe: \n Check out !\nSkip out-of-sequence packets: \nDMX start address: \nDMX segment spacing: \nE1.31 port priority: \nDMX mode:\n\n\nTimeout:  ms\nForce max brightness: \nDisable realtime gamma correction: \nRealtime LED offset:",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:eca9319d": {
+    "en": "Realtime",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:07f323c5": {
+    "en": "Network DMX input",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > h4",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:a3cd8359": {
+    "en": "E1.31 (sACN)",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(1) > option:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:a8c819ed": {
+    "en": "Art-Net",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(1) > option:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:a80b0ca1": {
+    "en": "Custom port",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(1) > option:nth-of-type(3)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:2267f521": {
+    "en": "Port:",
+    "file": "settings_sync.htm",
+    "path": "div#xp",
+    "type": "html_text",
+    "translation": "端口:"
+  },
+  "html:settings_sync.htm:e01b2023": {
+    "en": "Reboot required.",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > i",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:5c27cdb9": {
+    "en": "LedFx",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > a:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:56c94056": {
+    "en": "Single RGB",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(2) > option:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:6016283a": {
+    "en": "Single DRGB",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(2) > option:nth-of-type(3)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:50eaab31": {
+    "en": "Effect",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(2) > option:nth-of-type(4)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:4cdb28cf": {
+    "en": "Effect + White",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(2) > option:nth-of-type(5)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:ab65e1db": {
+    "en": "Effect Segment",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(2) > option:nth-of-type(6)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:50b5f249": {
+    "en": "Effect Segment + White",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(2) > option:nth-of-type(7)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:b6cfd0c3": {
+    "en": "Multi RGB",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(2) > option:nth-of-type(8)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:fa9ecfb5": {
+    "en": "Dimmer + Multi RGB",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(2) > option:nth-of-type(9)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:49e0f20c": {
+    "en": "Multi RGBW",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(2) > option:nth-of-type(10)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:d3edd31c": {
+    "en": "Preset",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(2) > option:nth-of-type(11)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:0d4256f0": {
+    "en": "E1.31 info",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > a:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:5007decc": {
+    "en": "DMX RX Pin: RO\n\tDMX TX Pin: DI\n\tDMX Enable Pin: RE+DE\n\tDMX Port:",
+    "file": "settings_sync.htm",
+    "path": "div#dmxInput",
+    "type": "html_text",
+    "translation": "DMX RX 引脚: RO"
+  },
+  "html:settings_sync.htm:4e4aae36": {
+    "en": "Wired DMX Input",
+    "file": "settings_sync.htm",
+    "path": "div#dmxInput > h4",
+    "type": "html_text",
+    "translation": "有线 DMX 输入"
+  },
+  "html:settings_sync.htm:c125fd58": {
+    "en": "Reboot required to apply changes.",
+    "file": "settings_sync.htm",
+    "path": "div#dmxInput > i.warn",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:71eff8c4": {
+    "en": "This firmware build does not include DMX Input support.",
+    "file": "settings_sync.htm",
+    "path": "div#dmxInputOff > i.warn",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:f062ddcc": {
+    "en": "This firmware build does not include DMX output support.",
+    "file": "settings_sync.htm",
+    "path": "div#dmxOnOffOutput > i.warn",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:c57cb197": {
+    "en": "Alexa Voice Assistant",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:3053494a": {
+    "en": "This firmware build does not include Alexa support.",
+    "file": "settings_sync.htm",
+    "path": "div#NoAlexa > i.warn",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:91bbe60c": {
+    "en": "Emulate Alexa device: \nAlexa invocation name: \nAlso emulate devices to call the first  presets",
+    "file": "settings_sync.htm",
+    "path": "div#Alexa",
+    "type": "html_text",
+    "translation": "模拟 Alexa 设备: \nAlexa 调用名称: \n同时模拟设备以调用前  个预设"
+  },
+  "html:settings_sync.htm:55e56afd": {
+    "en": "MQTT and Hue sync connect to external hosts!\nThis may impact the responsiveness of WLED.",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.warn > b",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:68c41666": {
+    "en": "MQTT",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:d7ebdd5b": {
+    "en": "This firmware build does not include MQTT support.",
+    "file": "settings_sync.htm",
+    "path": "div#NoMQTT > i.warn",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:1f469ab4": {
+    "en": "Enable MQTT: \nBroker: \nPort: \n\nUsername: \nPassword: \nClient ID: \nDevice Topic: \nGroup Topic: \nPublish on button press: \nRetain brightness & color messages:",
+    "file": "settings_sync.htm",
+    "path": "div#MQTT",
+    "type": "html_text",
+    "translation": "启用 MQTT: \n代理: \n端口: \n\n用户名: \n密码: \n客户端 ID: \n设备主题: \n组主题: \n按钮按下时发布: \n保留亮度和颜色消息:"
+  },
+  "html:settings_sync.htm:ccaab208": {
+    "en": "The MQTT credentials are sent over an unsecured connection.\nNever use the MQTT password for another service!",
+    "file": "settings_sync.htm",
+    "path": "div#MQTT > b",
+    "type": "html_text",
+    "translation": "MQTT 凭据通过不安全的连接发送。\n切勿将 MQTT 密码用于其他服务!"
+  },
+  "html:settings_sync.htm:d0b6acf8": {
+    "en": "Reboot required to apply changes.",
+    "file": "settings_sync.htm",
+    "path": "div#MQTT > i.warn",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:99696ba4": {
+    "en": "MQTT info",
+    "file": "settings_sync.htm",
+    "path": "div#MQTT > a",
+    "type": "html_text",
+    "translation": "MQTT 信息"
+  },
+  "html:settings_sync.htm:a810de2f": {
+    "en": "Philips Hue",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:71aa2bc4": {
+    "en": "This firmware build does not include Philips Hue support.",
+    "file": "settings_sync.htm",
+    "path": "div#NoHue > em.warn",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:9a6b3c6e": {
+    "en": "Poll Hue light  every  ms: \nThen, receive  On/Off,  Brightness, and  Color\nHue Bridge IP:\n .\n .\n .\n\n\n(when first connecting)\nHue status:",
+    "file": "settings_sync.htm",
+    "path": "div#Hue",
+    "type": "html_text",
+    "translation": "轮询 Hue 灯  每  ms: \n然后接收  开/关,  亮度, 和  颜色\nHue 桥接器 IP:\n .\n .\n .\n\n\n（首次连接时）\nHue 状态:"
+  },
+  "html:settings_sync.htm:d257eaa1": {
+    "en": "You can find the bridge IP and the light number in the 'About' section of the hue app.",
+    "file": "settings_sync.htm",
+    "path": "div#Hue > i",
+    "type": "html_text",
+    "translation": "您可以在 Hue 应用的\"关于\"部分找到桥接器 IP 和灯号。"
+  },
+  "html:settings_sync.htm:8773377f": {
+    "en": "Press the pushlink button on the bridge, after that save this page!",
+    "file": "settings_sync.htm",
+    "path": "div#Hue > b",
+    "type": "html_text",
+    "translation": "按下桥接器上的链接按钮，然后保存此页面!"
+  },
+  "html:settings_sync.htm:ab702152": {
+    "en": "Disabled in this build",
+    "file": "settings_sync.htm",
+    "path": "div#Hue > span.sip",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:697baaae": {
+    "en": "Serial",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:ae2110dc": {
+    "en": "This firmware build does not support Serial interface.",
+    "file": "settings_sync.htm",
+    "path": "div#NoSerial > em.warn",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:a06b76cf": {
+    "en": "Baud rate:",
+    "file": "settings_sync.htm",
+    "path": "div#Serial",
+    "type": "html_text",
+    "translation": "波特率:"
+  },
+  "html:settings_sync.htm:2e685c32": {
+    "en": "Keep at 115200 to use Improv. Some boards may not support high rates.",
+    "file": "settings_sync.htm",
+    "path": "div#Serial > i",
+    "type": "html_text",
+    "translation": "保持 115200 以使用 Improv。部分主板可能不支持高速率。"
+  },
+  "html:settings_sync.htm:dd6092ce": {
+    "en": "Back",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > button:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_sync.htm:f0e1db4c": {
+    "en": "Save",
+    "file": "settings_sync.htm",
+    "path": "form#form_s > button:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:6ea353f0": {
+    "en": "Time Settings",
+    "file": "settings_time.htm",
+    "path": "html > head > title",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:fa7b4eb6": {
+    "en": "Back",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.toprow > button:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:6ad203a9": {
+    "en": "Save",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.toprow > button:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:f3738cd2": {
+    "en": "Time setup",
+    "file": "settings_time.htm",
+    "path": "form#form_s > h2:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:15eb5408": {
+    "en": "Get time from NTP server: \n\n\t\tUse 24h format: \n\t\tTime zone: \n\t\t\n\t\tUTC offset:  seconds (max. 18 hours)\n\t\tCurrent local time is .\n\t\tLatitude: \n\t\tLongitude:",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:473c61d0": {
+    "en": "GMT(UTC)",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(1) > option:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:24991339": {
+    "en": "GMT/BST",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(1) > option:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:f4d73dc3": {
+    "en": "CET/CEST",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(1) > option:nth-of-type(3)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:2e165795": {
+    "en": "EET/EEST",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(1) > option:nth-of-type(4)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:e84c3677": {
+    "en": "US-EST/EDT",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(1) > option:nth-of-type(5)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:3f247f35": {
+    "en": "US-CST/CDT",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(1) > option:nth-of-type(6)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:df6fde4e": {
+    "en": "US-MST/MDT",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(1) > option:nth-of-type(7)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:db511b6a": {
+    "en": "US-AZ",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(1) > option:nth-of-type(8)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:4350d4e5": {
+    "en": "US-PST/PDT",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(1) > option:nth-of-type(9)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:913b8541": {
+    "en": "CST (AWST, PHST)",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(1) > option:nth-of-type(10)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:2bf854a7": {
+    "en": "JST (KST)",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(1) > option:nth-of-type(11)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:98b7c14b": {
+    "en": "AEST/AEDT",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(1) > option:nth-of-type(12)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:08b9bd1b": {
+    "en": "NZST/NZDT",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(1) > option:nth-of-type(13)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:286ddc12": {
+    "en": "North Korea",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(1) > option:nth-of-type(14)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:67702dbe": {
+    "en": "IST (India)",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(1) > option:nth-of-type(15)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:b3b819a4": {
+    "en": "CA-Saskatchewan",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(1) > option:nth-of-type(16)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:ab5d74d9": {
+    "en": "ACST",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(1) > option:nth-of-type(17)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:52cec9b4": {
+    "en": "ACST/ACDT",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(1) > option:nth-of-type(18)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:f4b6db05": {
+    "en": "HST (Hawaii)",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(1) > option:nth-of-type(19)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:f5b661fd": {
+    "en": "NOVT (Novosibirsk)",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(1) > option:nth-of-type(20)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:aeffdfe5": {
+    "en": "AKST/AKDT (Anchorage)",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(1) > option:nth-of-type(21)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:9231bc09": {
+    "en": "MX-CST",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(1) > option:nth-of-type(22)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:908d73af": {
+    "en": "PKT (Pakistan)",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(1) > option:nth-of-type(23)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:d59d3b18": {
+    "en": "BRT (Brasília)",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(1) > option:nth-of-type(24)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:74704555": {
+    "en": "AWST (Perth)",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > select:nth-of-type(1) > option:nth-of-type(25)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:da752323": {
+    "en": "unknown",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > span.times",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:6e251820": {
+    "en": "Get location",
+    "file": "settings_time.htm",
+    "path": "button#locbtn",
+    "type": "html_text",
+    "translation": "获取位置"
+  },
+  "html:settings_time.htm:5e988854": {
+    "en": "(opens new tab, only works in browser)",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > div:nth-of-type(1) > i",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:8430a91f": {
+    "en": "Analog Clock overlay: \n\n\t\tCountdown Mode: \n\t\tCountdown Goal:\n\t\tDate: \n\t\tTime:",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:71519ad9": {
+    "en": "Clock",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:e0ed044e": {
+    "en": "First LED:  Last LED: \n\t\t\t12h LED: \n\t\t\tShow 5min marks: \n\t\t\tSeconds (as trail): \n\t\t\tShow clock overlay only if all LEDs are solid black:",
+    "file": "settings_time.htm",
+    "path": "div#cac",
+    "type": "html_text",
+    "translation": "首个 LED:  末个 LED: \n\t\t\t12点位 LED: \n\t\t\t显示 5 分钟刻度: \n\t\t\t秒针 (拖尾): \n\t\t\t仅在所有 LED 为纯黑时显示时钟叠加:"
+  },
+  "html:settings_time.htm:a913c961": {
+    "en": "20--",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > nowrap:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:0b6b48f0": {
+    "en": "::",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > nowrap:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:b1ccb468": {
+    "en": "Macro Presets",
+    "file": "settings_time.htm",
+    "path": "form#form_s > h2:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:4889c372": {
+    "en": "Presets can be used as macros for both JSON and HTTP API commands.\n\tEnter the preset ID below.",
+    "file": "settings_time.htm",
+    "path": "form#form_s > i:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:b883b860": {
+    "en": "Use 0 for the default action instead of a preset",
+    "file": "settings_time.htm",
+    "path": "form#form_s > i:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:bebdf44a": {
+    "en": "JSON API",
+    "file": "settings_time.htm",
+    "path": "form#form_s > a:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:fcebcbb2": {
+    "en": "HTTP API",
+    "file": "settings_time.htm",
+    "path": "form#form_s > a:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:a76857e2": {
+    "en": "Countdown-Over Preset: \n\t\tTimed-Light-Over Presets: \n\t\tAlexa On/Off Preset:",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:05ab51f4": {
+    "en": "Timer & Alexa Presets",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:c81f2c90": {
+    "en": "Button (switch) Action Presets",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:5caad553": {
+    "en": "Analog Button setup",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > a",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:b06cc9f7": {
+    "en": "Time-Controlled Presets",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:5ae586b8": {
+    "en": "Add Timer",
+    "file": "settings_time.htm",
+    "path": "form#form_s > div.sec > div > button",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:da4c1428": {
+    "en": "Back",
+    "file": "settings_time.htm",
+    "path": "form#form_s > button:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_time.htm:c854b5df": {
+    "en": "Save",
+    "file": "settings_time.htm",
+    "path": "form#form_s > button:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_ui.htm:b63b0eba": {
+    "en": "UI Settings",
+    "file": "settings_ui.htm",
+    "path": "html > head > title",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_ui.htm:16ff2eae": {
+    "en": "Back",
+    "file": "settings_ui.htm",
+    "path": "form#form_s > div.toprow > button:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_ui.htm:a39fed36": {
+    "en": "Save",
+    "file": "settings_ui.htm",
+    "path": "form#form_s > div.toprow > button:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_ui.htm:b2e01e14": {
+    "en": "✔ Local UI settings saved!",
+    "file": "settings_ui.htm",
+    "path": "span#lssuc",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_ui.htm:f2c399f5": {
+    "en": "⚠ Could not access local storage. Make sure it is enabled in your browser.",
+    "file": "settings_ui.htm",
+    "path": "span#lserr",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_ui.htm:6ef5f3d1": {
+    "en": "User Interface",
+    "file": "settings_ui.htm",
+    "path": "form#form_s > h2",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_ui.htm:a4bd380d": {
+    "en": "Device Name: \n\t\tEnable simplified UI:",
+    "file": "settings_ui.htm",
+    "path": "form#form_s > div.sec",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_ui.htm:612e9563": {
+    "en": ": \n: \n: \n: \n: \n: \n: \n: \n: \n: \n\t\tI hate dark mode: \n\n: \n: \n\n\n: \n: \n\t\tBG image:  \n: \n\n\n\n:",
+    "file": "settings_ui.htm",
+    "path": "form#form_s > div.sec",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_ui.htm:080f07f1": {
+    "en": "The following UI customization settings are unique both to the WLED device and this browser.\n\t\tYou will need to set them again if using a different browser, device or WLED IP address.\n\t\tRefresh the main UI to apply changes.",
+    "file": "settings_ui.htm",
+    "path": "form#form_s > div.sec > i",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_ui.htm:03c74540": {
+    "en": "Loading settings...",
+    "file": "settings_ui.htm",
+    "path": "div#gen",
+    "type": "html_text",
+    "translation": "加载设置中..."
+  },
+  "html:settings_ui.htm:99d55921": {
+    "en": "UI Appearance",
+    "file": "settings_ui.htm",
+    "path": "form#form_s > div.sec > h3:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_ui.htm:cf3bb8fb": {
+    "en": "Why would you?",
+    "file": "settings_ui.htm",
+    "path": "span#idonthateyou > i",
+    "type": "html_text",
+    "translation": "为什么要这样呢？"
+  },
+  "html:settings_ui.htm:d0d134c3": {
+    "en": "Custom CSS:",
+    "file": "settings_ui.htm",
+    "path": "div#skin",
+    "type": "html_text",
+    "translation": "自定义CSS:"
+  },
+  "html:settings_ui.htm:1dc4bf6a": {
+    "en": "UI Background",
+    "file": "settings_ui.htm",
+    "path": "form#form_s > div.sec > h3:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_ui.htm:de6082b9": {
+    "en": ": \n:",
+    "file": "settings_ui.htm",
+    "path": "div#NoImage",
+    "type": "html_text",
+    "translation": "：\n："
+  },
+  "html:settings_ui.htm:ab6e6d51": {
+    "en": "Random BG image settings",
+    "file": "settings_ui.htm",
+    "path": "div#NoImage > h4",
+    "type": "html_text",
+    "translation": "随机背景图片设置"
+  },
+  "html:settings_ui.htm:5a781469": {
+    "en": "Holidays:",
+    "file": "settings_ui.htm",
+    "path": "div#holidays",
+    "type": "html_text",
+    "translation": "节假日:"
+  },
+  "html:settings_ui.htm:c20e6bba": {
+    "en": "Clear local storage",
+    "file": "settings_ui.htm",
+    "path": "form#form_s > button:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_ui.htm:e6015edf": {
+    "en": "Back",
+    "file": "settings_ui.htm",
+    "path": "form#form_s > button:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_ui.htm:8bffe15b": {
+    "en": "Save",
+    "file": "settings_ui.htm",
+    "path": "form#form_s > button:nth-of-type(3)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_um.htm:75f8af00": {
+    "en": "Usermod Settings",
+    "file": "settings_um.htm",
+    "path": "html > head > title",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_um.htm:f748a7a6": {
+    "en": "Back",
+    "file": "settings_um.htm",
+    "path": "form#form_s > div.toprow > button:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_um.htm:5b93533b": {
+    "en": "Save",
+    "file": "settings_um.htm",
+    "path": "form#form_s > div.toprow > button:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_um.htm:dd095fbc": {
+    "en": "✔ Configuration saved!",
+    "file": "settings_um.htm",
+    "path": "span#lssuc",
+    "type": "html_text",
+    "translation": "✔ 配置已保存！"
+  },
+  "html:settings_um.htm:7b042292": {
+    "en": "⚠ Could not load configuration.",
+    "file": "settings_um.htm",
+    "path": "span#lserr",
+    "type": "html_text",
+    "translation": "⚠ 无法加载配置。"
+  },
+  "html:settings_um.htm:0a1b212a": {
+    "en": "Usermod Setup",
+    "file": "settings_um.htm",
+    "path": "form#form_s > h2",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_um.htm:4d92d910": {
+    "en": "SDA:\n\t\t\tSCL:\n\n\n\t\t\tMOSI:\n\t\t\tMISO:\n\t\t\tSCLK:\n\n\t\t\tReboot after save?",
+    "file": "settings_um.htm",
+    "path": "form#form_s > div.sec",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_um.htm:3aa9288f": {
+    "en": "Global IC & SPI",
+    "file": "settings_um.htm",
+    "path": "form#form_s > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_um.htm:ffae3c7e": {
+    "en": "IC GPIOs (HW)",
+    "file": "settings_um.htm",
+    "path": "form#form_s > div.sec > b:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_um.htm:4f92526d": {
+    "en": "SDA",
+    "file": "settings_um.htm",
+    "path": "form#form_s > div.sec > input.s",
+    "type": "html_placeholder",
+    "attr": "placeholder",
+    "translation": ""
+  },
+  "html:settings_um.htm:8883f70b": {
+    "en": "SCL",
+    "file": "settings_um.htm",
+    "path": "form#form_s > div.sec > input.s",
+    "type": "html_placeholder",
+    "attr": "placeholder",
+    "translation": ""
+  },
+  "html:settings_um.htm:c169d002": {
+    "en": "SPI GPIOs (HW)",
+    "file": "settings_um.htm",
+    "path": "form#form_s > div.sec > b:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_um.htm:8fd72524": {
+    "en": "only changable on ESP32",
+    "file": "settings_um.htm",
+    "path": "form#form_s > div.sec > i.warn",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_um.htm:689285d6": {
+    "en": "MOSI",
+    "file": "settings_um.htm",
+    "path": "form#form_s > div.sec > input.s",
+    "type": "html_placeholder",
+    "attr": "placeholder",
+    "translation": ""
+  },
+  "html:settings_um.htm:3f50a33f": {
+    "en": "MISO",
+    "file": "settings_um.htm",
+    "path": "form#form_s > div.sec > input.s",
+    "type": "html_placeholder",
+    "attr": "placeholder",
+    "translation": ""
+  },
+  "html:settings_um.htm:45e83b96": {
+    "en": "SCLK",
+    "file": "settings_um.htm",
+    "path": "form#form_s > div.sec > input.s",
+    "type": "html_placeholder",
+    "attr": "placeholder",
+    "translation": ""
+  },
+  "html:settings_um.htm:5e21a73a": {
+    "en": "change requires reboot!",
+    "file": "settings_um.htm",
+    "path": "form#form_s > div.sec > i.warn",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_um.htm:09bf65ac": {
+    "en": "Loading settings...",
+    "file": "settings_um.htm",
+    "path": "div#um",
+    "type": "html_text",
+    "translation": "加载设置中..."
+  },
+  "html:settings_um.htm:6fae0aad": {
+    "en": "Back",
+    "file": "settings_um.htm",
+    "path": "form#form_s > button:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_um.htm:41bbc8be": {
+    "en": "Save",
+    "file": "settings_um.htm",
+    "path": "form#form_s > button:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:21642b3b": {
+    "en": "WiFi Settings",
+    "file": "settings_wifi.htm",
+    "path": "html > head > title",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:0bfa992f": {
+    "en": "Back",
+    "file": "settings_wifi.htm",
+    "path": "form#form_s > div.toprow > button:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:c66477f0": {
+    "en": "Save & Connect",
+    "file": "settings_wifi.htm",
+    "path": "form#form_s > div.toprow > button:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:8f232ceb": {
+    "en": "WiFi & Network Settings",
+    "file": "settings_wifi.htm",
+    "path": "form#form_s > h2",
+    "type": "html_text",
+    "translation": "WiFi 和网络设置"
+  },
+  "html:settings_wifi.htm:dc1718e7": {
+    "en": "Wireless network",
+    "file": "settings_wifi.htm",
+    "path": "form#form_s > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:439d6e58": {
+    "en": "Scan",
+    "file": "settings_wifi.htm",
+    "path": "button#scan",
+    "type": "html_text",
+    "translation": "扫描"
+  },
+  "html:settings_wifi.htm:e67af735": {
+    "en": "Ethernet Type",
+    "file": "settings_wifi.htm",
+    "path": "div#ethd > h3",
+    "type": "html_text",
+    "translation": "以太网类型"
+  },
+  "html:settings_wifi.htm:b33feb5a": {
+    "en": "IoTorero/ESP32Deux/RGB2Go",
+    "file": "settings_wifi.htm",
+    "path": "div#ethd > select > option:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:183a2e78": {
+    "en": "ABC! WLED V43 & compatible",
+    "file": "settings_wifi.htm",
+    "path": "div#ethd > select > option:nth-of-type(3)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:9c8d9a65": {
+    "en": "ESP32-POE",
+    "file": "settings_wifi.htm",
+    "path": "div#ethd > select > option:nth-of-type(4)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:4113d3dd": {
+    "en": "ESP32-POE-WROVER",
+    "file": "settings_wifi.htm",
+    "path": "div#ethd > select > option:nth-of-type(5)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:812cf500": {
+    "en": "KIT-VE",
+    "file": "settings_wifi.htm",
+    "path": "div#ethd > select > option:nth-of-type(6)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:077fed5b": {
+    "en": "LILYGO T-POE Pro",
+    "file": "settings_wifi.htm",
+    "path": "div#ethd > select > option:nth-of-type(7)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:ce71a7d8": {
+    "en": "QuinLED Uno/Quad",
+    "file": "settings_wifi.htm",
+    "path": "div#ethd > select > option:nth-of-type(8)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:6867d137": {
+    "en": "QuinLED Octa & T-ETH-POE",
+    "file": "settings_wifi.htm",
+    "path": "div#ethd > select > option:nth-of-type(9)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:2f599578": {
+    "en": "QuinLED v4 Uno/Quad",
+    "file": "settings_wifi.htm",
+    "path": "div#ethd > select > option:nth-of-type(10)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:108265a3": {
+    "en": "QuinLED v4 Octa",
+    "file": "settings_wifi.htm",
+    "path": "div#ethd > select > option:nth-of-type(11)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:fe928a5e": {
+    "en": "Serg74-ETH32",
+    "file": "settings_wifi.htm",
+    "path": "div#ethd > select > option:nth-of-type(12)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:3103f6fb": {
+    "en": "TwilightLord-ESP32",
+    "file": "settings_wifi.htm",
+    "path": "div#ethd > select > option:nth-of-type(13)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:352a01b9": {
+    "en": "WESP32",
+    "file": "settings_wifi.htm",
+    "path": "div#ethd > select > option:nth-of-type(14)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:e86d79a9": {
+    "en": "WT32-ETH01",
+    "file": "settings_wifi.htm",
+    "path": "div#ethd > select > option:nth-of-type(15)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:2afb4d2e": {
+    "en": "Gledopto",
+    "file": "settings_wifi.htm",
+    "path": "div#ethd > select > option:nth-of-type(16)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:84c51348": {
+    "en": "DNS server address:\n...\n\n\t\tmDNS address (leave empty for no mDNS):\n\t\thttp://  .local\n\t\tClient IP:",
+    "file": "settings_wifi.htm",
+    "path": "form#form_s > div.sec",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:dbddde77": {
+    "en": "DNS & mDNS",
+    "file": "settings_wifi.htm",
+    "path": "form#form_s > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:f7579357": {
+    "en": "Not connected",
+    "file": "settings_wifi.htm",
+    "path": "form#form_s > div.sec > span.sip",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:4f7fe98e": {
+    "en": "AP SSID (leave empty for no AP): \n\t\tHide AP name: \n\t\tAP password (leave empty for open): \n\t\tAccess Point WiFi channel: \n\t\tAP opens:\n\t\t\n\t\tAP IP:",
+    "file": "settings_wifi.htm",
+    "path": "form#form_s > div.sec",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:5c75a5b3": {
+    "en": "Configure Access Point",
+    "file": "settings_wifi.htm",
+    "path": "form#form_s > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:847c433f": {
+    "en": "Empty or min. 8 characters",
+    "file": "settings_wifi.htm",
+    "path": "form#form_s > div.sec > input:nth-of-type(3)",
+    "type": "html_title",
+    "attr": "title",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:28ebff7c": {
+    "en": "No connection after boot",
+    "file": "settings_wifi.htm",
+    "path": "form#form_s > div.sec > select > option:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:9cb614c1": {
+    "en": "Disconnected",
+    "file": "settings_wifi.htm",
+    "path": "form#form_s > div.sec > select > option:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:4ff6d101": {
+    "en": "Always",
+    "file": "settings_wifi.htm",
+    "path": "form#form_s > div.sec > select > option:nth-of-type(3)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:4cd82586": {
+    "en": "Never (not recommended)",
+    "file": "settings_wifi.htm",
+    "path": "form#form_s > div.sec > select > option:nth-of-type(4)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:0a98badd": {
+    "en": "Temporary (no connection after boot)",
+    "file": "settings_wifi.htm",
+    "path": "form#form_s > div.sec > select > option:nth-of-type(5)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:e753e0af": {
+    "en": "Not active",
+    "file": "settings_wifi.htm",
+    "path": "form#form_s > div.sec > span.sip",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:e1e2e838": {
+    "en": "Force 802.11g mode (ESP8266 only): \n\t\tDisable WiFi sleep:",
+    "file": "settings_wifi.htm",
+    "path": "form#form_s > div.sec",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:80b2f50e": {
+    "en": "WiFi Power",
+    "file": "settings_wifi.htm",
+    "path": "form#form_s > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:918375dc": {
+    "en": "Disabling WiFi sleep increases power consumption\n\t\tbut can help with connectivity issues and sync.",
+    "file": "settings_wifi.htm",
+    "path": "form#form_s > div.sec > i",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:bd894fd8": {
+    "en": "Max. TX power:",
+    "file": "settings_wifi.htm",
+    "path": "div#tx",
+    "type": "html_text",
+    "translation": "最大发射功率:"
+  },
+  "html:settings_wifi.htm:cd9f0dd3": {
+    "en": "19.5 dBm",
+    "file": "settings_wifi.htm",
+    "path": "div#tx > select > option:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:4c79b98b": {
+    "en": "19 dBm",
+    "file": "settings_wifi.htm",
+    "path": "div#tx > select > option:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:2d76397a": {
+    "en": "18.5 dBm",
+    "file": "settings_wifi.htm",
+    "path": "div#tx > select > option:nth-of-type(3)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:5dc0f382": {
+    "en": "17 dBm",
+    "file": "settings_wifi.htm",
+    "path": "div#tx > select > option:nth-of-type(4)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:03c192e6": {
+    "en": "15 dBm",
+    "file": "settings_wifi.htm",
+    "path": "div#tx > select > option:nth-of-type(5)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:ba1daed0": {
+    "en": "13 dBm",
+    "file": "settings_wifi.htm",
+    "path": "div#tx > select > option:nth-of-type(6)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:868da88b": {
+    "en": "11 dBm",
+    "file": "settings_wifi.htm",
+    "path": "div#tx > select > option:nth-of-type(7)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:428352a4": {
+    "en": "8.5 dBm",
+    "file": "settings_wifi.htm",
+    "path": "div#tx > select > option:nth-of-type(8)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:0905ee77": {
+    "en": "7 dBm",
+    "file": "settings_wifi.htm",
+    "path": "div#tx > select > option:nth-of-type(9)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:e4640d57": {
+    "en": "5 dBm",
+    "file": "settings_wifi.htm",
+    "path": "div#tx > select > option:nth-of-type(10)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:95f81564": {
+    "en": "2 dBm",
+    "file": "settings_wifi.htm",
+    "path": "div#tx > select > option:nth-of-type(11)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:d17d3a57": {
+    "en": "WARNING: Modifying TX power may render device unreachable.",
+    "file": "settings_wifi.htm",
+    "path": "div#tx > i.warn",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:f4b3271f": {
+    "en": "ESP-NOW Wireless",
+    "file": "settings_wifi.htm",
+    "path": "form#form_s > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:0ae99d8b": {
+    "en": "This firmware build does not include ESP-NOW support.",
+    "file": "settings_wifi.htm",
+    "path": "div#NoESPNOW > i.warn",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:506b69dc": {
+    "en": "Enable ESP-NOW:",
+    "file": "settings_wifi.htm",
+    "path": "div#ESPNOW",
+    "type": "html_text",
+    "translation": "启用 ESP-NOW:"
+  },
+  "html:settings_wifi.htm:39fdc62e": {
+    "en": "Listen for events over ESP-NOW\n\t\t\tKeep disabled if not using a remote or ESP-NOW sync, increases power consumption.",
+    "file": "settings_wifi.htm",
+    "path": "div#ESPNOW > i",
+    "type": "html_text",
+    "translation": "通过 ESP-NOW 监听事件\n\t\t\t\t\t如果不使用遥控器或 ESP-NOW 同步，请保持禁用，否则会增加功耗。"
+  },
+  "html:settings_wifi.htm:03e8ba8f": {
+    "en": "Last device seen: \n\n\t\t\t\tLinked MACs (10 max):",
+    "file": "settings_wifi.htm",
+    "path": "div#rlc",
+    "type": "html_text",
+    "translation": "最后发现的设备: \n\n\t\t\t\t已链接 MAC（最多 10 个）:"
+  },
+  "html:settings_wifi.htm:c57e89fc": {
+    "en": "Back",
+    "file": "settings_wifi.htm",
+    "path": "form#form_s > button:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:settings_wifi.htm:0aa61b22": {
+    "en": "Save & Connect",
+    "file": "settings_wifi.htm",
+    "path": "form#form_s > button:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:update.htm:e8d6cbe6": {
+    "en": "WLED Update",
+    "file": "update.htm",
+    "path": "html > head > title",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:update.htm:8a3b6f74": {
+    "en": "Help",
+    "file": "update.htm",
+    "path": "div#toprow > div.helpB > button",
+    "type": "html_title",
+    "attr": "title",
+    "translation": ""
+  },
+  "html:update.htm:792cd4ff": {
+    "en": "Help",
+    "file": "update.htm",
+    "path": "div#toprow > div.helpB > button",
+    "type": "html_aria-label",
+    "attr": "aria-label",
+    "translation": ""
+  },
+  "html:update.htm:eae62b99": {
+    "en": "Back",
+    "file": "update.htm",
+    "path": "div#toprow > button",
+    "type": "html_text",
+    "translation": "返回"
+  },
+  "html:update.htm:54e7b2fd": {
+    "en": "WLED Software Update",
+    "file": "update.htm",
+    "path": "form#upd > div.sec > h2",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:update.htm:4e2f46c4": {
+    "en": "Installed version: \n\t\tRelease:",
+    "file": "update.htm",
+    "path": "form#upd > div.sec > p",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:update.htm:3f71022f": {
+    "en": "Loading...",
+    "file": "update.htm",
+    "path": "form#upd > div.sec > p > span.sip.installed-version",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:update.htm:b7703085": {
+    "en": "Loading...",
+    "file": "update.htm",
+    "path": "form#upd > div.sec > p > span.sip.release-name",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:update.htm:afea8bbf": {
+    "en": "Latest release: Checking...",
+    "file": "update.htm",
+    "path": "span#Norelease-download",
+    "type": "html_text",
+    "translation": "最新发行版: 检查中..."
+  },
+  "html:update.htm:e54c4170": {
+    "en": "Latest version:",
+    "file": "update.htm",
+    "path": "span#release-download",
+    "type": "html_text",
+    "translation": "最新版本:"
+  },
+  "html:update.htm:7876fb1a": {
+    "en": "View latest",
+    "file": "update.htm",
+    "path": "span#release-download > a.release-repo > img.release-badge",
+    "type": "html_alt",
+    "attr": "alt",
+    "translation": ""
+  },
+  "html:update.htm:0df7f2f2": {
+    "en": "Auto update",
+    "file": "update.htm",
+    "path": "button#autoUpdBtn",
+    "type": "html_text",
+    "translation": "自动更新"
+  },
+  "html:update.htm:7106c413": {
+    "en": "Manual upload",
+    "file": "update.htm",
+    "path": "form#upd > div.sec > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:update.htm:4859a4b6": {
+    "en": "Ignore firmware validation",
+    "file": "update.htm",
+    "path": "form#upd > div.sec > label",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:update.htm:9ec6ecfb": {
+    "en": "Upload",
+    "file": "update.htm",
+    "path": "form#upd > div.sec > button",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:update.htm:cc1d5754": {
+    "en": "Revert update",
+    "file": "update.htm",
+    "path": "button#rev",
+    "type": "html_text",
+    "translation": "回退更新"
+  },
+  "html:update.htm:b273daf7": {
+    "en": "Bootloader Update",
+    "file": "update.htm",
+    "path": "div#bootupd > h2",
+    "type": "html_text",
+    "translation": "引导加载程序更新"
+  },
+  "html:update.htm:6c3ebf69": {
+    "en": "Only upload verified ESP32 bootloader files!",
+    "file": "update.htm",
+    "path": "div#bootupd > form",
+    "type": "html_text",
+    "translation": "仅上传经过验证的 ESP32 引导加载程序文件!"
+  },
+  "html:update.htm:95f45d9f": {
+    "en": "Warning:",
+    "file": "update.htm",
+    "path": "div#bootupd > form > b",
+    "type": "html_text",
+    "translation": "警告："
+  },
+  "html:update.htm:9db76e2c": {
+    "en": "Update Bootloader",
+    "file": "update.htm",
+    "path": "div#bootupd > form > button",
+    "type": "html_text",
+    "translation": "更新引导加载程序"
+  },
+  "html:update.htm:b512f53c": {
+    "en": "Please do not close or refresh the page :)",
+    "file": "update.htm",
+    "path": "div#Noupd",
+    "type": "html_text",
+    "translation": "请不要关闭或刷新页面 :)"
+  },
+  "html:update.htm:f52aa016": {
+    "en": "Updating...",
+    "file": "update.htm",
+    "path": "div#Noupd > b",
+    "type": "html_text",
+    "translation": "更新中..."
+  },
+  "html:update.htm:5a558f91": {
+    "en": "Back",
+    "file": "update.htm",
+    "path": "button#backbtn",
+    "type": "html_text",
+    "translation": "返回"
+  },
+  "html:usermod.htm:2326bb6d": {
+    "en": "No usermod custom web page set.",
+    "file": "usermod.htm",
+    "path": "html > body",
+    "type": "html_text",
+    "translation": "未设置用户模块自定义网页。"
+  },
+  "html:welcome.htm:9301ae18": {
+    "en": "Welcome!",
+    "file": "welcome.htm",
+    "path": "html > head > title",
+    "type": "html_text",
+    "translation": "欢迎！"
+  },
+  "html:welcome.htm:a026f36f": {
+    "en": "Connect to your local WiFi here!",
+    "file": "welcome.htm",
+    "path": "html > body > div.main",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:welcome.htm:3fa034e8": {
+    "en": "Welcome to WLED!",
+    "file": "welcome.htm",
+    "path": "html > body > div.main > h1",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:welcome.htm:436ee014": {
+    "en": "A versatile tool for controlling LEDs",
+    "file": "welcome.htm",
+    "path": "html > body > div.main > h3",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:welcome.htm:da0375cf": {
+    "en": "Find out more at wled.me",
+    "file": "welcome.htm",
+    "path": "html > body > div.main > h4",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:welcome.htm:d4a9d435": {
+    "en": "Next steps:",
+    "file": "welcome.htm",
+    "path": "html > body > div.main > b",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:welcome.htm:52ef5069": {
+    "en": "WiFi settings",
+    "file": "welcome.htm",
+    "path": "html > body > div.main > button:nth-of-type(1)",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:welcome.htm:89cd2e9f": {
+    "en": "Just trying this out in AP mode?",
+    "file": "welcome.htm",
+    "path": "html > body > div.main > i",
+    "type": "html_text",
+    "translation": ""
+  },
+  "html:welcome.htm:073d4455": {
+    "en": "To the controls!",
+    "file": "welcome.htm",
+    "path": "html > body > div.main > button:nth-of-type(2)",
+    "type": "html_text",
+    "translation": ""
   }
 }

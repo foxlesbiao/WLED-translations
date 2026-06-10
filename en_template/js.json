@@ -1,67 +1,3398 @@
 {
-  "edit.htm": {
-    "js:edit.htm:77:ef93d8c8": "<img src=",
-    "js:edit.htm:106:13ac279e": "Upload File",
-    "js:edit.htm:107:d7d44f0b": "Clear",
-    "js:edit.htm:108:7ab456d2": "Save",
-    "js:edit.htm:109:3e318637": "Back to the controls",
-    "js:edit.htm:116:316361cb": "WLED File Editor",
-    "js:edit.htm:240:5bf50a54": "by @dedehai",
-    "js:edit.htm:242:4b53c174": "by @dedehai | Memory: ${info.fs.u} KB / ${info.fs.t} KB",
-    "js:edit.htm:400:087111d9": "Invalid JSON! Please fix.",
-    "js:edit.htm:442:dc20ccf3": "Please enter a filename!"
+  "js:edit.htm:106:13ac279e": {
+    "en": "Upload File",
+    "file": "edit.htm",
+    "line": 106,
+    "type": "innerHTML"
   },
-  "settings_pininfo.htm": {
-    "js:settings_pininfo.htm:42:f84ade24": "Error loading pin info"
+  "js:edit.htm:107:d7d44f0b": {
+    "en": "Clear",
+    "file": "edit.htm",
+    "line": 107,
+    "type": "innerHTML"
   },
-  "settings_wifi.htm": {
-    "js:settings_wifi.htm:16:16380ec4": "Scanning...",
-    "js:settings_wifi.htm:69:86273a5d": "${networks[i].ssid} (${networks[i].rssi} dBm)",
-    "js:settings_wifi.htm:81:15feb6b3": "Other network...",
-    "js:settings_wifi.htm:90:77f25a22": "Scan"
+  "js:edit.htm:108:7ab456d2": {
+    "en": "Save",
+    "file": "edit.htm",
+    "line": 108,
+    "type": "innerHTML"
   },
-  "settings_um.htm": {
-    "js:settings_um.htm:53:098d98aa": "No Usermods installed."
+  "js:edit.htm:109:3e318637": {
+    "en": "Back to the controls",
+    "file": "edit.htm",
+    "line": 109,
+    "type": "innerHTML"
   },
-  "settings_2D.htm": {
-    "js:settings_2D.htm:240:9833976c": "Matrix Dimensions (W*H=LC):"
+  "js:edit.htm:116:316361cb": {
+    "en": "WLED File Editor",
+    "file": "edit.htm",
+    "line": 116,
+    "type": "innerHTML"
   },
-  "settings_leds.htm": {
-    "js:settings_leds.htm:106:8ed1c671": "Sorry, pins ${JSON.stringify(d.ro_gpio)} are input only.",
-    "js:settings_leds.htm:119:2659be93": "Pin conflict between ${LC.name}/${nList[j].name}!",
-    "js:settings_leds.htm:139:ddf259ef": "Invalid Bus-config",
-    "js:settings_leds.htm:147:d9c0df1b": "HUB75 error: panels≠rows×cols",
-    "js:settings_leds.htm:148:315a9b99": "HUB75 error: height >= 64, only single panel allowed",
-    "js:settings_leds.htm:150:26a7ab01": "HUB75 changes require a reboot",
-    "js:settings_leds.htm:306:a0b9c645": "<br>No. of Panels:",
-    "js:settings_leds.htm:307:0fbf6431": "rows x cols:",
-    "js:settings_leds.htm:475:c71afabe": "Hardware channels used: RMT ${usage.rmtUsed}/${maxRMT}, I2S ${usage.i2sUsed}/${maxI2S}",
-    "js:settings_leds.htm:751:02258034": "Please select a JSON file first!",
-    "js:settings_leds.htm:501:complex": "80% of max LED memory",
-    "js:settings_leds.htm:501:complex2": "WARNING: using over"
+  "js:edit.htm:128:80ef154b": {
+    "en": "ERROR",
+    "file": "edit.htm",
+    "line": 128,
+    "type": "alert"
   },
-  "settings_time.htm": {
-    "js:settings_time.htm:89:bc9d682e": "<thead><tr><th>En.</th><th>Type</th><th>Hour</th><th>Minute</th><th></th></tr></thead>"
+  "js:edit.htm:130:8a5f30f6": {
+    "en": "Upload successful!",
+    "file": "edit.htm",
+    "line": 130,
+    "type": "showToast"
   },
-  "settings_dmx.htm": {
-    "js:settings_dmx.htm:14:54aa4514": "<span id=CH"
+  "js:edit.htm:168:fcd2de09": {
+    "en": "Delete",
+    "file": "edit.htm",
+    "line": 168,
+    "type": "confirm"
   },
-  "settings_ui.htm": {
-    "js:settings_ui.htm:125:fec84dc1": "&#9888; Settings JSON parsing failed. (",
-    "js:settings_ui.htm:146:3cd0309a": "&#9888; Settings JSON saving failed. ("
+  "js:edit.htm:170:ca33320c": {
+    "en": "ERROR",
+    "file": "edit.htm",
+    "line": 170,
+    "type": "alert"
   },
-  "update.htm": {
-    "js:update.htm:9:89728d5f": "Revert!",
-    "js:update.htm:21:8bbb50c5": "${data.brand} ${data.ver} (${data.vid})",
-    "js:update.htm:40:f270c08d": "<a href=",
-    "js:update.htm:55:4cdfbc6d": "Current bootloader SHA256: \\n",
-    "js:update.htm:62:6385f2b5": "Unknown",
-    "js:update.htm:63:f922acff": "Unknown",
-    "js:update.htm:81:c6663660": "No release repository available for this build.",
-    "js:update.htm:85:d1becd1a": "Checking GitHub for latest release...",
-    "js:update.htm:94:3e5b508d": "Firmware not found (*${assetSuffix}). Available: ${available}",
-    "js:update.htm:98:a0f84d1f": "Downloading ${asset.name} (${Math.round(asset.size/1024)} KB)...",
-    "js:update.htm:107:b23eb9ac": "Downloaded ${asset.name}. Uploading to device...",
-    "js:update.htm:111:7b96534d": "Auto-update failed:"
+  "js:edit.htm:240:5bf50a54": {
+    "en": "by @dedehai",
+    "file": "edit.htm",
+    "line": 240,
+    "type": "textContent"
+  },
+  "js:edit.htm:242:4b53c174": {
+    "en": "by @dedehai | Memory: ${info.fs.u} KB / ${info.fs.t} KB",
+    "file": "edit.htm",
+    "line": 242,
+    "type": "textContent"
+  },
+  "js:edit.htm:242:ac95865b": {
+    "en": "by @dedehai | Memory:",
+    "file": "edit.htm",
+    "line": 242,
+    "type": "template"
+  },
+  "js:edit.htm:242:e742924a": {
+    "en": "KB /",
+    "file": "edit.htm",
+    "line": 242,
+    "type": "template"
+  },
+  "js:edit.htm:400:087111d9": {
+    "en": "Invalid JSON! Please fix.",
+    "file": "edit.htm",
+    "line": 400,
+    "type": "alert"
+  },
+  "js:edit.htm:442:dc20ccf3": {
+    "en": "Please enter a filename!",
+    "file": "edit.htm",
+    "line": 442,
+    "type": "alert"
+  },
+  "js:liveview.htm:60:1271b6ea": {
+    "en": "rgb(",
+    "file": "liveview.htm",
+    "line": 60,
+    "type": "template"
+  },
+  "js:liveviewws2D.htm:34:dd765917": {
+    "en": "rgb(",
+    "file": "liveviewws2D.htm",
+    "line": 34,
+    "type": "template"
+  },
+  "js:settings_2D.htm:47:b40b26ec": {
+    "en": "Top",
+    "file": "settings_2D.htm",
+    "line": 47,
+    "type": "option"
+  },
+  "js:settings_2D.htm:48:0c72ff0f": {
+    "en": "Bottom",
+    "file": "settings_2D.htm",
+    "line": 48,
+    "type": "option"
+  },
+  "js:settings_2D.htm:50:bd9521b1": {
+    "en": "Left",
+    "file": "settings_2D.htm",
+    "line": 50,
+    "type": "option"
+  },
+  "js:settings_2D.htm:51:8fde2705": {
+    "en": "Right",
+    "file": "settings_2D.htm",
+    "line": 51,
+    "type": "option"
+  },
+  "js:settings_2D.htm:54:47ece41a": {
+    "en": "Horizontal",
+    "file": "settings_2D.htm",
+    "line": 54,
+    "type": "option"
+  },
+  "js:settings_2D.htm:55:3243f2a1": {
+    "en": "Vertical",
+    "file": "settings_2D.htm",
+    "line": 55,
+    "type": "option"
+  },
+  "js:settings_2D.htm:240:9833976c": {
+    "en": "Matrix Dimensions (W*H=LC):",
+    "file": "settings_2D.htm",
+    "line": 240,
+    "type": "innerHTML"
+  },
+  "js:settings_dmx.htm:14:7a39e58e": {
+    "en": "Set to 0",
+    "file": "settings_dmx.htm",
+    "line": 14,
+    "type": "option"
+  },
+  "js:settings_dmx.htm:14:3af986c3": {
+    "en": "Red",
+    "file": "settings_dmx.htm",
+    "line": 14,
+    "type": "option"
+  },
+  "js:settings_dmx.htm:14:7c877927": {
+    "en": "Green",
+    "file": "settings_dmx.htm",
+    "line": 14,
+    "type": "option"
+  },
+  "js:settings_dmx.htm:14:e820b05a": {
+    "en": "Blue",
+    "file": "settings_dmx.htm",
+    "line": 14,
+    "type": "option"
+  },
+  "js:settings_dmx.htm:14:a2ea1881": {
+    "en": "White",
+    "file": "settings_dmx.htm",
+    "line": 14,
+    "type": "option"
+  },
+  "js:settings_dmx.htm:14:fd761e8f": {
+    "en": "Shutter (Brightness)",
+    "file": "settings_dmx.htm",
+    "line": 14,
+    "type": "option"
+  },
+  "js:settings_dmx.htm:14:45a4cdb5": {
+    "en": "Set to 255",
+    "file": "settings_dmx.htm",
+    "line": 14,
+    "type": "option"
+  },
+  "js:settings_leds.htm:100:4c19f2e8": {
+    "en": "Sorry, pins ${JSON.stringify(p)} can",
+    "file": "settings_leds.htm",
+    "line": 100,
+    "type": "alert"
+  },
+  "js:settings_leds.htm:100:7074e179": {
+    "en": "Sorry, pins",
+    "file": "settings_leds.htm",
+    "line": 100,
+    "type": "template"
+  },
+  "js:settings_leds.htm:100:54165162": {
+    "en": "can't be used.",
+    "file": "settings_leds.htm",
+    "line": 100,
+    "type": "template"
+  },
+  "js:settings_leds.htm:106:8ed1c671": {
+    "en": "Sorry, pins ${JSON.stringify(d.ro_gpio)} are input only.",
+    "file": "settings_leds.htm",
+    "line": 106,
+    "type": "alert"
+  },
+  "js:settings_leds.htm:106:75605589": {
+    "en": "Sorry, pins",
+    "file": "settings_leds.htm",
+    "line": 106,
+    "type": "template"
+  },
+  "js:settings_leds.htm:106:bc3e7bc5": {
+    "en": "are input only.",
+    "file": "settings_leds.htm",
+    "line": 106,
+    "type": "template"
+  },
+  "js:settings_leds.htm:119:2659be93": {
+    "en": "Pin conflict between ${LC.name}/${nList[j].name}!",
+    "file": "settings_leds.htm",
+    "line": 119,
+    "type": "alert"
+  },
+  "js:settings_leds.htm:119:03585e0c": {
+    "en": "Pin conflict between",
+    "file": "settings_leds.htm",
+    "line": 119,
+    "type": "template"
+  },
+  "js:settings_leds.htm:139:ddf259ef": {
+    "en": "Invalid Bus-config",
+    "file": "settings_leds.htm",
+    "line": 139,
+    "type": "alert"
+  },
+  "js:settings_leds.htm:147:d9c0df1b": {
+    "en": "HUB75 error: panels≠rows×cols",
+    "file": "settings_leds.htm",
+    "line": 147,
+    "type": "template"
+  },
+  "js:settings_leds.htm:148:315a9b99": {
+    "en": "HUB75 error: height >= 64, only single panel allowed",
+    "file": "settings_leds.htm",
+    "line": 148,
+    "type": "template"
+  },
+  "js:settings_leds.htm:150:26a7ab01": {
+    "en": "HUB75 changes require a reboot",
+    "file": "settings_leds.htm",
+    "line": 150,
+    "type": "alert"
+  },
+  "js:settings_leds.htm:260:53eec135": {
+    "en": "LED mem for bus",
+    "file": "settings_leds.htm",
+    "line": 260,
+    "type": "template"
+  },
+  "js:settings_leds.htm:260:ba468be6": {
+    "en": "(NPB buffers, DMA buffer per bus, WLED pixel buffers):",
+    "file": "settings_leds.htm",
+    "line": 260,
+    "type": "template"
+  },
+  "js:settings_leds.htm:307:0fbf6431": {
+    "en": "rows x cols:",
+    "file": "settings_leds.htm",
+    "line": 307,
+    "type": "innerText"
+  },
+  "js:settings_leds.htm:475:c71afabe": {
+    "en": "Hardware channels used: RMT ${usage.rmtUsed}/${maxRMT}, I2S ${usage.i2sUsed}/${maxI2S}",
+    "file": "settings_leds.htm",
+    "line": 475,
+    "type": "textContent"
+  },
+  "js:settings_leds.htm:475:91c71667": {
+    "en": "Hardware channels used: RMT",
+    "file": "settings_leds.htm",
+    "line": 475,
+    "type": "template"
+  },
+  "js:settings_leds.htm:475:776a13b3": {
+    "en": ", I2S",
+    "file": "settings_leds.htm",
+    "line": 475,
+    "type": "template"
+  },
+  "js:settings_leds.htm:491:ae43a215": {
+    "en": "linear-gradient(90deg,",
+    "file": "settings_leds.htm",
+    "line": 491,
+    "type": "template"
+  },
+  "js:settings_leds.htm:491:78ee00f8": {
+    "en": "%, #444",
+    "file": "settings_leds.htm",
+    "line": 491,
+    "type": "template"
+  },
+  "js:settings_leds.htm:491:f8576463": {
+    "en": "% 100%)",
+    "file": "settings_leds.htm",
+    "line": 491,
+    "type": "template"
+  },
+  "js:settings_leds.htm:494:740f0d64": {
+    "en": "(WARNING: using over",
+    "file": "settings_leds.htm",
+    "line": 494,
+    "type": "template"
+  },
+  "js:settings_leds.htm:549:f4394444": {
+    "en": "55mA (typ. 5V WS281x)",
+    "file": "settings_leds.htm",
+    "line": 549,
+    "type": "option"
+  },
+  "js:settings_leds.htm:550:001e9fe5": {
+    "en": "35mA (eco WS2812)",
+    "file": "settings_leds.htm",
+    "line": 550,
+    "type": "option"
+  },
+  "js:settings_leds.htm:551:b1a2b161": {
+    "en": "30mA (typ. 12V)",
+    "file": "settings_leds.htm",
+    "line": 551,
+    "type": "option"
+  },
+  "js:settings_leds.htm:552:87e920a7": {
+    "en": "12mA (WS2815)",
+    "file": "settings_leds.htm",
+    "line": 552,
+    "type": "option"
+  },
+  "js:settings_leds.htm:553:ee822779": {
+    "en": "15mA (seed/fairy pixels)",
+    "file": "settings_leds.htm",
+    "line": 553,
+    "type": "option"
+  },
+  "js:settings_leds.htm:554:6f411d8b": {
+    "en": "Custom",
+    "file": "settings_leds.htm",
+    "line": 554,
+    "type": "option"
+  },
+  "js:settings_leds.htm:561:e0a4179a": {
+    "en": "GRB",
+    "file": "settings_leds.htm",
+    "line": 561,
+    "type": "option"
+  },
+  "js:settings_leds.htm:562:e856c01b": {
+    "en": "RGB",
+    "file": "settings_leds.htm",
+    "line": 562,
+    "type": "option"
+  },
+  "js:settings_leds.htm:563:30f4bd25": {
+    "en": "BRG",
+    "file": "settings_leds.htm",
+    "line": 563,
+    "type": "option"
+  },
+  "js:settings_leds.htm:564:d653ee76": {
+    "en": "RBG",
+    "file": "settings_leds.htm",
+    "line": 564,
+    "type": "option"
+  },
+  "js:settings_leds.htm:565:b5bf4469": {
+    "en": "BGR",
+    "file": "settings_leds.htm",
+    "line": 565,
+    "type": "option"
+  },
+  "js:settings_leds.htm:566:6cb049f4": {
+    "en": "GBR",
+    "file": "settings_leds.htm",
+    "line": 566,
+    "type": "option"
+  },
+  "js:settings_leds.htm:568:6aa371ca": {
+    "en": "W & B",
+    "file": "settings_leds.htm",
+    "line": 568,
+    "type": "option"
+  },
+  "js:settings_leds.htm:568:d0e7b366": {
+    "en": "W & G",
+    "file": "settings_leds.htm",
+    "line": 568,
+    "type": "option"
+  },
+  "js:settings_leds.htm:568:981ebef3": {
+    "en": "W & R",
+    "file": "settings_leds.htm",
+    "line": 568,
+    "type": "option"
+  },
+  "js:settings_leds.htm:568:d0a4a5aa": {
+    "en": "WW & CW",
+    "file": "settings_leds.htm",
+    "line": 568,
+    "type": "option"
+  },
+  "js:settings_leds.htm:569:77b57d99": {
+    "en": "Slowest",
+    "file": "settings_leds.htm",
+    "line": 569,
+    "type": "option"
+  },
+  "js:settings_leds.htm:569:7396c103": {
+    "en": "Slow",
+    "file": "settings_leds.htm",
+    "line": 569,
+    "type": "option"
+  },
+  "js:settings_leds.htm:569:00207788": {
+    "en": "Normal",
+    "file": "settings_leds.htm",
+    "line": 569,
+    "type": "option"
+  },
+  "js:settings_leds.htm:569:8fca6b82": {
+    "en": "Fast",
+    "file": "settings_leds.htm",
+    "line": 569,
+    "type": "option"
+  },
+  "js:settings_leds.htm:569:6d2dc361": {
+    "en": "Fastest",
+    "file": "settings_leds.htm",
+    "line": 569,
+    "type": "option"
+  },
+  "js:settings_leds.htm:581:767932de": {
+    "en": "RMT",
+    "file": "settings_leds.htm",
+    "line": 581,
+    "type": "option"
+  },
+  "js:settings_leds.htm:582:0054d168": {
+    "en": "I2S",
+    "file": "settings_leds.htm",
+    "line": 582,
+    "type": "option"
+  },
+  "js:settings_leds.htm:589:83f29a2b": {
+    "en": "Brighter",
+    "file": "settings_leds.htm",
+    "line": 589,
+    "type": "option"
+  },
+  "js:settings_leds.htm:589:b415c6ba": {
+    "en": "Accurate",
+    "file": "settings_leds.htm",
+    "line": 589,
+    "type": "option"
+  },
+  "js:settings_leds.htm:589:617ba14c": {
+    "en": "Dual",
+    "file": "settings_leds.htm",
+    "line": 589,
+    "type": "option"
+  },
+  "js:settings_leds.htm:589:d7d61e3a": {
+    "en": "Max",
+    "file": "settings_leds.htm",
+    "line": 589,
+    "type": "option"
+  },
+  "js:settings_leds.htm:636:3a615964": {
+    "en": "GRB",
+    "file": "settings_leds.htm",
+    "line": 636,
+    "type": "option"
+  },
+  "js:settings_leds.htm:637:70148ce5": {
+    "en": "RGB",
+    "file": "settings_leds.htm",
+    "line": 637,
+    "type": "option"
+  },
+  "js:settings_leds.htm:638:6e1983a3": {
+    "en": "BRG",
+    "file": "settings_leds.htm",
+    "line": 638,
+    "type": "option"
+  },
+  "js:settings_leds.htm:639:0ef53ef6": {
+    "en": "RBG",
+    "file": "settings_leds.htm",
+    "line": 639,
+    "type": "option"
+  },
+  "js:settings_leds.htm:640:84c015d9": {
+    "en": "BGR",
+    "file": "settings_leds.htm",
+    "line": 640,
+    "type": "option"
+  },
+  "js:settings_leds.htm:641:bdef1a39": {
+    "en": "GBR",
+    "file": "settings_leds.htm",
+    "line": 641,
+    "type": "option"
+  },
+  "js:settings_leds.htm:644:d664cec8": {
+    "en": "Use global",
+    "file": "settings_leds.htm",
+    "line": 644,
+    "type": "option"
+  },
+  "js:settings_leds.htm:645:c7e75e8b": {
+    "en": "W & B",
+    "file": "settings_leds.htm",
+    "line": 645,
+    "type": "option"
+  },
+  "js:settings_leds.htm:646:8e2e4e1c": {
+    "en": "W & G",
+    "file": "settings_leds.htm",
+    "line": 646,
+    "type": "option"
+  },
+  "js:settings_leds.htm:647:3d070cda": {
+    "en": "W & R",
+    "file": "settings_leds.htm",
+    "line": 647,
+    "type": "option"
+  },
+  "js:settings_leds.htm:691:7bc74e9b": {
+    "en": "<div id=\"btn",
+    "file": "settings_leds.htm",
+    "line": 691,
+    "type": "template"
+  },
+  "js:settings_leds.htm:691:d2bed984": {
+    "en": "GPIO: <input type=\"number\" name=\"BT",
+    "file": "settings_leds.htm",
+    "line": 691,
+    "type": "template"
+  },
+  "js:settings_leds.htm:691:6ad36f78": {
+    "en": "\" onchange=\"UI()\" min=\"-1\" max=\"",
+    "file": "settings_leds.htm",
+    "line": 691,
+    "type": "template"
+  },
+  "js:settings_leds.htm:691:2a51c3b8": {
+    "en": "\" class=\"xs\" value=\"",
+    "file": "settings_leds.htm",
+    "line": 691,
+    "type": "template"
+  },
+  "js:settings_leds.htm:692:27fb59b5": {
+    "en": "&nbsp;<select name=\"BE",
+    "file": "settings_leds.htm",
+    "line": 692,
+    "type": "template"
+  },
+  "js:settings_leds.htm:692:f9a927ae": {
+    "en": "\" onchange=\"btnPinDd('",
+    "file": "settings_leds.htm",
+    "line": 692,
+    "type": "template"
+  },
+  "js:settings_leds.htm:692:e862893b": {
+    "en": "')\">",
+    "file": "settings_leds.htm",
+    "line": 692,
+    "type": "template"
+  },
+  "js:settings_leds.htm:693:c7193ee2": {
+    "en": "<option value=\"0\"",
+    "file": "settings_leds.htm",
+    "line": 693,
+    "type": "template"
+  },
+  "js:settings_leds.htm:693:1d0e9ec5": {
+    "en": ">Disabled",
+    "file": "settings_leds.htm",
+    "line": 693,
+    "type": "template"
+  },
+  "js:settings_leds.htm:694:654ffca5": {
+    "en": "<option value=\"2\"",
+    "file": "settings_leds.htm",
+    "line": 694,
+    "type": "template"
+  },
+  "js:settings_leds.htm:694:9b3e7894": {
+    "en": ">Pushbutton",
+    "file": "settings_leds.htm",
+    "line": 694,
+    "type": "template"
+  },
+  "js:settings_leds.htm:694:af3cbb61": {
+    "en": "Pushbutton",
+    "file": "settings_leds.htm",
+    "line": 694,
+    "type": "option"
+  },
+  "js:settings_leds.htm:695:ed7b8a57": {
+    "en": "<option value=\"3\"",
+    "file": "settings_leds.htm",
+    "line": 695,
+    "type": "template"
+  },
+  "js:settings_leds.htm:695:dd81aa87": {
+    "en": ">Push inverted",
+    "file": "settings_leds.htm",
+    "line": 695,
+    "type": "template"
+  },
+  "js:settings_leds.htm:695:8450ea37": {
+    "en": "Push inverted",
+    "file": "settings_leds.htm",
+    "line": 695,
+    "type": "option"
+  },
+  "js:settings_leds.htm:696:b2781a15": {
+    "en": "<option value=\"4\"",
+    "file": "settings_leds.htm",
+    "line": 696,
+    "type": "template"
+  },
+  "js:settings_leds.htm:696:04d7dcec": {
+    "en": ">Switch",
+    "file": "settings_leds.htm",
+    "line": 696,
+    "type": "template"
+  },
+  "js:settings_leds.htm:696:51006248": {
+    "en": "Switch",
+    "file": "settings_leds.htm",
+    "line": 696,
+    "type": "option"
+  },
+  "js:settings_leds.htm:697:a6490196": {
+    "en": "<option value=\"5\"",
+    "file": "settings_leds.htm",
+    "line": 697,
+    "type": "template"
+  },
+  "js:settings_leds.htm:697:479351d5": {
+    "en": ">PIR sensor",
+    "file": "settings_leds.htm",
+    "line": 697,
+    "type": "template"
+  },
+  "js:settings_leds.htm:697:b7ee74cd": {
+    "en": "PIR sensor",
+    "file": "settings_leds.htm",
+    "line": 697,
+    "type": "option"
+  },
+  "js:settings_leds.htm:698:f48ead07": {
+    "en": "<option value=\"6\"",
+    "file": "settings_leds.htm",
+    "line": 698,
+    "type": "template"
+  },
+  "js:settings_leds.htm:698:525c1bbe": {
+    "en": ">Touch",
+    "file": "settings_leds.htm",
+    "line": 698,
+    "type": "template"
+  },
+  "js:settings_leds.htm:698:3e45cb97": {
+    "en": "Touch",
+    "file": "settings_leds.htm",
+    "line": 698,
+    "type": "option"
+  },
+  "js:settings_leds.htm:699:5ee31217": {
+    "en": "<option value=\"7\"",
+    "file": "settings_leds.htm",
+    "line": 699,
+    "type": "template"
+  },
+  "js:settings_leds.htm:699:c72e2339": {
+    "en": ">Analog",
+    "file": "settings_leds.htm",
+    "line": 699,
+    "type": "template"
+  },
+  "js:settings_leds.htm:699:8bba1bbf": {
+    "en": "Analog",
+    "file": "settings_leds.htm",
+    "line": 699,
+    "type": "option"
+  },
+  "js:settings_leds.htm:700:6da03945": {
+    "en": "<option value=\"8\"",
+    "file": "settings_leds.htm",
+    "line": 700,
+    "type": "template"
+  },
+  "js:settings_leds.htm:700:1cec09d3": {
+    "en": ">Analog inverted",
+    "file": "settings_leds.htm",
+    "line": 700,
+    "type": "template"
+  },
+  "js:settings_leds.htm:700:a35adc61": {
+    "en": "Analog inverted",
+    "file": "settings_leds.htm",
+    "line": 700,
+    "type": "option"
+  },
+  "js:settings_leds.htm:701:132df271": {
+    "en": "<option value=\"9\"",
+    "file": "settings_leds.htm",
+    "line": 701,
+    "type": "template"
+  },
+  "js:settings_leds.htm:701:e921c3da": {
+    "en": ">Touch (switch)",
+    "file": "settings_leds.htm",
+    "line": 701,
+    "type": "template"
+  },
+  "js:settings_leds.htm:701:496e8aad": {
+    "en": "Touch (switch)",
+    "file": "settings_leds.htm",
+    "line": 701,
+    "type": "option"
+  },
+  "js:settings_leds.htm:703:c56314c1": {
+    "en": "<span style=\"cursor: pointer;\" onclick=\"off('BT",
+    "file": "settings_leds.htm",
+    "line": 703,
+    "type": "template"
+  },
+  "js:settings_leds.htm:703:618ff38f": {
+    "en": "')\">&nbsp;&#x2715;",
+    "file": "settings_leds.htm",
+    "line": 703,
+    "type": "template"
+  },
+  "js:settings_leds.htm:744:3c48851e": {
+    "en": "The file API isn",
+    "file": "settings_leds.htm",
+    "line": 744,
+    "type": "alert"
+  },
+  "js:settings_leds.htm:749:1d724c9f": {
+    "en": "This browser doesn",
+    "file": "settings_leds.htm",
+    "line": 749,
+    "type": "alert"
+  },
+  "js:settings_leds.htm:749:a11e4715": {
+    "en": "files",
+    "file": "settings_leds.htm",
+    "line": 749,
+    "type": "template"
+  },
+  "js:settings_leds.htm:751:02258034": {
+    "en": "Please select a JSON file first!",
+    "file": "settings_leds.htm",
+    "line": 751,
+    "type": "alert"
+  },
+  "js:settings_leds.htm:971:c969d515": {
+    "en": "option[data-type^=\"",
+    "file": "settings_leds.htm",
+    "line": 971,
+    "type": "template"
+  },
+  "js:settings_pininfo.htm:42:f84ade24": {
+    "en": "Error loading pin info",
+    "file": "settings_pininfo.htm",
+    "line": 42,
+    "type": "innerHTML"
+  },
+  "js:settings_time.htm:38:c9028065": {
+    "en": "Please visit the main UI first to load presets",
+    "file": "settings_time.htm",
+    "line": 38,
+    "type": "showToast"
+  },
+  "js:settings_time.htm:57:576000ff": {
+    "en": "<option value=\"",
+    "file": "settings_time.htm",
+    "line": 57,
+    "type": "template"
+  },
+  "js:settings_time.htm:109:143dcb18": {
+    "en": "Delete Timer",
+    "file": "settings_time.htm",
+    "line": 109,
+    "type": "option"
+  },
+  "js:settings_time.htm:112:d0f11120": {
+    "en": "<input id=\"W",
+    "file": "settings_time.htm",
+    "line": 112,
+    "type": "template"
+  },
+  "js:settings_time.htm:112:668e8281": {
+    "en": "\" type=\"checkbox\"",
+    "file": "settings_time.htm",
+    "line": 112,
+    "type": "template"
+  },
+  "js:settings_time.htm:115:d7403827": {
+    "en": "<div id=\"DR",
+    "file": "settings_time.htm",
+    "line": 115,
+    "type": "template"
+  },
+  "js:settings_time.htm:115:020c82d9": {
+    "en": "\" class=\"tdr\">from <select name=\"M",
+    "file": "settings_time.htm",
+    "line": 115,
+    "type": "template"
+  },
+  "js:settings_time.htm:116:d850a98d": {
+    "en": "<option value=\"",
+    "file": "settings_time.htm",
+    "line": 116,
+    "type": "template"
+  },
+  "js:settings_time.htm:117:cf751b2b": {
+    "en": "<input name=\"D",
+    "file": "settings_time.htm",
+    "line": 117,
+    "type": "template"
+  },
+  "js:settings_time.htm:117:4c67d84e": {
+    "en": "\" class=\"xs\" type=\"number\" min=\"1\" max=\"31\" value=\"",
+    "file": "settings_time.htm",
+    "line": 117,
+    "type": "template"
+  },
+  "js:settings_time.htm:117:3200e605": {
+    "en": "\">to <select name=\"P",
+    "file": "settings_time.htm",
+    "line": 117,
+    "type": "template"
+  },
+  "js:settings_time.htm:118:113e4bae": {
+    "en": "<option value=\"",
+    "file": "settings_time.htm",
+    "line": 118,
+    "type": "template"
+  },
+  "js:settings_time.htm:119:ff47039a": {
+    "en": "<input name=\"E",
+    "file": "settings_time.htm",
+    "line": 119,
+    "type": "template"
+  },
+  "js:settings_time.htm:119:14c3b092": {
+    "en": "\" class=\"xs\" type=\"number\" min=\"1\" max=\"31\" value=\"",
+    "file": "settings_time.htm",
+    "line": 119,
+    "type": "template"
+  },
+  "js:settings_time.htm:128:968e966d": {
+    "en": "Regular",
+    "file": "settings_time.htm",
+    "line": 128,
+    "type": "option"
+  },
+  "js:settings_time.htm:129:d9cef17a": {
+    "en": "Sunrise",
+    "file": "settings_time.htm",
+    "line": 129,
+    "type": "option"
+  },
+  "js:settings_time.htm:130:92c64cac": {
+    "en": "Sunset",
+    "file": "settings_time.htm",
+    "line": 130,
+    "type": "option"
+  },
+  "js:settings_time.htm:186:673f1d3d": {
+    "en": "Default Action",
+    "file": "settings_time.htm",
+    "line": 186,
+    "type": "option"
+  },
+  "js:settings_time.htm:208:3538d2f2": {
+    "en": "Delete Timer",
+    "file": "settings_time.htm",
+    "line": 208,
+    "type": "option"
+  },
+  "js:settings_time.htm:216:b05088fd": {
+    "en": "Default Action",
+    "file": "settings_time.htm",
+    "line": 216,
+    "type": "option"
+  },
+  "js:settings_time.htm:244:9b9a2b8a": {
+    "en": "Default Action",
+    "file": "settings_time.htm",
+    "line": 244,
+    "type": "option"
+  },
+  "js:settings_ui.htm:90:32e273d4": {
+    "en": ": <input class=\"agi cb\" type=\"checkbox\" id=",
+    "file": "settings_ui.htm",
+    "line": 90,
+    "type": "template"
+  },
+  "js:settings_ui.htm:93:8555aa62": {
+    "en": ": <input class=\"agi\" type=\"number\" id=",
+    "file": "settings_ui.htm",
+    "line": 93,
+    "type": "template"
+  },
+  "js:settings_ui.htm:93:058087d4": {
+    "en": "value=",
+    "file": "settings_ui.htm",
+    "line": 93,
+    "type": "template"
+  },
+  "js:settings_ui.htm:96:f1fffc73": {
+    "en": ":<input class=\"agi sml\" id=",
+    "file": "settings_ui.htm",
+    "line": 96,
+    "type": "template"
+  },
+  "js:settings_ui.htm:96:e1d778e0": {
+    "en": "value=",
+    "file": "settings_ui.htm",
+    "line": 96,
+    "type": "template"
+  },
+  "js:settings_ui.htm:125:fec84dc1": {
+    "en": "&#9888; Settings JSON parsing failed. (",
+    "file": "settings_ui.htm",
+    "line": 125,
+    "type": "innerHTML"
+  },
+  "js:settings_ui.htm:138:8af61148": {
+    "en": "set to",
+    "file": "settings_ui.htm",
+    "line": 138,
+    "type": "template"
+  },
+  "js:settings_ui.htm:146:3cd0309a": {
+    "en": "&#9888; Settings JSON saving failed. (",
+    "file": "settings_ui.htm",
+    "line": 146,
+    "type": "innerHTML"
+  },
+  "js:settings_ui.htm:155:d055d1e6": {
+    "en": "Cleared.",
+    "file": "settings_ui.htm",
+    "line": 155,
+    "type": "showToast"
+  },
+  "js:settings_ui.htm:186:f80d3490": {
+    "en": "Grayscale",
+    "file": "settings_ui.htm",
+    "line": 186,
+    "type": "template"
+  },
+  "js:settings_ui.htm:187:606c656f": {
+    "en": "Blur",
+    "file": "settings_ui.htm",
+    "line": 187,
+    "type": "template"
+  },
+  "js:settings_um.htm:53:098d98aa": {
+    "en": "No Usermods installed.",
+    "file": "settings_um.htm",
+    "line": 53,
+    "type": "innerHTML"
+  },
+  "js:settings_um.htm:108:d6b79ad1": {
+    "en": "value=\"",
+    "file": "settings_um.htm",
+    "line": 108,
+    "type": "template"
+  },
+  "js:settings_um.htm:110:6df893ea": {
+    "en": "max=\"",
+    "file": "settings_um.htm",
+    "line": 110,
+    "type": "template"
+  },
+  "js:settings_um.htm:110:96546980": {
+    "en": "\" min=\"-1\" class=\"s\"",
+    "file": "settings_um.htm",
+    "line": 110,
+    "type": "template"
+  },
+  "js:settings_um.htm:117:8a1be37c": {
+    "en": "value=\"",
+    "file": "settings_um.htm",
+    "line": 117,
+    "type": "template"
+  },
+  "js:settings_um.htm:117:5b1a70f8": {
+    "en": "\" style=\"width:250px;\"",
+    "file": "settings_um.htm",
+    "line": 117,
+    "type": "template"
+  },
+  "js:settings_um.htm:122:9d6c12cc": {
+    "en": "<input type=\"hidden\" name=\"",
+    "file": "settings_um.htm",
+    "line": 122,
+    "type": "template"
+  },
+  "js:settings_um.htm:122:dc8279d6": {
+    "en": "\" value=\"false\">",
+    "file": "settings_um.htm",
+    "line": 122,
+    "type": "template"
+  },
+  "js:settings_um.htm:123:f3588082": {
+    "en": "<input type=\"hidden\" name=\"",
+    "file": "settings_um.htm",
+    "line": 123,
+    "type": "template"
+  },
+  "js:settings_um.htm:123:db3cb018": {
+    "en": "\" value=\"",
+    "file": "settings_um.htm",
+    "line": 123,
+    "type": "template"
+  },
+  "js:settings_um.htm:124:1e68b3f0": {
+    "en": "<input type=\"",
+    "file": "settings_um.htm",
+    "line": 124,
+    "type": "template"
+  },
+  "js:settings_um.htm:124:3d2a3bc9": {
+    "en": "\" name=\"",
+    "file": "settings_um.htm",
+    "line": 124,
+    "type": "template"
+  },
+  "js:settings_um.htm:124:fe6bc7b1": {
+    "en": "oninput=\"check(this,'",
+    "file": "settings_um.htm",
+    "line": 124,
+    "type": "template"
+  },
+  "js:settings_um.htm:124:e90082b6": {
+    "en": "')\">",
+    "file": "settings_um.htm",
+    "line": 124,
+    "type": "template"
+  },
+  "js:settings_um.htm:246:8f022148": {
+    "en": "<button onclick=\"location.href='https://kno.wled.ge/usermods/",
+    "file": "settings_um.htm",
+    "line": 246,
+    "type": "template"
+  },
+  "js:settings_um.htm:246:6c1e6328": {
+    "en": "'\" type=\"button\">?",
+    "file": "settings_um.htm",
+    "line": 246,
+    "type": "template"
+  },
+  "js:settings_wifi.htm:16:16380ec4": {
+    "en": "Scanning...",
+    "file": "settings_wifi.htm",
+    "line": 16,
+    "type": "textContent"
+  },
+  "js:settings_wifi.htm:69:d1357529": {
+    "en": "dBm)",
+    "file": "settings_wifi.htm",
+    "line": 69,
+    "type": "template"
+  },
+  "js:settings_wifi.htm:81:15feb6b3": {
+    "en": "Other network...",
+    "file": "settings_wifi.htm",
+    "line": 81,
+    "type": "textContent"
+  },
+  "js:settings_wifi.htm:90:77f25a22": {
+    "en": "Scan",
+    "file": "settings_wifi.htm",
+    "line": 90,
+    "type": "textContent"
+  },
+  "js:settings_wifi.htm:121:b3e40a70": {
+    "en": "None/WPA/WPA2",
+    "file": "settings_wifi.htm",
+    "line": 121,
+    "type": "option"
+  },
+  "js:settings_wifi.htm:122:e11f83e0": {
+    "en": "WPA/WPA2-Enterprise",
+    "file": "settings_wifi.htm",
+    "line": 122,
+    "type": "option"
+  },
+  "js:update.htm:9:89728d5f": {
+    "en": "Revert!",
+    "file": "update.htm",
+    "line": 9,
+    "type": "innerText"
+  },
+  "js:update.htm:31:08780f49": {
+    "en": "/releases/latest",
+    "file": "update.htm",
+    "line": 31,
+    "type": "template"
+  },
+  "js:update.htm:35:952d5402": {
+    "en": ".bin",
+    "file": "update.htm",
+    "line": 35,
+    "type": "template"
+  },
+  "js:update.htm:40:9ff0fb53": {
+    "en": "<a href=\"",
+    "file": "update.htm",
+    "line": 40,
+    "type": "template"
+  },
+  "js:update.htm:55:4cdfbc6d": {
+    "en": "Current bootloader SHA256: \\n",
+    "file": "update.htm",
+    "line": 55,
+    "type": "innerText"
+  },
+  "js:update.htm:62:6385f2b5": {
+    "en": "Unknown",
+    "file": "update.htm",
+    "line": 62,
+    "type": "textContent"
+  },
+  "js:update.htm:63:f922acff": {
+    "en": "Unknown",
+    "file": "update.htm",
+    "line": 63,
+    "type": "textContent"
+  },
+  "js:update.htm:81:c6663660": {
+    "en": "No release repository available for this build.",
+    "file": "update.htm",
+    "line": 81,
+    "type": "textContent"
+  },
+  "js:update.htm:85:d1becd1a": {
+    "en": "Checking GitHub for latest release...",
+    "file": "update.htm",
+    "line": 85,
+    "type": "textContent"
+  },
+  "js:update.htm:86:91d44747": {
+    "en": "/releases/latest",
+    "file": "update.htm",
+    "line": 86,
+    "type": "template"
+  },
+  "js:update.htm:87:21c30858": {
+    "en": "GitHub API error:",
+    "file": "update.htm",
+    "line": 87,
+    "type": "template"
+  },
+  "js:update.htm:90:591900e0": {
+    "en": ".bin",
+    "file": "update.htm",
+    "line": 90,
+    "type": "template"
+  },
+  "js:update.htm:94:3e5b508d": {
+    "en": "Firmware not found (*${assetSuffix}). Available: ${available}",
+    "file": "update.htm",
+    "line": 94,
+    "type": "textContent"
+  },
+  "js:update.htm:94:b092017a": {
+    "en": "Firmware not found (*",
+    "file": "update.htm",
+    "line": 94,
+    "type": "template"
+  },
+  "js:update.htm:94:d1535370": {
+    "en": "). Available:",
+    "file": "update.htm",
+    "line": 94,
+    "type": "template"
+  },
+  "js:update.htm:98:a0f84d1f": {
+    "en": "Downloading ${asset.name} (${Math.round(asset.size/1024)} KB)...",
+    "file": "update.htm",
+    "line": 98,
+    "type": "textContent"
+  },
+  "js:update.htm:98:1d170ca3": {
+    "en": "Downloading",
+    "file": "update.htm",
+    "line": 98,
+    "type": "template"
+  },
+  "js:update.htm:98:6d89b22f": {
+    "en": "KB)...",
+    "file": "update.htm",
+    "line": 98,
+    "type": "template"
+  },
+  "js:update.htm:101:af0e9a4d": {
+    "en": "Download failed:",
+    "file": "update.htm",
+    "line": 101,
+    "type": "template"
+  },
+  "js:update.htm:107:b23eb9ac": {
+    "en": "Downloaded ${asset.name}. Uploading to device...",
+    "file": "update.htm",
+    "line": 107,
+    "type": "textContent"
+  },
+  "js:update.htm:107:6fd72e0d": {
+    "en": "Downloaded",
+    "file": "update.htm",
+    "line": 107,
+    "type": "template"
+  },
+  "js:update.htm:107:69fb80c6": {
+    "en": ". Uploading to device...",
+    "file": "update.htm",
+    "line": 107,
+    "type": "template"
+  },
+  "js:update.htm:111:7b96534d": {
+    "en": "Auto-update failed:",
+    "file": "update.htm",
+    "line": 111,
+    "type": "textContent"
+  },
+  "js:index.js:90:a9aa25bc": {
+    "en": "linear-gradient(180deg,",
+    "file": "index.js",
+    "line": 90,
+    "type": "template"
+  },
+  "js:index.js:90:b639b6f0": {
+    "en": "30%, rgb(",
+    "file": "index.js",
+    "line": 90,
+    "type": "template"
+  },
+  "js:index.js:93:af41f64a": {
+    "en": "rgb(",
+    "file": "index.js",
+    "line": 93,
+    "type": "template"
+  },
+  "js:index.js:207:1b08d9d4": {
+    "en": "url(",
+    "file": "index.js",
+    "line": 207,
+    "type": "template"
+  },
+  "js:index.js:302:6b2fcea3": {
+    "en": "Init failed:",
+    "file": "index.js",
+    "line": 302,
+    "type": "showToast"
+  },
+  "js:index.js:378:b9245675": {
+    "en": "Connection to light failed!",
+    "file": "index.js",
+    "line": 378,
+    "type": "showToast"
+  },
+  "js:index.js:425:b09518fa": {
+    "en": "&#9888; Overwriting ${pName(id)}!",
+    "file": "index.js",
+    "line": 425,
+    "type": "innerHTML"
+  },
+  "js:index.js:425:a4f62901": {
+    "en": "warn",
+    "file": "index.js",
+    "line": 425,
+    "type": "template"
+  },
+  "js:index.js:425:196c400d": {
+    "en": "&#9888; Overwriting",
+    "file": "index.js",
+    "line": 425,
+    "type": "template"
+  },
+  "js:index.js:427:280fa609": {
+    "en": "warn",
+    "file": "index.js",
+    "line": 427,
+    "type": "template"
+  },
+  "js:index.js:466:b4b6cc0a": {
+    "en": "Copied to clipboard!",
+    "file": "index.js",
+    "line": 466,
+    "type": "showToast"
+  },
+  "js:index.js:477:0475b09a": {
+    "en": "<div class=\"pres c\" style=\"padding:8px;margin-bottom:8px;",
+    "file": "index.js",
+    "line": 477,
+    "type": "template"
+  },
+  "js:index.js:479:2a19b267": {
+    "en": "You have no presets yet!",
+    "file": "index.js",
+    "line": 479,
+    "type": "template"
+  },
+  "js:index.js:481:2be92447": {
+    "en": "Sorry, there was an issue loading your presets!",
+    "file": "index.js",
+    "line": 481,
+    "type": "template"
+  },
+  "js:index.js:486:535a56d6": {
+    "en": "However, there is backup preset data of a previous installation available.(Saving a preset will hide this and overwrite the backup)",
+    "file": "index.js",
+    "line": 486,
+    "type": "template"
+  },
+  "js:index.js:488:1996efbd": {
+    "en": "Here is a backup of the last known good state:",
+    "file": "index.js",
+    "line": 488,
+    "type": "template"
+  },
+  "js:index.js:489:02025553": {
+    "en": "Copy to clipboard",
+    "file": "index.js",
+    "line": 489,
+    "type": "template"
+  },
+  "js:index.js:490:5b966528": {
+    "en": "Restore",
+    "file": "index.js",
+    "line": 490,
+    "type": "template"
+  },
+  "js:index.js:594:a1a59c93": {
+    "en": "Quick load",
+    "file": "index.js",
+    "line": 594,
+    "type": "template"
+  },
+  "js:index.js:596:e382e2fa": {
+    "en": "<button class=\"btn btn-xs psts\" id=\"p",
+    "file": "index.js",
+    "line": 596,
+    "type": "template"
+  },
+  "js:index.js:596:2c6ed99d": {
+    "en": "qlb\" title=\"",
+    "file": "index.js",
+    "line": 596,
+    "type": "template"
+  },
+  "js:index.js:596:b4ee6569": {
+    "en": "\" onclick=\"setPreset(",
+    "file": "index.js",
+    "line": 596,
+    "type": "template"
+  },
+  "js:index.js:596:b23d85fe": {
+    "en": ");\">",
+    "file": "index.js",
+    "line": 596,
+    "type": "template"
+  },
+  "js:index.js:621:3e14f122": {
+    "en": "<div class=\"pres lstI\" id=\"p",
+    "file": "index.js",
+    "line": 621,
+    "type": "template"
+  },
+  "js:index.js:772:9237721f": {
+    "en": "<div id=\"segp",
+    "file": "index.js",
+    "line": 772,
+    "type": "template"
+  },
+  "js:index.js:772:e4661c6b": {
+    "en": "\" class=\"sbs\">",
+    "file": "index.js",
+    "line": 772,
+    "type": "template"
+  },
+  "js:index.js:773:14c89fc7": {
+    "en": "<i class=\"icons slider-icon pwr",
+    "file": "index.js",
+    "line": 773,
+    "type": "template"
+  },
+  "js:index.js:773:b58ef62c": {
+    "en": "\" id=\"seg",
+    "file": "index.js",
+    "line": 773,
+    "type": "template"
+  },
+  "js:index.js:773:87f1a539": {
+    "en": "pwr\" title=\"Power\" onclick=\"setSegPwr(",
+    "file": "index.js",
+    "line": 773,
+    "type": "template"
+  },
+  "js:index.js:773:e4ab46ac": {
+    "en": ")\">&#xe08f;",
+    "file": "index.js",
+    "line": 773,
+    "type": "template"
+  },
+  "js:index.js:775:903c39f3": {
+    "en": "<input id=\"seg",
+    "file": "index.js",
+    "line": 775,
+    "type": "template"
+  },
+  "js:index.js:775:ae40bf7f": {
+    "en": "bri\" class=\"noslide\" onchange=\"setSegBri(",
+    "file": "index.js",
+    "line": 775,
+    "type": "template"
+  },
+  "js:index.js:775:456402af": {
+    "en": ")\" oninput=\"updateTrail(this)\" max=\"255\" min=\"1\" type=\"range\" value=\"",
+    "file": "index.js",
+    "line": 775,
+    "type": "template"
+  },
+  "js:index.js:775:2ad9c74e": {
+    "en": "\" />",
+    "file": "index.js",
+    "line": 775,
+    "type": "template"
+  },
+  "js:index.js:784:5eac7e42": {
+    "en": "Reverse",
+    "file": "index.js",
+    "line": 784,
+    "type": "template"
+  },
+  "js:index.js:784:d4e93c96": {
+    "en": "<input type=\"checkbox\" id=\"seg",
+    "file": "index.js",
+    "line": 784,
+    "type": "template"
+  },
+  "js:index.js:784:a8a363c2": {
+    "en": "rev\" onchange=\"setRev(",
+    "file": "index.js",
+    "line": 784,
+    "type": "template"
+  },
+  "js:index.js:785:f26d5c8a": {
+    "en": "Mirror<input type=\"checkbox\" id=\"seg",
+    "file": "index.js",
+    "line": 785,
+    "type": "template"
+  },
+  "js:index.js:785:3c6a6f64": {
+    "en": "mi\" onchange=\"setMi(",
+    "file": "index.js",
+    "line": 785,
+    "type": "template"
+  },
+  "js:index.js:789:bdfc060f": {
+    "en": "Reverse<input type=\"checkbox\" id=\"seg",
+    "file": "index.js",
+    "line": 789,
+    "type": "template"
+  },
+  "js:index.js:789:e2e7a8ea": {
+    "en": "rY\" onchange=\"setRevY(",
+    "file": "index.js",
+    "line": 789,
+    "type": "template"
+  },
+  "js:index.js:790:2bbf3329": {
+    "en": "Mirror<input type=\"checkbox\" id=\"seg",
+    "file": "index.js",
+    "line": 790,
+    "type": "template"
+  },
+  "js:index.js:790:8a175d90": {
+    "en": "mY\" onchange=\"setMiY(",
+    "file": "index.js",
+    "line": 790,
+    "type": "template"
+  },
+  "js:index.js:792:e38635fd": {
+    "en": "<div id=\"seg",
+    "file": "index.js",
+    "line": 792,
+    "type": "template"
+  },
+  "js:index.js:792:85157f3d": {
+    "en": "map2D\" data-map=\"map2D\" class=\"lbl-s hide\">Expand 1D FX",
+    "file": "index.js",
+    "line": 792,
+    "type": "template"
+  },
+  "js:index.js:793:a2fabb5c": {
+    "en": "<select class=\"sel-p\" id=\"seg",
+    "file": "index.js",
+    "line": 793,
+    "type": "template"
+  },
+  "js:index.js:793:7b2a44cb": {
+    "en": "m12\" onchange=\"setM12(",
+    "file": "index.js",
+    "line": 793,
+    "type": "template"
+  },
+  "js:index.js:794:a330a124": {
+    "en": "<option value=\"0\"",
+    "file": "index.js",
+    "line": 794,
+    "type": "template"
+  },
+  "js:index.js:794:a1e97f5e": {
+    "en": ">Pixels",
+    "file": "index.js",
+    "line": 794,
+    "type": "template"
+  },
+  "js:index.js:794:ce2c9336": {
+    "en": "Pixels",
+    "file": "index.js",
+    "line": 794,
+    "type": "option"
+  },
+  "js:index.js:795:fb5973a7": {
+    "en": "<option value=\"1\"",
+    "file": "index.js",
+    "line": 795,
+    "type": "template"
+  },
+  "js:index.js:795:a133f01b": {
+    "en": ">Bar",
+    "file": "index.js",
+    "line": 795,
+    "type": "template"
+  },
+  "js:index.js:795:1331bbb2": {
+    "en": "Bar",
+    "file": "index.js",
+    "line": 795,
+    "type": "option"
+  },
+  "js:index.js:796:29bcc1e9": {
+    "en": "<option value=\"2\"",
+    "file": "index.js",
+    "line": 796,
+    "type": "template"
+  },
+  "js:index.js:796:ce97e561": {
+    "en": ">Arc",
+    "file": "index.js",
+    "line": 796,
+    "type": "template"
+  },
+  "js:index.js:796:cde17275": {
+    "en": "Arc",
+    "file": "index.js",
+    "line": 796,
+    "type": "option"
+  },
+  "js:index.js:797:df9bade4": {
+    "en": "<option value=\"3\"",
+    "file": "index.js",
+    "line": 797,
+    "type": "template"
+  },
+  "js:index.js:797:d1fbb237": {
+    "en": ">Corner",
+    "file": "index.js",
+    "line": 797,
+    "type": "template"
+  },
+  "js:index.js:797:9a4f1b0e": {
+    "en": "Corner",
+    "file": "index.js",
+    "line": 797,
+    "type": "option"
+  },
+  "js:index.js:798:a308fc8b": {
+    "en": "<option value=\"4\"",
+    "file": "index.js",
+    "line": 798,
+    "type": "template"
+  },
+  "js:index.js:798:4e2e0d48": {
+    "en": ">Pinwheel",
+    "file": "index.js",
+    "line": 798,
+    "type": "template"
+  },
+  "js:index.js:798:7bdb714c": {
+    "en": "Pinwheel",
+    "file": "index.js",
+    "line": 798,
+    "type": "option"
+  },
+  "js:index.js:801:3ed4ea98": {
+    "en": "Blend mode",
+    "file": "index.js",
+    "line": 801,
+    "type": "template"
+  },
+  "js:index.js:802:ad7d8987": {
+    "en": "<select class=\"sel-ple\" id=\"seg",
+    "file": "index.js",
+    "line": 802,
+    "type": "template"
+  },
+  "js:index.js:802:298835b6": {
+    "en": "bm\" onchange=\"setBm(",
+    "file": "index.js",
+    "line": 802,
+    "type": "template"
+  },
+  "js:index.js:803:ec1aed32": {
+    "en": "<option value=\"0\"",
+    "file": "index.js",
+    "line": 803,
+    "type": "template"
+  },
+  "js:index.js:803:6f27631f": {
+    "en": ">Top/Default",
+    "file": "index.js",
+    "line": 803,
+    "type": "template"
+  },
+  "js:index.js:803:2db44f81": {
+    "en": "Top/Default",
+    "file": "index.js",
+    "line": 803,
+    "type": "option"
+  },
+  "js:index.js:804:70bef053": {
+    "en": "<option value=\"1\"",
+    "file": "index.js",
+    "line": 804,
+    "type": "template"
+  },
+  "js:index.js:804:911348b9": {
+    "en": ">Bottom/None",
+    "file": "index.js",
+    "line": 804,
+    "type": "template"
+  },
+  "js:index.js:804:ff48f80c": {
+    "en": "Bottom/None",
+    "file": "index.js",
+    "line": 804,
+    "type": "option"
+  },
+  "js:index.js:805:c187da5b": {
+    "en": "<option value=\"2\"",
+    "file": "index.js",
+    "line": 805,
+    "type": "template"
+  },
+  "js:index.js:805:c912cd3e": {
+    "en": ">Add",
+    "file": "index.js",
+    "line": 805,
+    "type": "template"
+  },
+  "js:index.js:805:bfde504c": {
+    "en": "Add",
+    "file": "index.js",
+    "line": 805,
+    "type": "option"
+  },
+  "js:index.js:806:451c156d": {
+    "en": "<option value=\"3\"",
+    "file": "index.js",
+    "line": 806,
+    "type": "template"
+  },
+  "js:index.js:806:d9cc97f9": {
+    "en": ">Subtract",
+    "file": "index.js",
+    "line": 806,
+    "type": "template"
+  },
+  "js:index.js:806:140e721e": {
+    "en": "Subtract",
+    "file": "index.js",
+    "line": 806,
+    "type": "option"
+  },
+  "js:index.js:807:594ba0c1": {
+    "en": "<option value=\"4\"",
+    "file": "index.js",
+    "line": 807,
+    "type": "template"
+  },
+  "js:index.js:807:663bcc91": {
+    "en": ">Difference",
+    "file": "index.js",
+    "line": 807,
+    "type": "template"
+  },
+  "js:index.js:807:3dd51b15": {
+    "en": "Difference",
+    "file": "index.js",
+    "line": 807,
+    "type": "option"
+  },
+  "js:index.js:808:f11cec1a": {
+    "en": "<option value=\"5\"",
+    "file": "index.js",
+    "line": 808,
+    "type": "template"
+  },
+  "js:index.js:808:55a1668d": {
+    "en": ">Average",
+    "file": "index.js",
+    "line": 808,
+    "type": "template"
+  },
+  "js:index.js:808:d66c2f23": {
+    "en": "Average",
+    "file": "index.js",
+    "line": 808,
+    "type": "option"
+  },
+  "js:index.js:809:e9e747d9": {
+    "en": "<option value=\"6\"",
+    "file": "index.js",
+    "line": 809,
+    "type": "template"
+  },
+  "js:index.js:809:88fbd860": {
+    "en": ">Multiply",
+    "file": "index.js",
+    "line": 809,
+    "type": "template"
+  },
+  "js:index.js:809:e04849df": {
+    "en": "Multiply",
+    "file": "index.js",
+    "line": 809,
+    "type": "option"
+  },
+  "js:index.js:810:306bec5b": {
+    "en": "<option value=\"7\"",
+    "file": "index.js",
+    "line": 810,
+    "type": "template"
+  },
+  "js:index.js:810:c272d00f": {
+    "en": ">Divide",
+    "file": "index.js",
+    "line": 810,
+    "type": "template"
+  },
+  "js:index.js:810:1be3b8ba": {
+    "en": "Divide",
+    "file": "index.js",
+    "line": 810,
+    "type": "option"
+  },
+  "js:index.js:811:7aa06c72": {
+    "en": "<option value=\"8\"",
+    "file": "index.js",
+    "line": 811,
+    "type": "template"
+  },
+  "js:index.js:811:81f1fbf4": {
+    "en": ">Lighten",
+    "file": "index.js",
+    "line": 811,
+    "type": "template"
+  },
+  "js:index.js:811:c2275c7a": {
+    "en": "Lighten",
+    "file": "index.js",
+    "line": 811,
+    "type": "option"
+  },
+  "js:index.js:812:3add701f": {
+    "en": "<option value=\"9\"",
+    "file": "index.js",
+    "line": 812,
+    "type": "template"
+  },
+  "js:index.js:812:544fd5dc": {
+    "en": ">Darken",
+    "file": "index.js",
+    "line": 812,
+    "type": "template"
+  },
+  "js:index.js:812:66dd080e": {
+    "en": "Darken",
+    "file": "index.js",
+    "line": 812,
+    "type": "option"
+  },
+  "js:index.js:813:2bfca971": {
+    "en": "<option value=\"10\"",
+    "file": "index.js",
+    "line": 813,
+    "type": "template"
+  },
+  "js:index.js:813:6726720e": {
+    "en": ">Screen",
+    "file": "index.js",
+    "line": 813,
+    "type": "template"
+  },
+  "js:index.js:813:92777b86": {
+    "en": "Screen",
+    "file": "index.js",
+    "line": 813,
+    "type": "option"
+  },
+  "js:index.js:814:49a5190c": {
+    "en": "<option value=\"11\"",
+    "file": "index.js",
+    "line": 814,
+    "type": "template"
+  },
+  "js:index.js:814:b59b3ce0": {
+    "en": ">Overlay",
+    "file": "index.js",
+    "line": 814,
+    "type": "template"
+  },
+  "js:index.js:814:3ba10710": {
+    "en": "Overlay",
+    "file": "index.js",
+    "line": 814,
+    "type": "option"
+  },
+  "js:index.js:815:d6c85fdc": {
+    "en": "<option value=\"12\"",
+    "file": "index.js",
+    "line": 815,
+    "type": "template"
+  },
+  "js:index.js:815:f80add0c": {
+    "en": ">Hard Light",
+    "file": "index.js",
+    "line": 815,
+    "type": "template"
+  },
+  "js:index.js:815:30c289a9": {
+    "en": "Hard Light",
+    "file": "index.js",
+    "line": 815,
+    "type": "option"
+  },
+  "js:index.js:816:ad9b0e4d": {
+    "en": "<option value=\"13\"",
+    "file": "index.js",
+    "line": 816,
+    "type": "template"
+  },
+  "js:index.js:816:fb65c62f": {
+    "en": ">Soft Light",
+    "file": "index.js",
+    "line": 816,
+    "type": "template"
+  },
+  "js:index.js:816:da76b970": {
+    "en": "Soft Light",
+    "file": "index.js",
+    "line": 816,
+    "type": "option"
+  },
+  "js:index.js:817:e52bbca8": {
+    "en": "<option value=\"14\"",
+    "file": "index.js",
+    "line": 817,
+    "type": "template"
+  },
+  "js:index.js:817:1c8be31e": {
+    "en": ">Dodge",
+    "file": "index.js",
+    "line": 817,
+    "type": "template"
+  },
+  "js:index.js:817:28180a03": {
+    "en": "Dodge",
+    "file": "index.js",
+    "line": 817,
+    "type": "option"
+  },
+  "js:index.js:818:4815c641": {
+    "en": "<option value=\"15\"",
+    "file": "index.js",
+    "line": 818,
+    "type": "template"
+  },
+  "js:index.js:818:4b6e36fb": {
+    "en": ">Burn",
+    "file": "index.js",
+    "line": 818,
+    "type": "template"
+  },
+  "js:index.js:818:401f29ea": {
+    "en": "Burn",
+    "file": "index.js",
+    "line": 818,
+    "type": "option"
+  },
+  "js:index.js:819:124d722d": {
+    "en": "<option value=\"16\"",
+    "file": "index.js",
+    "line": 819,
+    "type": "template"
+  },
+  "js:index.js:819:ad270bbc": {
+    "en": ">Stencil",
+    "file": "index.js",
+    "line": 819,
+    "type": "template"
+  },
+  "js:index.js:819:243ff256": {
+    "en": "Stencil",
+    "file": "index.js",
+    "line": 819,
+    "type": "option"
+  },
+  "js:index.js:822:e7d432e1": {
+    "en": "Sound sim",
+    "file": "index.js",
+    "line": 822,
+    "type": "template"
+  },
+  "js:index.js:823:0c60fa67": {
+    "en": "<select class=\"sel-p\" id=\"seg",
+    "file": "index.js",
+    "line": 823,
+    "type": "template"
+  },
+  "js:index.js:823:f8176d01": {
+    "en": "si\" onchange=\"setSi(",
+    "file": "index.js",
+    "line": 823,
+    "type": "template"
+  },
+  "js:index.js:824:85a9d236": {
+    "en": "<option value=\"0\"",
+    "file": "index.js",
+    "line": 824,
+    "type": "template"
+  },
+  "js:index.js:824:0ed83d42": {
+    "en": ">BeatSin",
+    "file": "index.js",
+    "line": 824,
+    "type": "template"
+  },
+  "js:index.js:824:a72e9ee2": {
+    "en": "BeatSin",
+    "file": "index.js",
+    "line": 824,
+    "type": "option"
+  },
+  "js:index.js:825:90210028": {
+    "en": "<option value=\"1\"",
+    "file": "index.js",
+    "line": 825,
+    "type": "template"
+  },
+  "js:index.js:825:2a68ceca": {
+    "en": ">WeWillRockYou",
+    "file": "index.js",
+    "line": 825,
+    "type": "template"
+  },
+  "js:index.js:825:6abfdda8": {
+    "en": "WeWillRockYou",
+    "file": "index.js",
+    "line": 825,
+    "type": "option"
+  },
+  "js:index.js:826:9283d461": {
+    "en": "<option value=\"2\"",
+    "file": "index.js",
+    "line": 826,
+    "type": "template"
+  },
+  "js:index.js:826:c38f099e": {
+    "en": ">10/13",
+    "file": "index.js",
+    "line": 826,
+    "type": "template"
+  },
+  "js:index.js:826:01ae6bdb": {
+    "en": "10/13",
+    "file": "index.js",
+    "line": 826,
+    "type": "option"
+  },
+  "js:index.js:827:ff5775db": {
+    "en": "<option value=\"3\"",
+    "file": "index.js",
+    "line": 827,
+    "type": "template"
+  },
+  "js:index.js:827:01a67845": {
+    "en": ">14/3",
+    "file": "index.js",
+    "line": 827,
+    "type": "template"
+  },
+  "js:index.js:827:b0236f24": {
+    "en": "14/3",
+    "file": "index.js",
+    "line": 827,
+    "type": "option"
+  },
+  "js:index.js:830:6362fcb5": {
+    "en": "<div class=\"seg lstI",
+    "file": "index.js",
+    "line": 830,
+    "type": "template"
+  },
+  "js:index.js:830:876c2b83": {
+    "en": "\" id=\"seg",
+    "file": "index.js",
+    "line": 830,
+    "type": "template"
+  },
+  "js:index.js:830:f1202426": {
+    "en": "\" data-set=\"",
+    "file": "index.js",
+    "line": 830,
+    "type": "template"
+  },
+  "js:index.js:831:419f7d58": {
+    "en": "<label class=\"check schkl",
+    "file": "index.js",
+    "line": 831,
+    "type": "template"
+  },
+  "js:index.js:832:93aa0656": {
+    "en": "<input type=\"checkbox\" id=\"seg",
+    "file": "index.js",
+    "line": 832,
+    "type": "template"
+  },
+  "js:index.js:832:d8cee0e8": {
+    "en": "sel\" onchange=\"selSeg(",
+    "file": "index.js",
+    "line": 832,
+    "type": "template"
+  },
+  "js:index.js:835:3a4efdce": {
+    "en": "<div class=\"segname",
+    "file": "index.js",
+    "line": 835,
+    "type": "template"
+  },
+  "js:index.js:835:bf33ae79": {
+    "en": "\" onclick=\"selSegEx(",
+    "file": "index.js",
+    "line": 835,
+    "type": "template"
+  },
+  "js:index.js:836:74346341": {
+    "en": "<i class=\"icons e-icon frz\" id=\"seg",
+    "file": "index.js",
+    "line": 836,
+    "type": "template"
+  },
+  "js:index.js:836:72fa30ba": {
+    "en": "frz\" title=\"(un)Freeze\" onclick=\"event.preventDefault();tglFreeze(",
+    "file": "index.js",
+    "line": 836,
+    "type": "template"
+  },
+  "js:index.js:836:997a6a26": {
+    "en": ");\">&#x",
+    "file": "index.js",
+    "line": 836,
+    "type": "template"
+  },
+  "js:index.js:839:c74cecc4": {
+    "en": "<i class=\"icons g-icon\" title=\"Set group\" style=\"color:",
+    "file": "index.js",
+    "line": 839,
+    "type": "template"
+  },
+  "js:index.js:839:7ae9739c": {
+    "en": ";\" onclick=\"this.nextElementSibling.classList.toggle('hide');\">&#x278",
+    "file": "index.js",
+    "line": 839,
+    "type": "template"
+  },
+  "js:index.js:840:b8c4e52b": {
+    "en": "<span style=\"color:var(--c-f);\" onclick=\"setGrp(",
+    "file": "index.js",
+    "line": 840,
+    "type": "template"
+  },
+  "js:index.js:840:6a2bab73": {
+    "en": ",0);\">&#x278A;<span style=\"color:var(--c-r);\" onclick=\"setGrp(",
+    "file": "index.js",
+    "line": 840,
+    "type": "template"
+  },
+  "js:index.js:840:dce8679d": {
+    "en": ",1);\">&#x278B;<span style=\"color:var(--c-g);\" onclick=\"setGrp(",
+    "file": "index.js",
+    "line": 840,
+    "type": "template"
+  },
+  "js:index.js:840:c45b1be4": {
+    "en": ",2);\">&#x278C;<span style=\"color:var(--c-l);\" onclick=\"setGrp(",
+    "file": "index.js",
+    "line": 840,
+    "type": "template"
+  },
+  "js:index.js:840:f3191066": {
+    "en": ",3);\">&#x278D;",
+    "file": "index.js",
+    "line": 840,
+    "type": "template"
+  },
+  "js:index.js:842:b60183de": {
+    "en": "<i class=\"icons edit-icon flr",
+    "file": "index.js",
+    "line": 842,
+    "type": "template"
+  },
+  "js:index.js:842:a536d184": {
+    "en": "\" id=\"seg",
+    "file": "index.js",
+    "line": 842,
+    "type": "template"
+  },
+  "js:index.js:842:6a0705d9": {
+    "en": "nedit\" title=\"Edit\" onclick=\"tglSegn(",
+    "file": "index.js",
+    "line": 842,
+    "type": "template"
+  },
+  "js:index.js:842:5d739513": {
+    "en": ")\">&#xe2c6;",
+    "file": "index.js",
+    "line": 842,
+    "type": "template"
+  },
+  "js:index.js:844:877a5f8c": {
+    "en": "<i class=\"icons e-icon flr",
+    "file": "index.js",
+    "line": 844,
+    "type": "template"
+  },
+  "js:index.js:844:1a802165": {
+    "en": "\" id=\"sege",
+    "file": "index.js",
+    "line": 844,
+    "type": "template"
+  },
+  "js:index.js:844:2bc4ca8d": {
+    "en": "\" onclick=\"expand(",
+    "file": "index.js",
+    "line": 844,
+    "type": "template"
+  },
+  "js:index.js:844:3263e825": {
+    "en": ")\">&#xe395;",
+    "file": "index.js",
+    "line": 844,
+    "type": "template"
+  },
+  "js:index.js:846:e034e7a1": {
+    "en": "<div class=\"segin",
+    "file": "index.js",
+    "line": 846,
+    "type": "template"
+  },
+  "js:index.js:846:a45ebe1a": {
+    "en": "\" id=\"seg",
+    "file": "index.js",
+    "line": 846,
+    "type": "template"
+  },
+  "js:index.js:846:7e5ff8a5": {
+    "en": "in\">",
+    "file": "index.js",
+    "line": 846,
+    "type": "template"
+  },
+  "js:index.js:847:42ee82c9": {
+    "en": "<input type=\"text\" class=\"ptxt\" id=\"seg",
+    "file": "index.js",
+    "line": 847,
+    "type": "template"
+  },
+  "js:index.js:847:f61adb74": {
+    "en": "t\" autocomplete=\"off\" maxlength=",
+    "file": "index.js",
+    "line": 847,
+    "type": "template"
+  },
+  "js:index.js:847:463a076e": {
+    "en": "value=\"",
+    "file": "index.js",
+    "line": 847,
+    "type": "template"
+  },
+  "js:index.js:847:5bef6953": {
+    "en": "\" placeholder=\"Enter name...\"/>",
+    "file": "index.js",
+    "line": 847,
+    "type": "template"
+  },
+  "js:index.js:855:e2945a05": {
+    "en": "<input class=\"segn\" id=\"seg",
+    "file": "index.js",
+    "line": 855,
+    "type": "template"
+  },
+  "js:index.js:855:78ba2832": {
+    "en": "s\" type=\"number\" min=\"0\" max=\"",
+    "file": "index.js",
+    "line": 855,
+    "type": "template"
+  },
+  "js:index.js:855:664fecbf": {
+    "en": "\" value=\"",
+    "file": "index.js",
+    "line": 855,
+    "type": "template"
+  },
+  "js:index.js:855:86cd3d2e": {
+    "en": "\" oninput=\"updateLen(",
+    "file": "index.js",
+    "line": 855,
+    "type": "template"
+  },
+  "js:index.js:855:97e927c8": {
+    "en": ")\" onkeydown=\"segEnter(",
+    "file": "index.js",
+    "line": 855,
+    "type": "template"
+  },
+  "js:index.js:856:0423a455": {
+    "en": "<input class=\"segn\" id=\"seg",
+    "file": "index.js",
+    "line": 856,
+    "type": "template"
+  },
+  "js:index.js:856:3ac0c29f": {
+    "en": "e\" type=\"number\" min=\"0\" max=\"",
+    "file": "index.js",
+    "line": 856,
+    "type": "template"
+  },
+  "js:index.js:856:fecf8da1": {
+    "en": "\" value=\"",
+    "file": "index.js",
+    "line": 856,
+    "type": "template"
+  },
+  "js:index.js:856:ace95b04": {
+    "en": "\" oninput=\"updateLen(",
+    "file": "index.js",
+    "line": 856,
+    "type": "template"
+  },
+  "js:index.js:856:2ae227be": {
+    "en": ")\" onkeydown=\"segEnter(",
+    "file": "index.js",
+    "line": 856,
+    "type": "template"
+  },
+  "js:index.js:857:ed3ef39b": {
+    "en": "<input class=\"segn",
+    "file": "index.js",
+    "line": 857,
+    "type": "template"
+  },
+  "js:index.js:857:0387947b": {
+    "en": "\" id=\"seg",
+    "file": "index.js",
+    "line": 857,
+    "type": "template"
+  },
+  "js:index.js:857:cb758293": {
+    "en": "of\" type=\"number\" value=\"",
+    "file": "index.js",
+    "line": 857,
+    "type": "template"
+  },
+  "js:index.js:857:54761f66": {
+    "en": "\" oninput=\"updateLen(",
+    "file": "index.js",
+    "line": 857,
+    "type": "template"
+  },
+  "js:index.js:866:975d3493": {
+    "en": "Grouping",
+    "file": "index.js",
+    "line": 866,
+    "type": "template"
+  },
+  "js:index.js:867:38ebe193": {
+    "en": "Spacing",
+    "file": "index.js",
+    "line": 867,
+    "type": "template"
+  },
+  "js:index.js:871:6aa8fd6c": {
+    "en": "<input class=\"segn\" id=\"seg",
+    "file": "index.js",
+    "line": 871,
+    "type": "template"
+  },
+  "js:index.js:871:920f570d": {
+    "en": "grp\" type=\"number\" min=\"1\" max=\"255\" value=\"",
+    "file": "index.js",
+    "line": 871,
+    "type": "template"
+  },
+  "js:index.js:871:cb506f25": {
+    "en": "\" oninput=\"updateLen(",
+    "file": "index.js",
+    "line": 871,
+    "type": "template"
+  },
+  "js:index.js:871:4ba7132f": {
+    "en": ")\" onkeydown=\"segEnter(",
+    "file": "index.js",
+    "line": 871,
+    "type": "template"
+  },
+  "js:index.js:872:2f9734eb": {
+    "en": "<input class=\"segn\" id=\"seg",
+    "file": "index.js",
+    "line": 872,
+    "type": "template"
+  },
+  "js:index.js:872:b8011a41": {
+    "en": "spc\" type=\"number\" min=\"0\" max=\"255\" value=\"",
+    "file": "index.js",
+    "line": 872,
+    "type": "template"
+  },
+  "js:index.js:872:4efa5e83": {
+    "en": "\" oninput=\"updateLen(",
+    "file": "index.js",
+    "line": 872,
+    "type": "template"
+  },
+  "js:index.js:872:a920bb1d": {
+    "en": ")\" onkeydown=\"segEnter(",
+    "file": "index.js",
+    "line": 872,
+    "type": "template"
+  },
+  "js:index.js:873:9b9d909e": {
+    "en": "<button class=\"btn btn-xs\" title=\"Update\" onclick=\"setSeg(",
+    "file": "index.js",
+    "line": 873,
+    "type": "template"
+  },
+  "js:index.js:873:97b7f82e": {
+    "en": ")\"><i class=\"icons btn-icon\" id=\"segc",
+    "file": "index.js",
+    "line": 873,
+    "type": "template"
+  },
+  "js:index.js:873:0ecaf9e4": {
+    "en": "\">&#xe390;",
+    "file": "index.js",
+    "line": 873,
+    "type": "template"
+  },
+  "js:index.js:876:5702d035": {
+    "en": "<div class=\"h bp\" id=\"seg",
+    "file": "index.js",
+    "line": 876,
+    "type": "template"
+  },
+  "js:index.js:876:934a42f4": {
+    "en": "len\">",
+    "file": "index.js",
+    "line": 876,
+    "type": "template"
+  },
+  "js:index.js:881:b657c616": {
+    "en": "<label class=\"check revchkl\" id=\"seg",
+    "file": "index.js",
+    "line": 881,
+    "type": "template"
+  },
+  "js:index.js:881:a85f74d0": {
+    "en": "lbtm\">",
+    "file": "index.js",
+    "line": 881,
+    "type": "template"
+  },
+  "js:index.js:888:081f7db9": {
+    "en": "<button class=\"btn btn-xs\" id=\"segr",
+    "file": "index.js",
+    "line": 888,
+    "type": "template"
+  },
+  "js:index.js:888:cf102c6f": {
+    "en": "\" title=\"Repeat until end\" onclick=\"rptSeg(",
+    "file": "index.js",
+    "line": 888,
+    "type": "template"
+  },
+  "js:index.js:888:33472b21": {
+    "en": ")\">&#xe22d;",
+    "file": "index.js",
+    "line": 888,
+    "type": "template"
+  },
+  "js:index.js:889:9ca5e736": {
+    "en": "<button class=\"btn btn-xs\" id=\"segd",
+    "file": "index.js",
+    "line": 889,
+    "type": "template"
+  },
+  "js:index.js:889:be5af059": {
+    "en": "\" title=\"Delete\" onclick=\"delSeg(",
+    "file": "index.js",
+    "line": 889,
+    "type": "template"
+  },
+  "js:index.js:889:6377acd8": {
+    "en": ")\">&#xe037;",
+    "file": "index.js",
+    "line": 889,
+    "type": "template"
+  },
+  "js:index.js:905:39ca7395": {
+    "en": "segr",
+    "file": "index.js",
+    "line": 905,
+    "type": "template"
+  },
+  "js:index.js:908:25784b44": {
+    "en": "segd",
+    "file": "index.js",
+    "line": 908,
+    "type": "template"
+  },
+  "js:index.js:909:349b20a8": {
+    "en": "segp0",
+    "file": "index.js",
+    "line": 909,
+    "type": "template"
+  },
+  "js:index.js:913:0a914dad": {
+    "en": "segr",
+    "file": "index.js",
+    "line": 913,
+    "type": "template"
+  },
+  "js:index.js:917:61f15a72": {
+    "en": "Ledmap:&nbsp;",
+    "file": "index.js",
+    "line": 917,
+    "type": "template"
+  },
+  "js:index.js:918:a75c5088": {
+    "en": "<option",
+    "file": "index.js",
+    "line": 918,
+    "type": "template"
+  },
+  "js:index.js:918:ec8ba4cc": {
+    "en": "value=\"",
+    "file": "index.js",
+    "line": 918,
+    "type": "template"
+  },
+  "js:index.js:988:809b63e3": {
+    "en": "<div class=\"lstIprev\" style=\"",
+    "file": "index.js",
+    "line": 988,
+    "type": "template"
+  },
+  "js:index.js:1003:bc9a96d3": {
+    "en": "<div class=\"lstIprev\" style=\"",
+    "file": "index.js",
+    "line": 1003,
+    "type": "template"
+  },
+  "js:index.js:1020:7904d59e": {
+    "en": "<div class=\"lstIprev\" style=\"",
+    "file": "index.js",
+    "line": 1020,
+    "type": "template"
+  },
+  "js:index.js:1076:752a3daf": {
+    "en": "rgb(",
+    "file": "index.js",
+    "line": 1076,
+    "type": "template"
+  },
+  "js:index.js:1079:65b747c9": {
+    "en": "background: linear-gradient(to right,",
+    "file": "index.js",
+    "line": 1079,
+    "type": "template"
+  },
+  "js:index.js:1084:ed17bde6": {
+    "en": "<div class=\"lstI",
+    "file": "index.js",
+    "line": 1084,
+    "type": "template"
+  },
+  "js:index.js:1084:9339c926": {
+    "en": "\" data-id=\"",
+    "file": "index.js",
+    "line": 1084,
+    "type": "template"
+  },
+  "js:index.js:1084:dcff9828": {
+    "en": "onClick=\"",
+    "file": "index.js",
+    "line": 1084,
+    "type": "template"
+  },
+  "js:index.js:1085:4d490256": {
+    "en": "<label title=\"(",
+    "file": "index.js",
+    "line": 1085,
+    "type": "template"
+  },
+  "js:index.js:1085:4289e392": {
+    "en": ")\" class=\"radio schkl\" onclick=\"event.preventDefault()\">",
+    "file": "index.js",
+    "line": 1085,
+    "type": "template"
+  },
+  "js:index.js:1086:aa004285": {
+    "en": "<input type=\"radio\" value=\"",
+    "file": "index.js",
+    "line": 1086,
+    "type": "template"
+  },
+  "js:index.js:1086:4a4c0c8f": {
+    "en": "\" name=\"",
+    "file": "index.js",
+    "line": 1086,
+    "type": "template"
+  },
+  "js:index.js:1133:9600c633": {
+    "en": "<i class=\"icons e-icon flr",
+    "file": "index.js",
+    "line": 1133,
+    "type": "template"
+  },
+  "js:index.js:1133:c92c0a26": {
+    "en": "\" onclick=\"rmtTgl('",
+    "file": "index.js",
+    "line": 1133,
+    "type": "template"
+  },
+  "js:index.js:1133:d498c5d6": {
+    "en": "',this);\"\">&#xe08f;",
+    "file": "index.js",
+    "line": 1133,
+    "type": "template"
+  },
+  "js:index.js:1134:3a5f3477": {
+    "en": "<a class=\"btn\" title=\"",
+    "file": "index.js",
+    "line": 1134,
+    "type": "template"
+  },
+  "js:index.js:1134:0ddbce4a": {
+    "en": "\" href=\"http://",
+    "file": "index.js",
+    "line": 1134,
+    "type": "template"
+  },
+  "js:index.js:1140:232ce8a8": {
+    "en": "Instance List is disabled.",
+    "file": "index.js",
+    "line": 1140,
+    "type": "template"
+  },
+  "js:index.js:1141:2bdb8ec0": {
+    "en": "No other instances found.",
+    "file": "index.js",
+    "line": 1141,
+    "type": "template"
+  },
+  "js:index.js:1155:d59e22d1": {
+    "en": "Could not load Node list!",
+    "file": "index.js",
+    "line": 1155,
+    "type": "showToast"
+  },
+  "js:index.js:1176:85214226": {
+    "en": "linear-gradient(90deg, var(--bg)",
+    "file": "index.js",
+    "line": 1176,
+    "type": "template"
+  },
+  "js:index.js:1176:c45ee5c3": {
+    "en": "%, var(--c-6)",
+    "file": "index.js",
+    "line": 1176,
+    "type": "template"
+  },
+  "js:index.js:1222:cf89012d": {
+    "en": "lbtm",
+    "file": "index.js",
+    "line": 1222,
+    "type": "template"
+  },
+  "js:index.js:1226:575d1045": {
+    "en": ".lstI[data-id=\"",
+    "file": "index.js",
+    "line": 1226,
+    "type": "template"
+  },
+  "js:index.js:1229:b1a4642f": {
+    "en": "map2D",
+    "file": "index.js",
+    "line": 1229,
+    "type": "template"
+  },
+  "js:index.js:1246:0b86a2aa": {
+    "en": "LEDs",
+    "file": "index.js",
+    "line": 1246,
+    "type": "template"
+  },
+  "js:index.js:1257:ace7a8d3": {
+    "en": "virtual)",
+    "file": "index.js",
+    "line": 1257,
+    "type": "template"
+  },
+  "js:index.js:1332:2673182d": {
+    "en": "input[name=\"palette\"][value=\"",
+    "file": "index.js",
+    "line": 1332,
+    "type": "template"
+  },
+  "js:index.js:1338:54b95e28": {
+    "en": ".lstI[data-id=\"",
+    "file": "index.js",
+    "line": 1338,
+    "type": "template"
+  },
+  "js:index.js:1345:dda25f4d": {
+    "en": "Palette:",
+    "file": "index.js",
+    "line": 1345,
+    "type": "innerText"
+  },
+  "js:index.js:1362:b26fb399": {
+    "en": "input[name=\"fx\"][value=\"",
+    "file": "index.js",
+    "line": 1362,
+    "type": "template"
+  },
+  "js:index.js:1371:08c776b8": {
+    "en": ".lstI[data-id=\"",
+    "file": "index.js",
+    "line": 1371,
+    "type": "template"
+  },
+  "js:index.js:1394:6295dce4": {
+    "en": "Effect:",
+    "file": "index.js",
+    "line": 1394,
+    "type": "innerText"
+  },
+  "js:index.js:1398:323dfd14": {
+    "en": "div[data-map=\"map2D\"]",
+    "file": "index.js",
+    "line": 1398,
+    "type": "template"
+  },
+  "js:index.js:1401:7da041dd": {
+    "en": "div[data-snd=\"si\"]",
+    "file": "index.js",
+    "line": 1401,
+    "type": "template"
+  },
+  "js:index.js:1411:599893fc": {
+    "en": "WLED is receiving live ${i.lm} data${sour}",
+    "file": "index.js",
+    "line": 1411,
+    "type": "innerHTML"
+  },
+  "js:index.js:1411:1780b500": {
+    "en": "WLED is receiving live",
+    "file": "index.js",
+    "line": 1411,
+    "type": "template"
+  },
+  "js:index.js:1411:533451a8": {
+    "en": "data",
+    "file": "index.js",
+    "line": 1411,
+    "type": "template"
+  },
+  "js:index.js:1506:0d4030d3": {
+    "en": "No segments!",
+    "file": "index.js",
+    "line": 1506,
+    "type": "showToast"
+  },
+  "js:index.js:1541:8b03c1c5": {
+    "en": "Denied!",
+    "file": "index.js",
+    "line": 1541,
+    "type": "errstr"
+  },
+  "js:index.js:1544:1557af55": {
+    "en": "Buffer locked!",
+    "file": "index.js",
+    "line": 1544,
+    "type": "errstr"
+  },
+  "js:index.js:1547:ce8fde5f": {
+    "en": "No RAM for buffer!",
+    "file": "index.js",
+    "line": 1547,
+    "type": "errstr"
+  },
+  "js:index.js:1550:e5455c6b": {
+    "en": "Effect RAM depleted!",
+    "file": "index.js",
+    "line": 1550,
+    "type": "errstr"
+  },
+  "js:index.js:1553:c35f52aa": {
+    "en": "JSON parsing error!",
+    "file": "index.js",
+    "line": 1553,
+    "type": "errstr"
+  },
+  "js:index.js:1556:4275bbe6": {
+    "en": "Could not mount filesystem!",
+    "file": "index.js",
+    "line": 1556,
+    "type": "errstr"
+  },
+  "js:index.js:1559:534728e2": {
+    "en": "Not enough space to save preset!",
+    "file": "index.js",
+    "line": 1559,
+    "type": "errstr"
+  },
+  "js:index.js:1562:ed2ec2ed": {
+    "en": "Preset not found.",
+    "file": "index.js",
+    "line": 1562,
+    "type": "errstr"
+  },
+  "js:index.js:1565:cff1120b": {
+    "en": "Missing ir.json.",
+    "file": "index.js",
+    "line": 1565,
+    "type": "errstr"
+  },
+  "js:index.js:1568:c96aa3a8": {
+    "en": "A filesystem error has occured.",
+    "file": "index.js",
+    "line": 1568,
+    "type": "errstr"
+  },
+  "js:index.js:1571:0e6d2eed": {
+    "en": "Error",
+    "file": "index.js",
+    "line": 1571,
+    "type": "showToast"
+  },
+  "js:index.js:1667:1795c502": {
+    "en": "Fx",
+    "file": "index.js",
+    "line": 1667,
+    "type": "innerHTML"
+  },
+  "js:index.js:1668:2fdb9226": {
+    "en": "Bg",
+    "file": "index.js",
+    "line": 1668,
+    "type": "innerHTML"
+  },
+  "js:index.js:1669:c3dff68e": {
+    "en": "Cs",
+    "file": "index.js",
+    "line": 1669,
+    "type": "innerHTML"
+  },
+  "js:index.js:1766:a619d7ce": {
+    "en": "Empty response",
+    "file": "index.js",
+    "line": 1766,
+    "type": "showToast"
+  },
+  "js:index.js:1809:b5c229de": {
+    "en": "Timer active. Your light will turn ${nlTar > 0 ?",
+    "file": "index.js",
+    "line": 1809,
+    "type": "showToast"
+  },
+  "js:index.js:1809:fc32f50b": {
+    "en": "Timer active. Your light will turn",
+    "file": "index.js",
+    "line": 1809,
+    "type": "template"
+  },
+  "js:index.js:1809:e0e1e0dc": {
+    "en": "minutes.",
+    "file": "index.js",
+    "line": 1809,
+    "type": "template"
+  },
+  "js:index.js:1811:932a2a90": {
+    "en": "Timer deactivated.",
+    "file": "index.js",
+    "line": 1811,
+    "type": "showToast"
+  },
+  "js:index.js:1820:18023339": {
+    "en": "Other lights in the network will now sync to this one.",
+    "file": "index.js",
+    "line": 1820,
+    "type": "showToast"
+  },
+  "js:index.js:1821:6a6a2347": {
+    "en": "This light and other lights in the network will no longer sync.",
+    "file": "index.js",
+    "line": 1821,
+    "type": "showToast"
+  },
+  "js:index.js:1837:388ff05f": {
+    "en": "<iframe id=\"",
+    "file": "index.js",
+    "line": 1837,
+    "type": "template"
+  },
+  "js:index.js:1837:6000c7bd": {
+    "en": "\" src=\"about:blank\">",
+    "file": "index.js",
+    "line": 1837,
+    "type": "template"
+  },
+  "js:index.js:1888:b4acd165": {
+    "en": "<input class=\"ptxt show\" type=\"text\" id=\"seg",
+    "file": "index.js",
+    "line": 1888,
+    "type": "template"
+  },
+  "js:index.js:1888:d89451f8": {
+    "en": "t\" autocomplete=\"off\" maxlength=32 value=\"\" placeholder=\"New segment",
+    "file": "index.js",
+    "line": 1888,
+    "type": "template"
+  },
+  "js:index.js:1895:1df4b342": {
+    "en": "<input class=\"segn\" id=\"seg",
+    "file": "index.js",
+    "line": 1895,
+    "type": "template"
+  },
+  "js:index.js:1895:ba714eba": {
+    "en": "s\" type=\"number\" min=\"0\" max=\"",
+    "file": "index.js",
+    "line": 1895,
+    "type": "template"
+  },
+  "js:index.js:1895:a79d71a9": {
+    "en": "\" value=\"",
+    "file": "index.js",
+    "line": 1895,
+    "type": "template"
+  },
+  "js:index.js:1895:387f00ec": {
+    "en": "\" oninput=\"updateLen(",
+    "file": "index.js",
+    "line": 1895,
+    "type": "template"
+  },
+  "js:index.js:1895:42cb5d44": {
+    "en": ")\" onkeydown=\"segEnter(",
+    "file": "index.js",
+    "line": 1895,
+    "type": "template"
+  },
+  "js:index.js:1896:35114e8a": {
+    "en": "<input class=\"segn\" id=\"seg",
+    "file": "index.js",
+    "line": 1896,
+    "type": "template"
+  },
+  "js:index.js:1896:6171b429": {
+    "en": "e\" type=\"number\" min=\"0\" max=\"",
+    "file": "index.js",
+    "line": 1896,
+    "type": "template"
+  },
+  "js:index.js:1896:bcf966f8": {
+    "en": "\" value=\"",
+    "file": "index.js",
+    "line": 1896,
+    "type": "template"
+  },
+  "js:index.js:1896:40ed1394": {
+    "en": "\" oninput=\"updateLen(",
+    "file": "index.js",
+    "line": 1896,
+    "type": "template"
+  },
+  "js:index.js:1896:7ddb0727": {
+    "en": ")\" onkeydown=\"segEnter(",
+    "file": "index.js",
+    "line": 1896,
+    "type": "template"
+  },
+  "js:index.js:1897:408f04e9": {
+    "en": "<button class=\"btn btn-xs\" onclick=\"setSeg(",
+    "file": "index.js",
+    "line": 1897,
+    "type": "template"
+  },
+  "js:index.js:1897:e3074fcb": {
+    "en": ");\"><i class=\"icons bth-icon\" id=\"segc",
+    "file": "index.js",
+    "line": 1897,
+    "type": "template"
+  },
+  "js:index.js:1897:34881a52": {
+    "en": "\">&#xe390;",
+    "file": "index.js",
+    "line": 1897,
+    "type": "template"
+  },
+  "js:index.js:1899:a156a90e": {
+    "en": "<tr id=\"mkSYH\" class=\"",
+    "file": "index.js",
+    "line": 1899,
+    "type": "template"
+  },
+  "js:index.js:1899:3dce1207": {
+    "en": "\">Start Y",
+    "file": "index.js",
+    "line": 1899,
+    "type": "template"
+  },
+  "js:index.js:1900:996a7b9d": {
+    "en": "<tr id=\"mkSYD\" class=\"",
+    "file": "index.js",
+    "line": 1900,
+    "type": "template"
+  },
+  "js:index.js:1901:4008288a": {
+    "en": "<input class=\"segn\" id=\"seg",
+    "file": "index.js",
+    "line": 1901,
+    "type": "template"
+  },
+  "js:index.js:1901:5d24d915": {
+    "en": "sY\" type=\"number\" min=\"0\" max=\"",
+    "file": "index.js",
+    "line": 1901,
+    "type": "template"
+  },
+  "js:index.js:1901:899acfef": {
+    "en": "\" value=\"0\" oninput=\"updateLen(",
+    "file": "index.js",
+    "line": 1901,
+    "type": "template"
+  },
+  "js:index.js:1901:57e70293": {
+    "en": ")\" onkeydown=\"segEnter(",
+    "file": "index.js",
+    "line": 1901,
+    "type": "template"
+  },
+  "js:index.js:1902:ea335f34": {
+    "en": "<input class=\"segn\" id=\"seg",
+    "file": "index.js",
+    "line": 1902,
+    "type": "template"
+  },
+  "js:index.js:1902:d575a641": {
+    "en": "eY\" type=\"number\" min=\"0\" max=\"",
+    "file": "index.js",
+    "line": 1902,
+    "type": "template"
+  },
+  "js:index.js:1902:db4a1cdf": {
+    "en": "\" value=\"",
+    "file": "index.js",
+    "line": 1902,
+    "type": "template"
+  },
+  "js:index.js:1902:7eefd9ae": {
+    "en": "\" oninput=\"updateLen(",
+    "file": "index.js",
+    "line": 1902,
+    "type": "template"
+  },
+  "js:index.js:1902:96438fac": {
+    "en": ")\" onkeydown=\"segEnter(",
+    "file": "index.js",
+    "line": 1902,
+    "type": "template"
+  },
+  "js:index.js:1905:2a03886b": {
+    "en": "<div class=\"h\" id=\"seg",
+    "file": "index.js",
+    "line": 1905,
+    "type": "template"
+  },
+  "js:index.js:1905:e3425921": {
+    "en": "len\">",
+    "file": "index.js",
+    "line": 1905,
+    "type": "template"
+  },
+  "js:index.js:1905:5e461451": {
+    "en": "LEDs",
+    "file": "index.js",
+    "line": 1905,
+    "type": "template"
+  },
+  "js:index.js:1906:90ce94c8": {
+    "en": "Cancel",
+    "file": "index.js",
+    "line": 1906,
+    "type": "template"
+  },
+  "js:index.js:1914:933d892f": {
+    "en": "<div class=\"seg btn btn-s",
+    "file": "index.js",
+    "line": 1914,
+    "type": "template"
+  },
+  "js:index.js:1914:691f507f": {
+    "en": "\" style=\"padding:0;margin-bottom:12px;\">",
+    "file": "index.js",
+    "line": 1914,
+    "type": "template"
+  },
+  "js:index.js:1916:85b92893": {
+    "en": "<div class=\"segname\"",
+    "file": "index.js",
+    "line": 1916,
+    "type": "template"
+  },
+  "js:index.js:1916:3fa2fd86": {
+    "en": ">&#xe18a;Add segment",
+    "file": "index.js",
+    "line": 1916,
+    "type": "template"
+  },
+  "js:index.js:1918:13e19dfd": {
+    "en": "&#xE34B;",
+    "file": "index.js",
+    "line": 1918,
+    "type": "template"
+  },
+  "js:index.js:1938:1d6e0277": {
+    "en": "<option value=\"",
+    "file": "index.js",
+    "line": 1938,
+    "type": "template"
+  },
+  "js:index.js:1955:247e5138": {
+    "en": "#seg",
+    "file": "index.js",
+    "line": 1955,
+    "type": "template"
+  },
+  "js:index.js:1955:e28dd9fe": {
+    "en": ".sel",
+    "file": "index.js",
+    "line": 1955,
+    "type": "template"
+  },
+  "js:index.js:2010:da102553": {
+    "en": "rtgl",
+    "file": "index.js",
+    "line": 2010,
+    "type": "template"
+  },
+  "js:index.js:2011:bb9f709a": {
+    "en": "rptgl",
+    "file": "index.js",
+    "line": 2011,
+    "type": "template"
+  },
+  "js:index.js:2024:538cd8ad": {
+    "en": "manual",
+    "file": "index.js",
+    "line": 2024,
+    "type": "template"
+  },
+  "js:index.js:2066:bfd2b010": {
+    "en": "Restore preset",
+    "file": "index.js",
+    "line": 2066,
+    "type": "option"
+  },
+  "js:index.js:2089:75960372": {
+    "en": "Ledmap:&nbsp;<select class=\"sel-p\" id=\"p",
+    "file": "index.js",
+    "line": 2089,
+    "type": "template"
+  },
+  "js:index.js:2089:59b31e7b": {
+    "en": "lmp\">Unchanged",
+    "file": "index.js",
+    "line": 2089,
+    "type": "template"
+  },
+  "js:index.js:2089:c7b630bf": {
+    "en": "Unchanged",
+    "file": "index.js",
+    "line": 2089,
+    "type": "option"
+  },
+  "js:index.js:2090:36ec1431": {
+    "en": "<option value=\"",
+    "file": "index.js",
+    "line": 2090,
+    "type": "template"
+  },
+  "js:index.js:2090:4d4a156e": {
+    "en": "0 && pJson[i].ledmap==k.id)?\" selected\":\"\"}>${k.id==0?'Default':(k.n?k.n:'ledmap'+k.id+'.json')}",
+    "file": "index.js",
+    "line": 2090,
+    "type": "option"
+  },
+  "js:index.js:2140:395454f4": {
+    "en": "manual",
+    "file": "index.js",
+    "line": 2140,
+    "type": "template"
+  },
+  "js:index.js:2169:517b4061": {
+    "en": "You need at least 2 presets to make a playlist!",
+    "file": "index.js",
+    "line": 2169,
+    "type": "showToast"
+  },
+  "js:index.js:2190:0db6e90e": {
+    "en": "&#xe18a;Preset",
+    "file": "index.js",
+    "line": 2190,
+    "type": "template"
+  },
+  "js:index.js:2191:59731b91": {
+    "en": "&#xe18a;Playlist",
+    "file": "index.js",
+    "line": 2191,
+    "type": "template"
+  },
+  "js:index.js:2196:df5f285d": {
+    "en": "cstgl",
+    "file": "index.js",
+    "line": 2196,
+    "type": "template"
+  },
+  "js:index.js:2241:674209a5": {
+    "en": "segcont",
+    "file": "index.js",
+    "line": 2241,
+    "type": "template"
+  },
+  "js:index.js:2241:b85a963f": {
+    "en": "div[data-set=\"",
+    "file": "index.js",
+    "line": 2241,
+    "type": "template"
+  },
+  "js:index.js:2311:2b1553f8": {
+    "en": "You need to have multiple segments to delete one!",
+    "file": "index.js",
+    "line": 2311,
+    "type": "showToast"
+  },
+  "js:index.js:2412:39ce7d9b": {
+    "en": "#fxlist input[name=\"fx\"][value=\"",
+    "file": "index.js",
+    "line": 2412,
+    "type": "template"
+  },
+  "js:index.js:2429:a3ea8412": {
+    "en": "#pallist input[name=\"palette\"][value=\"",
+    "file": "index.js",
+    "line": 2429,
+    "type": "template"
+  },
+  "js:index.js:2498:b7ae3c6e": {
+    "en": "Loading preset",
+    "file": "index.js",
+    "line": 2498,
+    "type": "showToast"
+  },
+  "js:index.js:2506:25c9252a": {
+    "en": "Preset ID must be 250 or less.",
+    "file": "index.js",
+    "line": 2506,
+    "type": "alert"
+  },
+  "js:index.js:2510:c72d8bd6": {
+    "en": "cstgl",
+    "file": "index.js",
+    "line": 2510,
+    "type": "template"
+  },
+  "js:index.js:2517:09132f55": {
+    "en": "&#9888; Please enter your API command first",
+    "file": "index.js",
+    "line": 2517,
+    "type": "innerHTML"
+  },
+  "js:index.js:2517:0afe9916": {
+    "en": "warn",
+    "file": "index.js",
+    "line": 2517,
+    "type": "template"
+  },
+  "js:index.js:2520:14fec105": {
+    "en": "&#9888; Syntax error in custom JSON API command",
+    "file": "index.js",
+    "line": 2520,
+    "type": "innerHTML"
+  },
+  "js:index.js:2520:705143d6": {
+    "en": "warn",
+    "file": "index.js",
+    "line": 2520,
+    "type": "template"
+  },
+  "js:index.js:2523:d925330b": {
+    "en": "&#9888; Please refresh the page before modifying this preset",
+    "file": "index.js",
+    "line": 2523,
+    "type": "innerHTML"
+  },
+  "js:index.js:2523:ee4a37fd": {
+    "en": "warn",
+    "file": "index.js",
+    "line": 2523,
+    "type": "template"
+  },
+  "js:index.js:2538:75955308": {
+    "en": "ibtgl",
+    "file": "index.js",
+    "line": 2538,
+    "type": "template"
+  },
+  "js:index.js:2539:3d9e54ed": {
+    "en": "sbtgl",
+    "file": "index.js",
+    "line": 2539,
+    "type": "template"
+  },
+  "js:index.js:2540:a265f94a": {
+    "en": "sbchk",
+    "file": "index.js",
+    "line": 2540,
+    "type": "template"
+  },
+  "js:index.js:2550:42ea8774": {
+    "en": "Saving",
+    "file": "index.js",
+    "line": 2550,
+    "type": "showToast"
+  },
+  "js:index.js:2722:08acd5d8": {
+    "en": "rgb(",
+    "file": "index.js",
+    "line": 2722,
+    "type": "template"
+  },
+  "js:index.js:2767:0b6ed4e1": {
+    "en": "/win&T=2",
+    "file": "index.js",
+    "line": 2767,
+    "type": "template"
+  },
+  "js:index.js:2792:cd8be3bf": {
+    "en": "hsl(",
+    "file": "index.js",
+    "line": 2792,
+    "type": "template"
+  },
+  "js:index.js:2792:db6314fa": {
+    "en": ", 100%, 50%)",
+    "file": "index.js",
+    "line": 2792,
+    "type": "template"
+  },
+  "js:index.js:2803:c51fb45d": {
+    "en": "Confirm Reboot",
+    "file": "index.js",
+    "line": 2803,
+    "type": "innerHTML"
+  },
+  "js:index.js:2815:445ffe0f": {
+    "en": "Confirm reset",
+    "file": "index.js",
+    "line": 2815,
+    "type": "innerHTML"
+  },
+  "js:index.js:2820:cc70a5f4": {
+    "en": "Reset segments",
+    "file": "index.js",
+    "line": 2820,
+    "type": "innerHTML"
+  },
+  "js:index.js:2860:648911cd": {
+    "en": "/json/palx?page=",
+    "file": "index.js",
+    "line": 2860,
+    "type": "template"
+  },
+  "js:index.js:3061:3def3f64": {
+    "en": "cstgl",
+    "file": "index.js",
+    "line": 3061,
+    "type": "template"
+  },
+  "js:index.js:3389:c488429e": {
+    "en": "You are now running WLED",
+    "file": "index.js",
+    "line": 3389,
+    "type": "template"
+  },
+  "js:index.js:3390:12aebe51": {
+    "en": "Your WLED has been upgraded from",
+    "file": "index.js",
+    "line": 3390,
+    "type": "template"
+  },
+  "js:index.js:3430:22b6f9eb": {
+    "en": "You will not be asked again.",
+    "file": "index.js",
+    "line": 3430,
+    "type": "showToast"
+  },
+  "js:index.js:3439:3c6732a8": {
+    "en": "Reporting upgrade...",
+    "file": "index.js",
+    "line": 3439,
+    "type": "showToast"
+  },
+  "js:index.js:3536:a7e4e752": {
+    "en": "Thank you! Future upgrades will be reported automatically.",
+    "file": "index.js",
+    "line": 3536,
+    "type": "showToast"
+  },
+  "js:index.js:3538:3591598d": {
+    "en": "Thank you for reporting!",
+    "file": "index.js",
+    "line": 3538,
+    "type": "showToast"
+  },
+  "js:index.js:3542:182a53bb": {
+    "en": "Report failed. Please try again later.",
+    "file": "index.js",
+    "line": 3542,
+    "type": "showToast"
+  },
+  "js:index.js:3548:e7a34d2b": {
+    "en": "Report failed",
+    "file": "index.js",
+    "line": 3548,
+    "type": "showToast"
   }
 }

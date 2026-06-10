@@ -1,74 +1,290 @@
 {
-  "palette_0": "0",
-  "palette_1": "1",
-  "palette_2": "2",
-  "palette_3": "3",
-  "palette_4": "4",
-  "palette_5": "5",
-  "palette_6": "6",
-  "palette_7": "7",
-  "palette_8": "8",
-  "palette_9": "9",
-  "palette_10": "10",
-  "palette_11": "11",
-  "palette_12": "12",
-  "palette_13": "13",
-  "palette_14": "14",
-  "palette_15": "15",
-  "palette_16": "16",
-  "palette_17": "17",
-  "palette_18": "18",
-  "palette_19": "19",
-  "palette_20": "20",
-  "palette_21": "21",
-  "palette_22": "22",
-  "palette_23": "23",
-  "palette_24": "24",
-  "palette_25": "25",
-  "palette_26": "26",
-  "palette_27": "27",
-  "palette_28": "28",
-  "palette_29": "29",
-  "palette_30": "30",
-  "palette_31": "31",
-  "palette_32": "32",
-  "palette_33": "33",
-  "palette_34": "34",
-  "palette_35": "35",
-  "palette_36": "36",
-  "palette_37": "37",
-  "palette_38": "38",
-  "palette_39": "39",
-  "palette_40": "40",
-  "palette_41": "41",
-  "palette_42": "42",
-  "palette_43": "43",
-  "palette_44": "44",
-  "palette_45": "45",
-  "palette_46": "46",
-  "palette_47": "47",
-  "palette_48": "48",
-  "palette_49": "49",
-  "palette_50": "50",
-  "palette_51": "51",
-  "palette_52": "52",
-  "palette_53": "53",
-  "palette_54": "54",
-  "palette_55": "55",
-  "palette_56": "56",
-  "palette_57": "57",
-  "palette_58": "58",
-  "palette_59": "59",
-  "palette_60": "60",
-  "palette_61": "61",
-  "palette_62": "62",
-  "palette_63": "63",
-  "palette_64": "64",
-  "palette_65": "65",
-  "palette_66": "66",
-  "palette_67": "67",
-  "palette_68": "68",
-  "palette_69": "69",
-  "palette_70": "70",
-  "palette_71": "71"
+  "palette_0": {
+    "name": "Default",
+    "index": 0
+  },
+  "palette_1": {
+    "name": "* Random Cycle",
+    "index": 1
+  },
+  "palette_2": {
+    "name": "* Color 1",
+    "index": 2
+  },
+  "palette_3": {
+    "name": "* Colors 1&2",
+    "index": 3
+  },
+  "palette_4": {
+    "name": "* Color Gradient",
+    "index": 4
+  },
+  "palette_5": {
+    "name": "* Colors Only",
+    "index": 5
+  },
+  "palette_6": {
+    "name": "Party",
+    "index": 6
+  },
+  "palette_7": {
+    "name": "Cloud",
+    "index": 7
+  },
+  "palette_8": {
+    "name": "Lava",
+    "index": 8
+  },
+  "palette_9": {
+    "name": "Ocean",
+    "index": 9
+  },
+  "palette_10": {
+    "name": "Forest",
+    "index": 10
+  },
+  "palette_11": {
+    "name": "Rainbow",
+    "index": 11
+  },
+  "palette_12": {
+    "name": "Rainbow Bands",
+    "index": 12
+  },
+  "palette_13": {
+    "name": "Sunset",
+    "index": 13
+  },
+  "palette_14": {
+    "name": "Rivendell",
+    "index": 14
+  },
+  "palette_15": {
+    "name": "Breeze",
+    "index": 15
+  },
+  "palette_16": {
+    "name": "Red & Blue",
+    "index": 16
+  },
+  "palette_17": {
+    "name": "Yellowout",
+    "index": 17
+  },
+  "palette_18": {
+    "name": "Analogous",
+    "index": 18
+  },
+  "palette_19": {
+    "name": "Splash",
+    "index": 19
+  },
+  "palette_20": {
+    "name": "Pastel",
+    "index": 20
+  },
+  "palette_21": {
+    "name": "Sunset 2",
+    "index": 21
+  },
+  "palette_22": {
+    "name": "Beach",
+    "index": 22
+  },
+  "palette_23": {
+    "name": "Vintage",
+    "index": 23
+  },
+  "palette_24": {
+    "name": "Departure",
+    "index": 24
+  },
+  "palette_25": {
+    "name": "Landscape",
+    "index": 25
+  },
+  "palette_26": {
+    "name": "Beech",
+    "index": 26
+  },
+  "palette_27": {
+    "name": "Sherbet",
+    "index": 27
+  },
+  "palette_28": {
+    "name": "Hult",
+    "index": 28
+  },
+  "palette_29": {
+    "name": "Hult 64",
+    "index": 29
+  },
+  "palette_30": {
+    "name": "Drywet",
+    "index": 30
+  },
+  "palette_31": {
+    "name": "Jul",
+    "index": 31
+  },
+  "palette_32": {
+    "name": "Grintage",
+    "index": 32
+  },
+  "palette_33": {
+    "name": "Rewhi",
+    "index": 33
+  },
+  "palette_34": {
+    "name": "Tertiary",
+    "index": 34
+  },
+  "palette_35": {
+    "name": "Fire",
+    "index": 35
+  },
+  "palette_36": {
+    "name": "Icefire",
+    "index": 36
+  },
+  "palette_37": {
+    "name": "Cyane",
+    "index": 37
+  },
+  "palette_38": {
+    "name": "Light Pink",
+    "index": 38
+  },
+  "palette_39": {
+    "name": "Autumn",
+    "index": 39
+  },
+  "palette_40": {
+    "name": "Magenta",
+    "index": 40
+  },
+  "palette_41": {
+    "name": "Magred",
+    "index": 41
+  },
+  "palette_42": {
+    "name": "Yelmag",
+    "index": 42
+  },
+  "palette_43": {
+    "name": "Yelblu",
+    "index": 43
+  },
+  "palette_44": {
+    "name": "Orange & Teal",
+    "index": 44
+  },
+  "palette_45": {
+    "name": "Tiamat",
+    "index": 45
+  },
+  "palette_46": {
+    "name": "April Night",
+    "index": 46
+  },
+  "palette_47": {
+    "name": "Orangery",
+    "index": 47
+  },
+  "palette_48": {
+    "name": "C9",
+    "index": 48
+  },
+  "palette_49": {
+    "name": "Sakura",
+    "index": 49
+  },
+  "palette_50": {
+    "name": "Aurora",
+    "index": 50
+  },
+  "palette_51": {
+    "name": "Atlantica",
+    "index": 51
+  },
+  "palette_52": {
+    "name": "C9 2",
+    "index": 52
+  },
+  "palette_53": {
+    "name": "C9 New",
+    "index": 53
+  },
+  "palette_54": {
+    "name": "Temperature",
+    "index": 54
+  },
+  "palette_55": {
+    "name": "Aurora 2",
+    "index": 55
+  },
+  "palette_56": {
+    "name": "Retro Clown",
+    "index": 56
+  },
+  "palette_57": {
+    "name": "Candy",
+    "index": 57
+  },
+  "palette_58": {
+    "name": "Toxy Reaf",
+    "index": 58
+  },
+  "palette_59": {
+    "name": "Fairy Reaf",
+    "index": 59
+  },
+  "palette_60": {
+    "name": "Semi Blue",
+    "index": 60
+  },
+  "palette_61": {
+    "name": "Pink Candy",
+    "index": 61
+  },
+  "palette_62": {
+    "name": "Red Reaf",
+    "index": 62
+  },
+  "palette_63": {
+    "name": "Aqua Flash",
+    "index": 63
+  },
+  "palette_64": {
+    "name": "Yelblu Hot",
+    "index": 64
+  },
+  "palette_65": {
+    "name": "Lite Light",
+    "index": 65
+  },
+  "palette_66": {
+    "name": "Red Flash",
+    "index": 66
+  },
+  "palette_67": {
+    "name": "Blink Red",
+    "index": 67
+  },
+  "palette_68": {
+    "name": "Red Shift",
+    "index": 68
+  },
+  "palette_69": {
+    "name": "Red Tide",
+    "index": 69
+  },
+  "palette_70": {
+    "name": "Candy2",
+    "index": 70
+  },
+  "palette_71": {
+    "name": "Traffic Light",
+    "index": 71
+  }
 }

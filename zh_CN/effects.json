@@ -1,218 +1,1298 @@
 {
-  "_data_FX_MODE_STATIC": "常亮",
-  "_data_FX_MODE_COPY": "复制段",
-  "_data_FX_MODE_BLINK": "闪烁",
-  "_data_FX_MODE_BLINK_RAINBOW": "彩虹闪烁",
-  "_data_FX_MODE_STROBE": "频闪",
-  "_data_FX_MODE_STROBE_RAINBOW": "彩虹频闪",
-  "_data_FX_MODE_COLOR_WIPE": "擦除",
-  "_data_FX_MODE_COLOR_SWEEP": "扫动",
-  "_data_FX_MODE_COLOR_WIPE_RANDOM": "随机擦除",
-  "_data_FX_MODE_COLOR_SWEEP_RANDOM": "随机扫动",
-  "_data_FX_MODE_RANDOM_COLOR": "随机颜色",
-  "_data_FX_MODE_DYNAMIC": "动态",
-  "_data_FX_MODE_DYNAMIC_SMOOTH": "平滑动态",
-  "_data_FX_MODE_BREATH": "呼吸",
-  "_data_FX_MODE_FADE": "渐变",
-  "_data_FX_MODE_SCAN": "扫描",
-  "_data_FX_MODE_DUAL_SCAN": "双向扫描",
-  "_data_FX_MODE_RAINBOW": "色彩循环",
-  "_data_FX_MODE_RAINBOW_CYCLE": "彩虹",
-  "_data_FX_MODE_THEATER_CHASE": "剧场灯",
-  "_data_FX_MODE_THEATER_CHASE_RAINBOW": "彩虹剧场灯",
-  "_data_FX_MODE_RUNNING_DUAL": "双向跑马灯",
-  "_data_FX_MODE_RUNNING_LIGHTS": "跑马灯",
-  "_data_FX_MODE_SAW": "锯齿波",
-  "_data_FX_MODE_TWINKLE": "闪烁",
-  "_data_FX_MODE_DISSOLVE": "溶解",
-  "_data_FX_MODE_DISSOLVE_RANDOM": "随机溶解",
-  "_data_FX_MODE_SPARKLE": "闪耀",
-  "_data_FX_MODE_FLASH_SPARKLE": "暗闪耀",
-  "_data_FX_MODE_HYPER_SPARKLE": "增强闪耀",
-  "_data_FX_MODE_MULTI_STROBE": "强力频闪",
-  "_data_FX_MODE_ANDROID": "安卓",
-  "_data_FX_MODE_CHASE_COLOR": "追逐",
-  "_data_FX_MODE_CHASE_RANDOM": "随机追逐",
-  "_data_FX_MODE_CHASE_RAINBOW": "彩虹追逐",
-  "_data_FX_MODE_CHASE_RAINBOW_WHITE": "彩虹跑者",
-  "_data_FX_MODE_COLORFUL": "多彩",
-  "_data_FX_MODE_TRAFFIC_LIGHT": "交通灯",
-  "_data_FX_MODE_CHASE_FLASH": "闪光追逐",
-  "_data_FX_MODE_CHASE_FLASH_RANDOM": "随机闪光追逐",
-  "_data_FX_MODE_RUNNING_COLOR": "追逐 2",
-  "_data_FX_MODE_RUNNING_RANDOM": "流光",
-  "_data_FX_MODE_LARSON_SCANNER": "扫描仪",
-  "_data_FX_MODE_DUAL_LARSON_SCANNER": "双向扫描仪",
-  "_data_FX_MODE_COMET": "灯塔",
-  "_data_FX_MODE_FIREWORKS": "烟花",
-  "_data_FX_MODE_RAIN": "雨滴",
-  "_data_FX_MODE_FIRE_FLICKER": "火焰闪烁",
-  "_data_FX_MODE_GRADIENT": "渐变色",
-  "_data_FX_MODE_LOADING": "加载中",
-  "_data_FX_MODE_TWO_DOTS": "双点",
-  "_data_FX_MODE_FAIRY": "精灵",
-  "_data_FX_MODE_FAIRYTWINKLE": "精灵闪烁",
-  "_data_FX_MODE_TRICOLOR_CHASE": "追逐 3",
-  "_data_FX_MODE_ICU": "重症监护",
-  "_data_FX_MODE_TRICOLOR_WIPE": "三向擦除",
-  "_data_FX_MODE_TRICOLOR_FADE": "三向渐变",
-  "_data_FX_MODE_MULTI_COMET": "多彗星",
-  "_data_FX_MODE_RANDOM_CHASE": "流光 2",
-  "_data_FX_MODE_OSCILLATE": "振荡",
-  "_data_FX_MODE_LIGHTNING": "闪电",
-  "_data_FX_MODE_PRIDE_2015": "彩虹骄傲",
-  "_data_FX_MODE_COLORWAVES": "色波",
-  "_data_FX_MODE_JUGGLE": "杂耍",
-  "_data_FX_MODE_PALETTE": "调色板",
-  "_data_FX_MODE_FIRE_2012": "火焰 2012",
-  "_data_FX_MODE_BPM": "节拍",
-  "_data_FX_MODE_FILLNOISE8": "填充噪点",
-  "_data_FX_MODE_NOISE16_1": "噪点 1",
-  "_data_FX_MODE_NOISE16_2": "噪点 2",
-  "_data_FX_MODE_NOISE16_3": "噪点 3",
-  "_data_FX_MODE_NOISE16_4": "噪点 4",
-  "_data_FX_MODE_COLORTWINKLE": "色彩闪烁",
-  "_data_FX_MODE_LAKE": "湖面",
-  "_data_FX_MODE_METEOR": "流星",
-  "_data_FX_MODE_RAILWAY": "铁路",
-  "_data_FX_MODE_RIPPLE": "涟漪",
-  "_data_FX_MODE_RIPPLE_RAINBOW": "彩虹涟漪",
-  "_data_FX_MODE_TWINKLEFOX": "闪烁狐",
-  "_data_FX_MODE_TWINKLECAT": "闪烁猫",
-  "_data_FX_MODE_HALLOWEEN_EYES": "万圣节眼睛",
-  "_data_FX_MODE_STATIC_PATTERN": "实心图案",
-  "_data_FX_MODE_TRI_STATIC_PATTERN": "三色实心图案",
-  "_data_FX_MODE_SPOTS": "光斑",
-  "_data_FX_MODE_SPOTS_FADE": "光斑渐变",
-  "_data_FX_MODE_BOUNCINGBALLS": "弹跳球",
-  "_data_FX_MODE_ROLLINGBALLS": "滚动球",
-  "_data_FX_MODE_PACMAN": "吃豆人",
-  "_data_FX_MODE_SINELON": "正弦追逐",
-  "_data_FX_MODE_SINELON_DUAL": "双向正弦追逐",
-  "_data_FX_MODE_SINELON_RAINBOW": "彩虹正弦追逐",
-  "_data_FX_MODE_GLITTER": "闪光",
-  "_data_FX_MODE_SOLID_GLITTER": "实心闪光",
-  "_data_FX_MODE_POPCORN": "爆米花",
-  "_data_FX_MODE_CANDLE": "蜡烛",
-  "_data_FX_MODE_CANDLE_MULTI": "多蜡烛",
-  "_data_FX_MODE_STARBURST": "烟花星爆",
-  "_data_FX_MODE_EXPLODING_FIREWORKS": "烟花 1D",
-  "_data_FX_MODE_DRIP": "水滴",
-  "_data_FX_MODE_TETRIX": "俄罗斯方块",
-  "_data_FX_MODE_PLASMA": "等离子",
-  "_data_FX_MODE_PERCENT": "百分比",
-  "_data_FX_MODE_HEARTBEAT": "心跳",
-  "_data_FX_MODE_PACIFICA": "太平洋",
-  "_data_FX_MODE_SUNRISE": "日出",
-  "_data_FX_MODE_PHASED": "相位",
-  "_data_FX_MODE_PHASEDNOISE": "相位噪点",
-  "_data_FX_MODE_TWINKLEUP": "渐亮闪烁",
-  "_data_FX_MODE_NOISEPAL": "噪点调色板",
-  "_data_FX_MODE_SINEWAVE": "正弦波",
-  "_data_FX_MODE_FLOW": "流动",
-  "_data_FX_MODE_CHUNCHUN": "春春",
-  "_data_FX_MODE_DANCING_SHADOWS": "舞动阴影",
-  "_data_FX_MODE_WASHING_MACHINE": "洗衣机",
-  "_data_FX_MODE_IMAGE": "图像",
-  "_data_FX_MODE_BLENDS": "混合",
-  "_data_FX_MODE_TV_SIMULATOR": "电视模拟器",
-  "_data_FX_MODE_AURORA": "极光",
-  "_data_FX_MODE_PERLINMOVE": "柏林噪声移动",
-  "_data_FX_MODE_WAVESINS": "正弦波",
-  "_data_FX_MODE_FLOWSTRIPE": "流动条纹",
-  "_data_FX_MODE_SHIMMER": "微光",
-  "_data_FX_MODE_2DBLACKHOLE": "黑洞",
-  "_data_FX_MODE_2DCOLOREDBURSTS": "彩色爆发",
-  "_data_FX_MODE_2DDNA": "DNA",
-  "_data_FX_MODE_2DDNASPIRAL": "DNA 螺旋",
-  "_data_FX_MODE_2DDRIFT": "漂移",
-  "_data_FX_MODE_2DFIRENOISE": "火焰噪点",
-  "_data_FX_MODE_2DFRIZZLES": "卷曲",
-  "_data_FX_MODE_2DGAMEOFLIFE": "生命游戏",
-  "_data_FX_MODE_2DHIPHOTIC": "海波光",
-  "_data_FX_MODE_2DJULIA": "茱莉亚",
-  "_data_FX_MODE_2DLISSAJOUS": "利萨如图形",
-  "_data_FX_MODE_2DMATRIX": "矩阵",
-  "_data_FX_MODE_2DMETABALLS": "超球",
-  "_data_FX_MODE_2DNOISE": "2D 噪点",
-  "_data_FX_MODE_2DPLASMABALL": "等离子球",
-  "_data_FX_MODE_2DPOLARLIGHTS": "极光",
-  "_data_FX_MODE_2DPULSER": "脉冲器",
-  "_data_FX_MODE_2DSINDOTS": "正弦点",
-  "_data_FX_MODE_2DSQUAREDSWIRL": "方形漩涡",
-  "_data_FX_MODE_2DSUNRADIATION": "太阳辐射",
-  "_data_FX_MODE_2DTARTAN": "格子呢",
-  "_data_FX_MODE_2DSPACESHIPS": "太空船",
-  "_data_FX_MODE_2DCRAZYBEES": "疯狂蜜蜂",
-  "_data_FX_MODE_2DGHOSTRIDER": "幽灵骑士",
-  "_data_FX_MODE_2DBLOBS": "液滴",
-  "_data_FX_MODE_2DSCROLLTEXT": "滚动文字",
-  "_data_FX_MODE_2DDRIFTROSE": "漂移玫瑰",
-  "_data_FX_MODE_2DPLASMAROTOZOOM": "旋转缩放",
-  "_data_FX_MODE_RIPPLEPEAK": "涟漪峰值",
-  "_data_FX_MODE_2DSWIRL": "漩涡",
-  "_data_FX_MODE_2DWAVERLY": "波浪",
-  "_data_FX_MODE_GRAVCENTER": "重心",
-  "_data_FX_MODE_GRAVCENTRIC": "离心重力",
-  "_data_FX_MODE_GRAVIMETER": "重力仪",
-  "_data_FX_MODE_GRAVFREQ": "重力频率",
-  "_data_FX_MODE_JUGGLES": "杂耍",
-  "_data_FX_MODE_MATRIPIX": "矩阵像素",
-  "_data_FX_MODE_MIDNOISE": "中部噪点",
-  "_data_FX_MODE_NOISEFIRE": "噪点火焰",
-  "_data_FX_MODE_NOISEMETER": "噪点计",
-  "_data_FX_MODE_PIXELWAVE": "像素波",
-  "_data_FX_MODE_PLASMOID": "等离子体",
-  "_data_FX_MODE_PUDDLEPEAK": "水坑峰值",
-  "_data_FX_MODE_PUDDLES": "水坑",
-  "_data_FX_MODE_PIXELS": "像素",
-  "_data_FX_MODE_BLURZ": "模糊",
-  "_data_FX_MODE_DJLIGHT": "DJ 灯光",
-  "_data_FX_MODE_FREQMAP": "频率映射",
-  "_data_FX_MODE_FREQMATRIX": "频率矩阵",
-  "_data_FX_MODE_FREQPIXELS": "频率像素",
-  "_data_FX_MODE_FREQWAVE": "频率波",
-  "_data_FX_MODE_NOISEMOVE": "噪点移动",
-  "_data_FX_MODE_ROCKTAVES": "摇滚八度",
-  "_data_FX_MODE_WATERFALL": "瀑布",
-  "_data_FX_MODE_2DGEQ": "图形均衡器",
-  "_data_FX_MODE_2DFUNKYPLANK": "时髦木板",
-  "_data_FX_MODE_2DAKEMI": "明美",
-  "_data_FX_MODE_2DDISTORTIONWAVES": "扭曲波",
-  "_data_FX_MODE_2DSOAP": "肥皂泡",
-  "_data_FX_MODE_2DOCTOPUS": "章鱼",
-  "_data_FX_MODE_2DWAVINGCELL": "波动细胞",
-  "_data_FX_MODE_COLORCLOUDS": "彩云",
-  "_data_FX_MODE_PARTICLEATTRACTOR": "粒子吸引子",
-  "_data_FX_MODE_PARTICLEBLOBS": "粒子液滴",
-  "_data_FX_MODE_PARTICLEBOX": "粒子盒子",
-  "_data_FX_MODE_PARTICLECIRCULARGEQ": "粒子新星均衡器",
-  "_data_FX_MODE_PARTICLEDANCINGSHADOWS": "粒子舞动阴影",
-  "_data_FX_MODE_PARTICLEDRIP": "粒子滴落",
-  "_data_FX_MODE_PARTICLEFIRE": "粒子火焰",
-  "_data_FX_MODE_PARTICLEFIREWORKS": "粒子烟花",
-  "_data_FX_MODE_PARTICLEGALAXY": "粒子星系",
-  "_data_FX_MODE_PARTICLEGEQ": "粒子 2D 均衡器",
-  "_data_FX_MODE_PARTICLEGHOSTRIDER": "粒子幽灵骑士",
-  "_data_FX_MODE_PARTICLEIMPACT": "粒子冲击",
-  "_data_FX_MODE_PARTICLEPERLIN": "粒子模糊噪点",
-  "_data_FX_MODE_PARTICLEPIT": "粒子球池",
-  "_data_FX_MODE_PARTICLESPRAY": "粒子喷射",
-  "_data_FX_MODE_PARTICLEVOLCANO": "粒子火山",
-  "_data_FX_MODE_PARTICLEVORTEX": "粒子漩涡",
-  "_data_FX_MODE_PARTICLEWATERFALL": "粒子瀑布",
-  "_data_FX_MODE_PSPINBALL": "粒子弹球",
-  "_data_FX_MODE_PS_1DSPRAY": "粒子喷射 1D",
-  "_data_FX_MODE_PS_1D_GEQ": "粒子 1D 均衡器",
-  "_data_FX_MODE_PS_BALANCE": "粒子 1D 平衡",
-  "_data_FX_MODE_PS_CHASE": "粒子追逐",
-  "_data_FX_MODE_PS_FIRE1D": "粒子火焰 1D",
-  "_data_FX_MODE_PS_FIREWORKS1D": "粒子烟花 1D",
-  "_data_FX_MODE_PS_HOURGLASS": "粒子沙漏",
-  "_data_FX_MODE_PS_SONICBOOM": "粒子音爆",
-  "_data_FX_MODE_PS_SONICSTREAM": "粒子音速流",
-  "_data_FX_MODE_PS_SPARKLER": "粒子烟花棒",
-  "_data_FX_MODE_PS_SPRINGY": "粒子弹簧",
-  "_data_FX_MODE_PS_STARBURST": "粒子星爆",
-  "_data_FX_MODE_SLOW_TRANSITION": "慢速过渡"
+  "_data_FX_MODE_STATIC": {
+    "name": "Solid",
+    "metadata": "",
+    "full": "Solid",
+    "translation": "常亮"
+  },
+  "_data_FX_MODE_COPY": {
+    "name": "Copy Segment",
+    "metadata": ",Color shift,Lighten,Brighten,ID,Axis(2D),FullStack(last frame);;;12;ix=0,c1=0,c2=0,c3=0",
+    "full": "Copy Segment@,Color shift,Lighten,Brighten,ID,Axis(2D),FullStack(last frame);;;12;ix=0,c1=0,c2=0,c3=0",
+    "translation": "复制段"
+  },
+  "_data_FX_MODE_BLINK": {
+    "name": "Blink",
+    "metadata": "!,Duty cycle;!,!;!;01",
+    "full": "Blink@!,Duty cycle;!,!;!;01",
+    "translation": "闪烁"
+  },
+  "_data_FX_MODE_BLINK_RAINBOW": {
+    "name": "Blink Rainbow",
+    "metadata": "Frequency,Blink duration;!,!;!;01",
+    "full": "Blink Rainbow@Frequency,Blink duration;!,!;!;01",
+    "translation": "彩虹闪烁"
+  },
+  "_data_FX_MODE_STROBE": {
+    "name": "Strobe",
+    "metadata": "!;!,!;!;01",
+    "full": "Strobe@!;!,!;!;01",
+    "translation": "频闪"
+  },
+  "_data_FX_MODE_STROBE_RAINBOW": {
+    "name": "Strobe Rainbow",
+    "metadata": "!;,!;!;01",
+    "full": "Strobe Rainbow@!;,!;!;01",
+    "translation": "彩虹频闪"
+  },
+  "_data_FX_MODE_COLOR_WIPE": {
+    "name": "Wipe",
+    "metadata": "!,!;!,!;!",
+    "full": "Wipe@!,!;!,!;!",
+    "translation": "擦除"
+  },
+  "_data_FX_MODE_COLOR_SWEEP": {
+    "name": "Sweep",
+    "metadata": "!,!;!,!;!",
+    "full": "Sweep@!,!;!,!;!",
+    "translation": "扫动"
+  },
+  "_data_FX_MODE_COLOR_WIPE_RANDOM": {
+    "name": "Wipe Random",
+    "metadata": "!;;!",
+    "full": "Wipe Random@!;;!",
+    "translation": "随机擦除"
+  },
+  "_data_FX_MODE_COLOR_SWEEP_RANDOM": {
+    "name": "Sweep Random",
+    "metadata": "!;;!",
+    "full": "Sweep Random@!;;!",
+    "translation": "随机扫动"
+  },
+  "_data_FX_MODE_RANDOM_COLOR": {
+    "name": "Random Colors",
+    "metadata": "!,Fade time;;!;01",
+    "full": "Random Colors@!,Fade time;;!;01",
+    "translation": "随机颜色"
+  },
+  "_data_FX_MODE_DYNAMIC": {
+    "name": "Dynamic",
+    "metadata": "!,!,,,,Smooth;;!",
+    "full": "Dynamic@!,!,,,,Smooth;;!",
+    "translation": "动态"
+  },
+  "_data_FX_MODE_DYNAMIC_SMOOTH": {
+    "name": "Dynamic Smooth",
+    "metadata": "!,!;;!",
+    "full": "Dynamic Smooth@!,!;;!",
+    "translation": "平滑动态"
+  },
+  "_data_FX_MODE_BREATH": {
+    "name": "Breathe",
+    "metadata": "!;!,!;!;01",
+    "full": "Breathe@!;!,!;!;01",
+    "translation": "呼吸"
+  },
+  "_data_FX_MODE_FADE": {
+    "name": "Fade",
+    "metadata": "!;!,!;!;01",
+    "full": "Fade@!;!,!;!;01",
+    "translation": "渐变"
+  },
+  "_data_FX_MODE_SCAN": {
+    "name": "Scan",
+    "metadata": "!,# of dots,,,,,Overlay;!,!,!;!",
+    "full": "Scan@!,# of dots,,,,,Overlay;!,!,!;!",
+    "translation": "扫描"
+  },
+  "_data_FX_MODE_DUAL_SCAN": {
+    "name": "Scan Dual",
+    "metadata": "!,# of dots,,,,,Overlay;!,!,!;!",
+    "full": "Scan Dual@!,# of dots,,,,,Overlay;!,!,!;!",
+    "translation": "双向扫描"
+  },
+  "_data_FX_MODE_RAINBOW": {
+    "name": "Colorloop",
+    "metadata": "!,Saturation;;!;01",
+    "full": "Colorloop@!,Saturation;;!;01",
+    "translation": "色彩循环"
+  },
+  "_data_FX_MODE_RAINBOW_CYCLE": {
+    "name": "Rainbow",
+    "metadata": "!,Size;;!",
+    "full": "Rainbow@!,Size;;!",
+    "translation": "彩虹"
+  },
+  "_data_FX_MODE_THEATER_CHASE": {
+    "name": "Theater",
+    "metadata": "!,Gap size;!,!;!",
+    "full": "Theater@!,Gap size;!,!;!",
+    "translation": "剧场灯"
+  },
+  "_data_FX_MODE_THEATER_CHASE_RAINBOW": {
+    "name": "Theater Rainbow",
+    "metadata": "!,Gap size;,!;!",
+    "full": "Theater Rainbow@!,Gap size;,!;!",
+    "translation": "彩虹剧场灯"
+  },
+  "_data_FX_MODE_RUNNING_DUAL": {
+    "name": "Running Dual",
+    "metadata": "!,Wave width;L,!,R;!",
+    "full": "Running Dual@!,Wave width;L,!,R;!",
+    "translation": "双向跑马灯"
+  },
+  "_data_FX_MODE_RUNNING_LIGHTS": {
+    "name": "Running",
+    "metadata": "!,Wave width;!,!;!",
+    "full": "Running@!,Wave width;!,!;!",
+    "translation": "跑马灯"
+  },
+  "_data_FX_MODE_SAW": {
+    "name": "Saw",
+    "metadata": "!,Width;!,!;!",
+    "full": "Saw@!,Width;!,!;!",
+    "translation": "锯齿波"
+  },
+  "_data_FX_MODE_TWINKLE": {
+    "name": "Twinkle",
+    "metadata": "!,!;!,!;!;;m12=0",
+    "full": "Twinkle@!,!;!,!;!;;m12=0",
+    "translation": "闪烁"
+  },
+  "_data_FX_MODE_DISSOLVE": {
+    "name": "Dissolve",
+    "metadata": "Repeat speed,Dissolve speed,,,,Random,Complete;!,!;!",
+    "full": "Dissolve@Repeat speed,Dissolve speed,,,,Random,Complete;!,!;!",
+    "translation": "溶解"
+  },
+  "_data_FX_MODE_DISSOLVE_RANDOM": {
+    "name": "Dissolve Rnd",
+    "metadata": "Repeat speed,Dissolve speed;,!;!",
+    "full": "Dissolve Rnd@Repeat speed,Dissolve speed;,!;!",
+    "translation": "随机溶解"
+  },
+  "_data_FX_MODE_SPARKLE": {
+    "name": "Sparkle",
+    "metadata": "!,,,,,,Overlay;!,!;!;;m12=0",
+    "full": "Sparkle@!,,,,,,Overlay;!,!;!;;m12=0",
+    "translation": "闪耀"
+  },
+  "_data_FX_MODE_FLASH_SPARKLE": {
+    "name": "Sparkle Dark",
+    "metadata": "!,!,,,,,Overlay;Bg,Fx;!;;m12=0",
+    "full": "Sparkle Dark@!,!,,,,,Overlay;Bg,Fx;!;;m12=0",
+    "translation": "暗闪耀"
+  },
+  "_data_FX_MODE_HYPER_SPARKLE": {
+    "name": "Sparkle+",
+    "metadata": "!,!,,,,,Overlay;Bg,Fx;!;;m12=0",
+    "full": "Sparkle+@!,!,,,,,Overlay;Bg,Fx;!;;m12=0",
+    "translation": "增强闪耀"
+  },
+  "_data_FX_MODE_MULTI_STROBE": {
+    "name": "Strobe Mega",
+    "metadata": "!,!;!,!;!;01",
+    "full": "Strobe Mega@!,!;!,!;!;01",
+    "translation": "强力频闪"
+  },
+  "_data_FX_MODE_ANDROID": {
+    "name": "Android",
+    "metadata": "!,Width;!,!;!;;m12=1",
+    "full": "Android@!,Width;!,!;!;;m12=1",
+    "translation": "安卓"
+  },
+  "_data_FX_MODE_CHASE_COLOR": {
+    "name": "Chase",
+    "metadata": "!,Width;!,!,!;!",
+    "full": "Chase@!,Width;!,!,!;!",
+    "translation": "追逐"
+  },
+  "_data_FX_MODE_CHASE_RANDOM": {
+    "name": "Chase Random",
+    "metadata": "!,Width;!,,!;!",
+    "full": "Chase Random@!,Width;!,,!;!",
+    "translation": "随机追逐"
+  },
+  "_data_FX_MODE_CHASE_RAINBOW": {
+    "name": "Chase Rainbow",
+    "metadata": "!,Width;!,!;!",
+    "full": "Chase Rainbow@!,Width;!,!;!",
+    "translation": "彩虹追逐"
+  },
+  "_data_FX_MODE_CHASE_RAINBOW_WHITE": {
+    "name": "Rainbow Runner",
+    "metadata": "!,Size;Bg;!",
+    "full": "Rainbow Runner@!,Size;Bg;!",
+    "translation": "彩虹跑者"
+  },
+  "_data_FX_MODE_COLORFUL": {
+    "name": "Colorful",
+    "metadata": "!,Saturation;1,2,3;!",
+    "full": "Colorful@!,Saturation;1,2,3;!",
+    "translation": "多彩"
+  },
+  "_data_FX_MODE_TRAFFIC_LIGHT": {
+    "name": "Traffic Light",
+    "metadata": "!,US style;,!;!",
+    "full": "Traffic Light@!,US style;,!;!",
+    "translation": "交通灯"
+  },
+  "_data_FX_MODE_CHASE_FLASH": {
+    "name": "Chase Flash",
+    "metadata": "!;Bg,Fx;!",
+    "full": "Chase Flash@!;Bg,Fx;!",
+    "translation": "闪光追逐"
+  },
+  "_data_FX_MODE_CHASE_FLASH_RANDOM": {
+    "name": "Chase Flash Rnd",
+    "metadata": "!;!,!;!",
+    "full": "Chase Flash Rnd@!;!,!;!",
+    "translation": "随机闪光追逐"
+  },
+  "_data_FX_MODE_RUNNING_COLOR": {
+    "name": "Chase 2",
+    "metadata": "!,Width;!,!;!",
+    "full": "Chase 2@!,Width;!,!;!",
+    "translation": "追逐 2"
+  },
+  "_data_FX_MODE_RUNNING_RANDOM": {
+    "name": "Stream",
+    "metadata": "!,Zone size;;!",
+    "full": "Stream@!,Zone size;;!",
+    "translation": "流光"
+  },
+  "_data_FX_MODE_LARSON_SCANNER": {
+    "name": "Scanner",
+    "metadata": "!,Trail,Delay,,,Dual,Bi-delay;!,!,!;!;;m12=0,c1=0",
+    "full": "Scanner@!,Trail,Delay,,,Dual,Bi-delay;!,!,!;!;;m12=0,c1=0",
+    "translation": "扫描仪"
+  },
+  "_data_FX_MODE_DUAL_LARSON_SCANNER": {
+    "name": "Scanner Dual",
+    "metadata": "!,Trail,Delay,,,Dual,Bi-delay;!,!,!;!;;m12=0,c1=0",
+    "full": "Scanner Dual@!,Trail,Delay,,,Dual,Bi-delay;!,!,!;!;;m12=0,c1=0",
+    "translation": "双向扫描仪"
+  },
+  "_data_FX_MODE_COMET": {
+    "name": "Lighthouse",
+    "metadata": "!,Fade rate;!,!;!",
+    "full": "Lighthouse@!,Fade rate;!,!;!",
+    "translation": "灯塔"
+  },
+  "_data_FX_MODE_FIREWORKS": {
+    "name": "Fireworks",
+    "metadata": ",Frequency;!,!;!;12;ix=192,pal=11",
+    "full": "Fireworks@,Frequency;!,!;!;12;ix=192,pal=11",
+    "translation": "烟花"
+  },
+  "_data_FX_MODE_RAIN": {
+    "name": "Rain",
+    "metadata": "!,Spawning rate;!,!;!;12;ix=128,pal=0",
+    "full": "Rain@!,Spawning rate;!,!;!;12;ix=128,pal=0",
+    "translation": "雨滴"
+  },
+  "_data_FX_MODE_FIRE_FLICKER": {
+    "name": "Fire Flicker",
+    "metadata": "!,!;!;!;01",
+    "full": "Fire Flicker@!,!;!;!;01",
+    "translation": "火焰闪烁"
+  },
+  "_data_FX_MODE_GRADIENT": {
+    "name": "Gradient",
+    "metadata": "!,Spread;!,!;!;;ix=16",
+    "full": "Gradient@!,Spread;!,!;!;;ix=16",
+    "translation": "渐变色"
+  },
+  "_data_FX_MODE_LOADING": {
+    "name": "Loading",
+    "metadata": "!,Fade;!,!;!;;ix=16",
+    "full": "Loading@!,Fade;!,!;!;;ix=16",
+    "translation": "加载中"
+  },
+  "_data_FX_MODE_TWO_DOTS": {
+    "name": "Two Dots",
+    "metadata": "!,Dot size,,,,,Overlay;1,2,Bg;!",
+    "full": "Two Dots@!,Dot size,,,,,Overlay;1,2,Bg;!",
+    "translation": "双点"
+  },
+  "_data_FX_MODE_FAIRY": {
+    "name": "Fairy",
+    "metadata": "!,# of flashers;!,!;!",
+    "full": "Fairy@!,# of flashers;!,!;!",
+    "translation": "精灵"
+  },
+  "_data_FX_MODE_FAIRYTWINKLE": {
+    "name": "Fairytwinkle",
+    "metadata": "!,!;!,!;!;;m12=0",
+    "full": "Fairytwinkle@!,!;!,!;!;;m12=0",
+    "translation": "精灵闪烁"
+  },
+  "_data_FX_MODE_TRICOLOR_CHASE": {
+    "name": "Chase 3",
+    "metadata": "!,Size;1,2,3;!",
+    "full": "Chase 3@!,Size;1,2,3;!",
+    "translation": "追逐 3"
+  },
+  "_data_FX_MODE_ICU": {
+    "name": "ICU",
+    "metadata": "!,!,,,,,Overlay;!,!;!",
+    "full": "ICU@!,!,,,,,Overlay;!,!;!",
+    "translation": "重症监护"
+  },
+  "_data_FX_MODE_TRICOLOR_WIPE": {
+    "name": "Tri Wipe",
+    "metadata": "!;1,2,3;!",
+    "full": "Tri Wipe@!;1,2,3;!",
+    "translation": "三向擦除"
+  },
+  "_data_FX_MODE_TRICOLOR_FADE": {
+    "name": "Tri Fade",
+    "metadata": "!;1,2,3;!",
+    "full": "Tri Fade@!;1,2,3;!",
+    "translation": "三向渐变"
+  },
+  "_data_FX_MODE_MULTI_COMET": {
+    "name": "Multi Comet",
+    "metadata": "!,Fade;!,!;!;1",
+    "full": "Multi Comet@!,Fade;!,!;!;1",
+    "translation": "多彗星"
+  },
+  "_data_FX_MODE_RANDOM_CHASE": {
+    "name": "Stream 2",
+    "metadata": "!;;",
+    "full": "Stream 2@!;;",
+    "translation": "流光 2"
+  },
+  "_data_FX_MODE_OSCILLATE": {
+    "name": "Oscillate",
+    "metadata": "",
+    "full": "Oscillate",
+    "translation": "振荡"
+  },
+  "_data_FX_MODE_LIGHTNING": {
+    "name": "Lightning",
+    "metadata": "!,!,,,,,Overlay;!,!;!",
+    "full": "Lightning@!,!,,,,,Overlay;!,!;!",
+    "translation": "闪电"
+  },
+  "_data_FX_MODE_PRIDE_2015": {
+    "name": "Pride 2015",
+    "metadata": "!;;",
+    "full": "Pride 2015@!;;",
+    "translation": "彩虹骄傲"
+  },
+  "_data_FX_MODE_COLORWAVES": {
+    "name": "Colorwaves",
+    "metadata": "!,Hue;!;!;;pal=26",
+    "full": "Colorwaves@!,Hue;!;!;;pal=26",
+    "translation": "色波"
+  },
+  "_data_FX_MODE_JUGGLE": {
+    "name": "Juggle",
+    "metadata": "!,Trail;;!;;sx=64,ix=128",
+    "full": "Juggle@!,Trail;;!;;sx=64,ix=128",
+    "translation": "杂耍"
+  },
+  "_data_FX_MODE_PALETTE": {
+    "name": "Palette",
+    "metadata": "Shift,Size,Rotation,,,Animate Shift,Animate Rotation,Anamorphic;;!;12;ix=112,c1=0,o1=1,o2=0,o3=1",
+    "full": "Palette@Shift,Size,Rotation,,,Animate Shift,Animate Rotation,Anamorphic;;!;12;ix=112,c1=0,o1=1,o2=0,o3=1",
+    "translation": "调色板"
+  },
+  "_data_FX_MODE_FIRE_2012": {
+    "name": "Fire 2012",
+    "metadata": "Cooling,Spark rate,,2D Blur,Boost;;!;1;pal=35,sx=64,ix=160,m12=1,c2=128",
+    "full": "Fire 2012@Cooling,Spark rate,,2D Blur,Boost;;!;1;pal=35,sx=64,ix=160,m12=1,c2=128",
+    "translation": "火焰 2012"
+  },
+  "_data_FX_MODE_BPM": {
+    "name": "Bpm",
+    "metadata": "!;!;!;;sx=64",
+    "full": "Bpm@!;!;!;;sx=64",
+    "translation": "节拍"
+  },
+  "_data_FX_MODE_FILLNOISE8": {
+    "name": "Fill Noise",
+    "metadata": "!;!;!",
+    "full": "Fill Noise@!;!;!",
+    "translation": "填充噪点"
+  },
+  "_data_FX_MODE_NOISE16_1": {
+    "name": "Noise 1",
+    "metadata": "!;!;!;;pal=20",
+    "full": "Noise 1@!;!;!;;pal=20",
+    "translation": "噪点 1"
+  },
+  "_data_FX_MODE_NOISE16_2": {
+    "name": "Noise 2",
+    "metadata": "!;!;!;;pal=43",
+    "full": "Noise 2@!;!;!;;pal=43",
+    "translation": "噪点 2"
+  },
+  "_data_FX_MODE_NOISE16_3": {
+    "name": "Noise 3",
+    "metadata": "!;!;!;;pal=35",
+    "full": "Noise 3@!;!;!;;pal=35",
+    "translation": "噪点 3"
+  },
+  "_data_FX_MODE_NOISE16_4": {
+    "name": "Noise 4",
+    "metadata": "!;!;!;;pal=26",
+    "full": "Noise 4@!;!;!;;pal=26",
+    "translation": "噪点 4"
+  },
+  "_data_FX_MODE_COLORTWINKLE": {
+    "name": "Colortwinkles",
+    "metadata": "Fade speed,Spawn speed;;!;;m12=0",
+    "full": "Colortwinkles@Fade speed,Spawn speed;;!;;m12=0",
+    "translation": "色彩闪烁"
+  },
+  "_data_FX_MODE_LAKE": {
+    "name": "Lake",
+    "metadata": "!;Fx;!",
+    "full": "Lake@!;Fx;!",
+    "translation": "湖面"
+  },
+  "_data_FX_MODE_METEOR": {
+    "name": "Meteor",
+    "metadata": "!,Trail,,,,Gradient,,Smooth;;!;1",
+    "full": "Meteor@!,Trail,,,,Gradient,,Smooth;;!;1",
+    "translation": "流星"
+  },
+  "_data_FX_MODE_RAILWAY": {
+    "name": "Railway",
+    "metadata": "!,Smoothness;1,2;!;;pal=3",
+    "full": "Railway@!,Smoothness;1,2;!;;pal=3",
+    "translation": "铁路"
+  },
+  "_data_FX_MODE_RIPPLE": {
+    "name": "Ripple",
+    "metadata": "!,Wave #,Blur,,,,Overlay;,!;!;12;c1=0",
+    "full": "Ripple@!,Wave #,Blur,,,,Overlay;,!;!;12;c1=0",
+    "translation": "涟漪"
+  },
+  "_data_FX_MODE_RIPPLE_RAINBOW": {
+    "name": "Ripple Rainbow",
+    "metadata": "!,Wave #;;!;12",
+    "full": "Ripple Rainbow@!,Wave #;;!;12",
+    "translation": "彩虹涟漪"
+  },
+  "_data_FX_MODE_TWINKLEFOX": {
+    "name": "Twinklefox",
+    "metadata": "!,Twinkle rate,,,,Cool;!,!;!",
+    "full": "Twinklefox@!,Twinkle rate,,,,Cool;!,!;!",
+    "translation": "闪烁狐"
+  },
+  "_data_FX_MODE_TWINKLECAT": {
+    "name": "Twinklecat",
+    "metadata": "!,Twinkle rate,,,,Cool,Reverse;!,!;!",
+    "full": "Twinklecat@!,Twinkle rate,,,,Cool,Reverse;!,!;!",
+    "translation": "闪烁猫"
+  },
+  "_data_FX_MODE_HALLOWEEN_EYES": {
+    "name": "Halloween Eyes",
+    "metadata": "Eye off time,Eye on time,,,,,Overlay;!,!;!;12",
+    "full": "Halloween Eyes@Eye off time,Eye on time,,,,,Overlay;!,!;!;12",
+    "translation": "万圣节眼睛"
+  },
+  "_data_FX_MODE_STATIC_PATTERN": {
+    "name": "Solid Pattern",
+    "metadata": "Fg size,Bg size;Fg,!;!;;pal=0",
+    "full": "Solid Pattern@Fg size,Bg size;Fg,!;!;;pal=0",
+    "translation": "实心图案"
+  },
+  "_data_FX_MODE_TRI_STATIC_PATTERN": {
+    "name": "Solid Pattern Tri",
+    "metadata": ",Size;1,2,3;;;pal=0",
+    "full": "Solid Pattern Tri@,Size;1,2,3;;;pal=0",
+    "translation": "三色实心图案"
+  },
+  "_data_FX_MODE_SPOTS": {
+    "name": "Spots",
+    "metadata": "Spread,Width,,,,,Overlay;!,!;!",
+    "full": "Spots@Spread,Width,,,,,Overlay;!,!;!",
+    "translation": "光斑"
+  },
+  "_data_FX_MODE_SPOTS_FADE": {
+    "name": "Spots Fade",
+    "metadata": "Spread,Width,,,,,Overlay;!,!;!",
+    "full": "Spots Fade@Spread,Width,,,,,Overlay;!,!;!",
+    "translation": "光斑渐变"
+  },
+  "_data_FX_MODE_BOUNCINGBALLS": {
+    "name": "Bouncing Balls",
+    "metadata": "Gravity,# of balls,,,,,Overlay;!,!,!;!;1;m12=1",
+    "full": "Bouncing Balls@Gravity,# of balls,,,,,Overlay;!,!,!;!;1;m12=1",
+    "translation": "弹跳球"
+  },
+  "_data_FX_MODE_ROLLINGBALLS": {
+    "name": "Rolling Balls",
+    "metadata": "!,# of balls,,,,Collide,Overlay,Trails;!,!,!;!;1;m12=1",
+    "full": "Rolling Balls@!,# of balls,,,,Collide,Overlay,Trails;!,!,!;!;1;m12=1",
+    "translation": "滚动球"
+  },
+  "_data_FX_MODE_PACMAN": {
+    "name": "PacMan",
+    "metadata": "Speed,# of PowerDots,Blink distance,Blur,# of Ghosts,Dots,Smear,Compact;;!;1;m12=0,sx=192,ix=64,c1=64,c2=0,c3=12,o1=1,o2=0",
+    "full": "PacMan@Speed,# of PowerDots,Blink distance,Blur,# of Ghosts,Dots,Smear,Compact;;!;1;m12=0,sx=192,ix=64,c1=64,c2=0,c3=12,o1=1,o2=0",
+    "translation": "吃豆人"
+  },
+  "_data_FX_MODE_SINELON": {
+    "name": "Sinelon",
+    "metadata": "!,Trail;!,!,!;!",
+    "full": "Sinelon@!,Trail;!,!,!;!",
+    "translation": "正弦追逐"
+  },
+  "_data_FX_MODE_SINELON_DUAL": {
+    "name": "Sinelon Dual",
+    "metadata": "!,Trail;!,!,!;!",
+    "full": "Sinelon Dual@!,Trail;!,!,!;!",
+    "translation": "双向正弦追逐"
+  },
+  "_data_FX_MODE_SINELON_RAINBOW": {
+    "name": "Sinelon Rainbow",
+    "metadata": "!,Trail;,,!;!",
+    "full": "Sinelon Rainbow@!,Trail;,,!;!",
+    "translation": "彩虹正弦追逐"
+  },
+  "_data_FX_MODE_GLITTER": {
+    "name": "Glitter",
+    "metadata": "!,!,,,,,Overlay;,,Glitter color;!;;pal=11,m12=0",
+    "full": "Glitter@!,!,,,,,Overlay;,,Glitter color;!;;pal=11,m12=0",
+    "translation": "闪光"
+  },
+  "_data_FX_MODE_SOLID_GLITTER": {
+    "name": "Solid Glitter",
+    "metadata": ",!;Bg,,Glitter color;;;m12=0",
+    "full": "Solid Glitter@,!;Bg,,Glitter color;;;m12=0",
+    "translation": "实心闪光"
+  },
+  "_data_FX_MODE_POPCORN": {
+    "name": "Popcorn",
+    "metadata": "!,!,,,,,Overlay;!,!,!;!;;m12=1",
+    "full": "Popcorn@!,!,,,,,Overlay;!,!,!;!;;m12=1",
+    "translation": "爆米花"
+  },
+  "_data_FX_MODE_CANDLE": {
+    "name": "Candle",
+    "metadata": "!,!;!,!;!;01;sx=96,ix=224,pal=0",
+    "full": "Candle@!,!;!,!;!;01;sx=96,ix=224,pal=0",
+    "translation": "蜡烛"
+  },
+  "_data_FX_MODE_CANDLE_MULTI": {
+    "name": "Candle Multi",
+    "metadata": "!,!;!,!;!;;sx=96,ix=224,pal=0",
+    "full": "Candle Multi@!,!;!,!;!;;sx=96,ix=224,pal=0",
+    "translation": "多蜡烛"
+  },
+  "_data_FX_MODE_STARBURST": {
+    "name": "Fireworks Starburst",
+    "metadata": "Chance,Fragments,,,,,Overlay;,!;!;;pal=11,m12=0",
+    "full": "Fireworks Starburst@Chance,Fragments,,,,,Overlay;,!;!;;pal=11,m12=0",
+    "translation": "烟花星爆"
+  },
+  "_data_FX_MODE_EXPLODING_FIREWORKS": {
+    "name": "Fireworks 1D",
+    "metadata": "Gravity,Firing side;!,!;!;12;pal=11,ix=128",
+    "full": "Fireworks 1D@Gravity,Firing side;!,!;!;12;pal=11,ix=128",
+    "translation": "烟花 1D"
+  },
+  "_data_FX_MODE_DRIP": {
+    "name": "Drip",
+    "metadata": "Gravity,# of drips,,,,,Overlay;!,!;!;;m12=1",
+    "full": "Drip@Gravity,# of drips,,,,,Overlay;!,!;!;;m12=1",
+    "translation": "水滴"
+  },
+  "_data_FX_MODE_TETRIX": {
+    "name": "Tetrix",
+    "metadata": "!,Width,,,,One color;!,!;!;;sx=0,ix=0,pal=11,m12=1",
+    "full": "Tetrix@!,Width,,,,One color;!,!;!;;sx=0,ix=0,pal=11,m12=1",
+    "translation": "俄罗斯方块"
+  },
+  "_data_FX_MODE_PLASMA": {
+    "name": "Plasma",
+    "metadata": "Phase,!;!;!",
+    "full": "Plasma@Phase,!;!;!",
+    "translation": "等离子"
+  },
+  "_data_FX_MODE_PERCENT": {
+    "name": "Percent",
+    "metadata": "!,% of fill,,,,One color;!,!;!",
+    "full": "Percent@!,% of fill,,,,One color;!,!;!",
+    "translation": "百分比"
+  },
+  "_data_FX_MODE_HEARTBEAT": {
+    "name": "Heartbeat",
+    "metadata": "!,!;!,!;!;01;m12=1",
+    "full": "Heartbeat@!,!;!,!;!;01;m12=1",
+    "translation": "心跳"
+  },
+  "_data_FX_MODE_PACIFICA": {
+    "name": "Pacifica",
+    "metadata": "!,Angle;;!;;pal=51",
+    "full": "Pacifica@!,Angle;;!;;pal=51",
+    "translation": "太平洋"
+  },
+  "_data_FX_MODE_SUNRISE": {
+    "name": "Sunrise",
+    "metadata": "Time [min],Width;;!;;pal=35,sx=60",
+    "full": "Sunrise@Time [min],Width;;!;;pal=35,sx=60",
+    "translation": "日出"
+  },
+  "_data_FX_MODE_PHASED": {
+    "name": "Phased",
+    "metadata": "!,!;!,!;!",
+    "full": "Phased@!,!;!,!;!",
+    "translation": "相位"
+  },
+  "_data_FX_MODE_PHASEDNOISE": {
+    "name": "Phased Noise",
+    "metadata": "!,!;!,!;!",
+    "full": "Phased Noise@!,!;!,!;!",
+    "translation": "相位噪点"
+  },
+  "_data_FX_MODE_TWINKLEUP": {
+    "name": "Twinkleup",
+    "metadata": "!,Intensity;!,!;!;;m12=0",
+    "full": "Twinkleup@!,Intensity;!,!;!;;m12=0",
+    "translation": "渐亮闪烁"
+  },
+  "_data_FX_MODE_NOISEPAL": {
+    "name": "Noise Pal",
+    "metadata": "!,Scale;;!",
+    "full": "Noise Pal@!,Scale;;!",
+    "translation": "噪点调色板"
+  },
+  "_data_FX_MODE_SINEWAVE": {
+    "name": "Sine",
+    "metadata": "!,Scale;;!",
+    "full": "Sine@!,Scale;;!",
+    "translation": "正弦波"
+  },
+  "_data_FX_MODE_FLOW": {
+    "name": "Flow",
+    "metadata": "!,Zones;;!;;m12=1",
+    "full": "Flow@!,Zones;;!;;m12=1",
+    "translation": "流动"
+  },
+  "_data_FX_MODE_CHUNCHUN": {
+    "name": "Chunchun",
+    "metadata": "!,Gap size;!,!;!",
+    "full": "Chunchun@!,Gap size;!,!;!",
+    "translation": "春春"
+  },
+  "_data_FX_MODE_DANCING_SHADOWS": {
+    "name": "Dancing Shadows",
+    "metadata": "!,# of shadows;!;!",
+    "full": "Dancing Shadows@!,# of shadows;!;!",
+    "translation": "舞动阴影"
+  },
+  "_data_FX_MODE_WASHING_MACHINE": {
+    "name": "Washing Machine",
+    "metadata": "!,!;;!",
+    "full": "Washing Machine@!,!;;!",
+    "translation": "洗衣机"
+  },
+  "_data_FX_MODE_IMAGE": {
+    "name": "Image",
+    "metadata": "!,Blur,;;;12;sx=128,ix=0",
+    "full": "Image@!,Blur,;;;12;sx=128,ix=0",
+    "translation": "图像"
+  },
+  "_data_FX_MODE_BLENDS": {
+    "name": "Blends",
+    "metadata": "Shift speed,Blend speed;;!",
+    "full": "Blends@Shift speed,Blend speed;;!",
+    "translation": "混合"
+  },
+  "_data_FX_MODE_TV_SIMULATOR": {
+    "name": "TV Simulator",
+    "metadata": "!,!;;!;01",
+    "full": "TV Simulator@!,!;;!;01",
+    "translation": "电视模拟器"
+  },
+  "_data_FX_MODE_AURORA": {
+    "name": "Aurora",
+    "metadata": "!,!;1,2,3;!;;sx=24,pal=50",
+    "full": "Aurora@!,!;1,2,3;!;;sx=24,pal=50",
+    "translation": "极光"
+  },
+  "_data_FX_MODE_COLORCLOUDS": {
+    "name": "Color Clouds",
+    "metadata": "!,!,Clouds,Colors,Distance,,,Cozy;;!;;sx=24,ix=32,c1=48,c2=64,c3=12,pal=0",
+    "full": "Color Clouds@!,!,Clouds,Colors,Distance,,,Cozy;;!;;sx=24,ix=32,c1=48,c2=64,c3=12,pal=0",
+    "translation": "彩云"
+  },
+  "_data_FX_MODE_PERLINMOVE": {
+    "name": "Perlin Move",
+    "metadata": "!,# of pixels,Fade rate;!,!;!",
+    "full": "Perlin Move@!,# of pixels,Fade rate;!,!;!",
+    "translation": "柏林噪声移动"
+  },
+  "_data_FX_MODE_WAVESINS": {
+    "name": "Wavesins",
+    "metadata": "!,Brightness variation,Starting color,Range of colors,Color variation;!;!",
+    "full": "Wavesins@!,Brightness variation,Starting color,Range of colors,Color variation;!;!",
+    "translation": "正弦波"
+  },
+  "_data_FX_MODE_FLOWSTRIPE": {
+    "name": "Flow Stripe",
+    "metadata": "Hue speed,Effect speed;;!;pal=11",
+    "full": "Flow Stripe@Hue speed,Effect speed;;!;pal=11",
+    "translation": "流动条纹"
+  },
+  "_data_FX_MODE_SHIMMER": {
+    "name": "Shimmer",
+    "metadata": "Speed,Interval,Size,Granular,Flow,Zebra,Reverse,Sporadic;Fx,Bg,Cx;!;1;pal=15,sx=220,ix=10,c2=0,c3=0",
+    "full": "Shimmer@Speed,Interval,Size,Granular,Flow,Zebra,Reverse,Sporadic;Fx,Bg,Cx;!;1;pal=15,sx=220,ix=10,c2=0,c3=0",
+    "translation": "微光"
+  },
+  "_data_FX_MODE_2DBLACKHOLE": {
+    "name": "Black Hole",
+    "metadata": "Fade rate,Outer Y freq.,Outer X freq.,Inner X freq.,Inner Y freq.,Solid,,Blur;!;!;2;pal=11",
+    "full": "Black Hole@Fade rate,Outer Y freq.,Outer X freq.,Inner X freq.,Inner Y freq.,Solid,,Blur;!;!;2;pal=11",
+    "translation": "黑洞"
+  },
+  "_data_FX_MODE_2DCOLOREDBURSTS": {
+    "name": "Colored Bursts",
+    "metadata": "Speed,# of lines,,,Blur,Gradient,Smear,Dots;;!;2;c3=16",
+    "full": "Colored Bursts@Speed,# of lines,,,Blur,Gradient,Smear,Dots;;!;2;c3=16",
+    "translation": "彩色爆发"
+  },
+  "_data_FX_MODE_2DDNA": {
+    "name": "DNA",
+    "metadata": "Scroll speed,Blur,,,,Smear;;!;2;ix=0",
+    "full": "DNA@Scroll speed,Blur,,,,Smear;;!;2;ix=0",
+    "translation": "DNA"
+  },
+  "_data_FX_MODE_2DDNASPIRAL": {
+    "name": "DNA Spiral",
+    "metadata": "Scroll speed,Y frequency,Blur,,,Smear;;!;2;c1=0",
+    "full": "DNA Spiral@Scroll speed,Y frequency,Blur,,,Smear;;!;2;c1=0",
+    "translation": "DNA 螺旋"
+  },
+  "_data_FX_MODE_2DDRIFT": {
+    "name": "Drift",
+    "metadata": "Rotation speed,Blur,,,,Twin,Smear;;!;2;ix=0",
+    "full": "Drift@Rotation speed,Blur,,,,Twin,Smear;;!;2;ix=0",
+    "translation": "漂移"
+  },
+  "_data_FX_MODE_2DFIRENOISE": {
+    "name": "Firenoise",
+    "metadata": "X scale,Y scale,,,,Palette;;!;2;pal=66",
+    "full": "Firenoise@X scale,Y scale,,,,Palette;;!;2;pal=66",
+    "translation": "火焰噪点"
+  },
+  "_data_FX_MODE_2DFRIZZLES": {
+    "name": "Frizzles",
+    "metadata": "X frequency,Y frequency,Blur,,,Smear;;!;2",
+    "full": "Frizzles@X frequency,Y frequency,Blur,,,Smear;;!;2",
+    "translation": "卷曲"
+  },
+  "_data_FX_MODE_2DGAMEOFLIFE": {
+    "name": "Game Of Life",
+    "metadata": "!,,Blur,,,,,Mutation;!,!;!;2;pal=11,sx=128",
+    "full": "Game Of Life@!,,Blur,,,,,Mutation;!,!;!;2;pal=11,sx=128",
+    "translation": "生命游戏"
+  },
+  "_data_FX_MODE_2DHIPHOTIC": {
+    "name": "Hiphotic",
+    "metadata": "X scale,Y scale,,,Speed;!;!;2",
+    "full": "Hiphotic@X scale,Y scale,,,Speed;!;!;2",
+    "translation": "海波光"
+  },
+  "_data_FX_MODE_2DJULIA": {
+    "name": "Julia",
+    "metadata": ",Max iterations per pixel,X center,Y center,Area size, Blur;!;!;2;ix=24,c1=128,c2=128,c3=16",
+    "full": "Julia@,Max iterations per pixel,X center,Y center,Area size, Blur;!;!;2;ix=24,c1=128,c2=128,c3=16",
+    "translation": "茱莉亚"
+  },
+  "_data_FX_MODE_2DLISSAJOUS": {
+    "name": "Lissajous",
+    "metadata": "X frequency,Fade rate,Blur,,Speed,Smear;!;!;2;c1=0",
+    "full": "Lissajous@X frequency,Fade rate,Blur,,Speed,Smear;!;!;2;c1=0",
+    "translation": "利萨如图形"
+  },
+  "_data_FX_MODE_2DMATRIX": {
+    "name": "Matrix",
+    "metadata": "!,Spawning rate,Trail,,,Custom color;Spawn,Trail;;2",
+    "full": "Matrix@!,Spawning rate,Trail,,,Custom color;Spawn,Trail;;2",
+    "translation": "矩阵"
+  },
+  "_data_FX_MODE_2DMETABALLS": {
+    "name": "Metaballs",
+    "metadata": "!;;!;2",
+    "full": "Metaballs@!;;!;2",
+    "translation": "超球"
+  },
+  "_data_FX_MODE_2DNOISE": {
+    "name": "Noise2D",
+    "metadata": "!,Scale;;!;2",
+    "full": "Noise2D@!,Scale;;!;2",
+    "translation": "2D 噪点"
+  },
+  "_data_FX_MODE_2DPLASMABALL": {
+    "name": "Plasma Ball",
+    "metadata": "Speed,,Fade,Blur;;!;2",
+    "full": "Plasma Ball@Speed,,Fade,Blur;;!;2",
+    "translation": "等离子球"
+  },
+  "_data_FX_MODE_2DPOLARLIGHTS": {
+    "name": "Polar Lights",
+    "metadata": "!,Scale,,,,Flip Palette;;!;2;pal=71",
+    "full": "Polar Lights@!,Scale,,,,Flip Palette;;!;2;pal=71",
+    "translation": "极光"
+  },
+  "_data_FX_MODE_2DPULSER": {
+    "name": "Pulser",
+    "metadata": "!,Blur;;!;2",
+    "full": "Pulser@!,Blur;;!;2",
+    "translation": "脉冲器"
+  },
+  "_data_FX_MODE_2DSINDOTS": {
+    "name": "Sindots",
+    "metadata": "!,Dot distance,Fade rate,Blur,,Smear;;!;2;",
+    "full": "Sindots@!,Dot distance,Fade rate,Blur,,Smear;;!;2;",
+    "translation": "正弦点"
+  },
+  "_data_FX_MODE_2DSQUAREDSWIRL": {
+    "name": "Squared Swirl",
+    "metadata": ",Fade,,,Blur;;!;2",
+    "full": "Squared Swirl@,Fade,,,Blur;;!;2",
+    "translation": "方形漩涡"
+  },
+  "_data_FX_MODE_2DSUNRADIATION": {
+    "name": "Sun Radiation",
+    "metadata": "Variance,Brightness;;;2",
+    "full": "Sun Radiation@Variance,Brightness;;;2",
+    "translation": "太阳辐射"
+  },
+  "_data_FX_MODE_2DTARTAN": {
+    "name": "Tartan",
+    "metadata": "X scale,Y scale,,,Sharpness;;!;2",
+    "full": "Tartan@X scale,Y scale,,,Sharpness;;!;2",
+    "translation": "格子呢"
+  },
+  "_data_FX_MODE_2DSPACESHIPS": {
+    "name": "Spaceships",
+    "metadata": "!,Blur,,,,Smear;;!;2",
+    "full": "Spaceships@!,Blur,,,,Smear;;!;2",
+    "translation": "太空船"
+  },
+  "_data_FX_MODE_2DCRAZYBEES": {
+    "name": "Crazy Bees",
+    "metadata": "!,Blur,,,,Smear;;!;2;pal=11,ix=0",
+    "full": "Crazy Bees@!,Blur,,,,Smear;;!;2;pal=11,ix=0",
+    "translation": "疯狂蜜蜂"
+  },
+  "_data_FX_MODE_2DGHOSTRIDER": {
+    "name": "Ghost Rider",
+    "metadata": "Fade rate,Blur;;!;2",
+    "full": "Ghost Rider@Fade rate,Blur;;!;2",
+    "translation": "幽灵骑士"
+  },
+  "_data_FX_MODE_2DBLOBS": {
+    "name": "Blobs",
+    "metadata": "!,# blobs,Blur,Trail;!;!;2;c1=8",
+    "full": "Blobs@!,# blobs,Blur,Trail;!;!;2;c1=8",
+    "translation": "液滴"
+  },
+  "_data_FX_MODE_2DSCROLLTEXT": {
+    "name": "Scrolling Text",
+    "metadata": "!,Y Offset,Trail,Font size,Rotate,Gradient,Custom Font,Reverse;!,!,Gradient;!;2;ix=128,c1=0,rev=0,mi=0,rY=0,mY=0",
+    "full": "Scrolling Text@!,Y Offset,Trail,Font size,Rotate,Gradient,Custom Font,Reverse;!,!,Gradient;!;2;ix=128,c1=0,rev=0,mi=0,rY=0,mY=0",
+    "translation": "滚动文字"
+  },
+  "_data_FX_MODE_2DDRIFTROSE": {
+    "name": "Drift Rose",
+    "metadata": "Fade,Blur,,,,Smear;;!;2;pal=11",
+    "full": "Drift Rose@Fade,Blur,,,,Smear;;!;2;pal=11",
+    "translation": "漂移玫瑰"
+  },
+  "_data_FX_MODE_2DPLASMAROTOZOOM": {
+    "name": "Rotozoomer",
+    "metadata": "!,Scale,,,,Alt;;!;2;pal=54",
+    "full": "Rotozoomer@!,Scale,,,,Alt;;!;2;pal=54",
+    "translation": "旋转缩放"
+  },
+  "_data_FX_MODE_RIPPLEPEAK": {
+    "name": "Ripple Peak",
+    "metadata": "Fade rate,Max # of ripples,Select bin,Volume (min);!,!;!;1v;c2=0,m12=0,si=0",
+    "full": "Ripple Peak@Fade rate,Max # of ripples,Select bin,Volume (min);!,!;!;1v;c2=0,m12=0,si=0",
+    "translation": "涟漪峰值"
+  },
+  "_data_FX_MODE_2DSWIRL": {
+    "name": "Swirl",
+    "metadata": "!,Sensitivity,Blur;,Bg Swirl;!;2v;ix=64,si=0",
+    "full": "Swirl@!,Sensitivity,Blur;,Bg Swirl;!;2v;ix=64,si=0",
+    "translation": "漩涡"
+  },
+  "_data_FX_MODE_2DWAVERLY": {
+    "name": "Waverly",
+    "metadata": "Amplification,Sensitivity,,,,,Blur;;!;2v;ix=64,si=0",
+    "full": "Waverly@Amplification,Sensitivity,,,,,Blur;;!;2v;ix=64,si=0",
+    "translation": "波浪"
+  },
+  "_data_FX_MODE_GRAVCENTER": {
+    "name": "Gravcenter",
+    "metadata": "Rate of fall,Sensitivity;!,!;!;1v;ix=128,m12=2,si=0",
+    "full": "Gravcenter@Rate of fall,Sensitivity;!,!;!;1v;ix=128,m12=2,si=0",
+    "translation": "重心"
+  },
+  "_data_FX_MODE_GRAVCENTRIC": {
+    "name": "Gravcentric",
+    "metadata": "Rate of fall,Sensitivity;!,!;!;1v;ix=128,m12=3,si=0",
+    "full": "Gravcentric@Rate of fall,Sensitivity;!,!;!;1v;ix=128,m12=3,si=0",
+    "translation": "离心重力"
+  },
+  "_data_FX_MODE_GRAVIMETER": {
+    "name": "Gravimeter",
+    "metadata": "Rate of fall,Sensitivity;!,!;!;1v;ix=128,m12=2,si=0",
+    "full": "Gravimeter@Rate of fall,Sensitivity;!,!;!;1v;ix=128,m12=2,si=0",
+    "translation": "重力仪"
+  },
+  "_data_FX_MODE_GRAVFREQ": {
+    "name": "Gravfreq",
+    "metadata": "Rate of fall,Sensitivity;!,!;!;1f;ix=128,m12=0,si=0",
+    "full": "Gravfreq@Rate of fall,Sensitivity;!,!;!;1f;ix=128,m12=0,si=0",
+    "translation": "重力频率"
+  },
+  "_data_FX_MODE_JUGGLES": {
+    "name": "Juggles",
+    "metadata": "!,# of balls;!,!;!;01v;m12=0,si=0",
+    "full": "Juggles@!,# of balls;!,!;!;01v;m12=0,si=0",
+    "translation": "杂耍"
+  },
+  "_data_FX_MODE_MATRIPIX": {
+    "name": "Matripix",
+    "metadata": "!,Brightness;!,!;!;1v;ix=64,m12=2,si=1",
+    "full": "Matripix@!,Brightness;!,!;!;1v;ix=64,m12=2,si=1",
+    "translation": "矩阵像素"
+  },
+  "_data_FX_MODE_MIDNOISE": {
+    "name": "Midnoise",
+    "metadata": "Fade rate,Max. length;!,!;!;1v;ix=128,m12=1,si=0",
+    "full": "Midnoise@Fade rate,Max. length;!,!;!;1v;ix=128,m12=1,si=0",
+    "translation": "中部噪点"
+  },
+  "_data_FX_MODE_NOISEFIRE": {
+    "name": "Noisefire",
+    "metadata": "!,!;;;01v;m12=2,si=0",
+    "full": "Noisefire@!,!;;;01v;m12=2,si=0",
+    "translation": "噪点火焰"
+  },
+  "_data_FX_MODE_NOISEMETER": {
+    "name": "Noisemeter",
+    "metadata": "Fade rate,Width;!,!;!;1v;ix=128,m12=2,si=0",
+    "full": "Noisemeter@Fade rate,Width;!,!;!;1v;ix=128,m12=2,si=0",
+    "translation": "噪点计"
+  },
+  "_data_FX_MODE_PIXELWAVE": {
+    "name": "Pixelwave",
+    "metadata": "!,Sensitivity;!,!;!;1v;ix=64,m12=2,si=0",
+    "full": "Pixelwave@!,Sensitivity;!,!;!;1v;ix=64,m12=2,si=0",
+    "translation": "像素波"
+  },
+  "_data_FX_MODE_PLASMOID": {
+    "name": "Plasmoid",
+    "metadata": "Phase,# of pixels;!,!;!;01v;sx=128,ix=128,m12=0,si=0",
+    "full": "Plasmoid@Phase,# of pixels;!,!;!;01v;sx=128,ix=128,m12=0,si=0",
+    "translation": "等离子体"
+  },
+  "_data_FX_MODE_PUDDLEPEAK": {
+    "name": "Puddlepeak",
+    "metadata": "Fade rate,Puddle size,Select bin,Volume (min);!,!;!;1v;c2=0,m12=0,si=0",
+    "full": "Puddlepeak@Fade rate,Puddle size,Select bin,Volume (min);!,!;!;1v;c2=0,m12=0,si=0",
+    "translation": "水坑峰值"
+  },
+  "_data_FX_MODE_PUDDLES": {
+    "name": "Puddles",
+    "metadata": "Fade rate,Puddle size;!,!;!;1v;m12=0,si=0",
+    "full": "Puddles@Fade rate,Puddle size;!,!;!;1v;m12=0,si=0",
+    "translation": "水坑"
+  },
+  "_data_FX_MODE_PIXELS": {
+    "name": "Pixels",
+    "metadata": "Fade rate,# of pixels;!,!;!;1v;m12=0,si=0",
+    "full": "Pixels@Fade rate,# of pixels;!,!;!;1v;m12=0,si=0",
+    "translation": "像素"
+  },
+  "_data_FX_MODE_BLURZ": {
+    "name": "Blurz",
+    "metadata": "Fade rate,Blur;!,Color mix;!;1f;m12=0,si=0",
+    "full": "Blurz@Fade rate,Blur;!,Color mix;!;1f;m12=0,si=0",
+    "translation": "模糊"
+  },
+  "_data_FX_MODE_DJLIGHT": {
+    "name": "DJ Light",
+    "metadata": "Speed;;;01f;m12=2,si=0",
+    "full": "DJ Light@Speed;;;01f;m12=2,si=0",
+    "translation": "DJ 灯光"
+  },
+  "_data_FX_MODE_FREQMAP": {
+    "name": "Freqmap",
+    "metadata": "Fade rate,Starting color;!,!;!;1f;m12=0,si=0",
+    "full": "Freqmap@Fade rate,Starting color;!,!;!;1f;m12=0,si=0",
+    "translation": "频率映射"
+  },
+  "_data_FX_MODE_FREQMATRIX": {
+    "name": "Freqmatrix",
+    "metadata": "Speed,Sound effect,Low bin,High bin,Sensitivity;;;01f;m12=3,si=0",
+    "full": "Freqmatrix@Speed,Sound effect,Low bin,High bin,Sensitivity;;;01f;m12=3,si=0",
+    "translation": "频率矩阵"
+  },
+  "_data_FX_MODE_FREQPIXELS": {
+    "name": "Freqpixels",
+    "metadata": "Fade rate,Starting color and # of pixels;!,!,;!;1f;m12=0,si=0",
+    "full": "Freqpixels@Fade rate,Starting color and # of pixels;!,!,;!;1f;m12=0,si=0",
+    "translation": "频率像素"
+  },
+  "_data_FX_MODE_FREQWAVE": {
+    "name": "Freqwave",
+    "metadata": "Speed,Sound effect,Low bin,High bin,Pre-amp;;;01f;m12=2,si=0",
+    "full": "Freqwave@Speed,Sound effect,Low bin,High bin,Pre-amp;;;01f;m12=2,si=0",
+    "translation": "频率波"
+  },
+  "_data_FX_MODE_NOISEMOVE": {
+    "name": "Noisemove",
+    "metadata": "Move speed,Fade rate;!,!;!;01f;m12=0,si=0",
+    "full": "Noisemove@Move speed,Fade rate;!,!;!;01f;m12=0,si=0",
+    "translation": "噪点移动"
+  },
+  "_data_FX_MODE_ROCKTAVES": {
+    "name": "Rocktaves",
+    "metadata": ";!,!;!;01f;m12=1,si=0",
+    "full": "Rocktaves@;!,!;!;01f;m12=1,si=0",
+    "translation": "摇滚八度"
+  },
+  "_data_FX_MODE_WATERFALL": {
+    "name": "Waterfall",
+    "metadata": "!,Adjust color,Select bin,Volume (min);!,!;!;01f;c2=0,m12=2,si=0",
+    "full": "Waterfall@!,Adjust color,Select bin,Volume (min);!,!;!;01f;c2=0,m12=2,si=0",
+    "translation": "瀑布"
+  },
+  "_data_FX_MODE_2DGEQ": {
+    "name": "GEQ",
+    "metadata": "Fade speed,Ripple decay,# of bands,,Bin,Color bars;!,,Peaks;!;2f;c1=255,c2=64,pal=11,si=0,c3=0",
+    "full": "GEQ@Fade speed,Ripple decay,# of bands,,Bin,Color bars;!,,Peaks;!;2f;c1=255,c2=64,pal=11,si=0,c3=0",
+    "translation": "图形均衡器"
+  },
+  "_data_FX_MODE_2DFUNKYPLANK": {
+    "name": "Funky Plank",
+    "metadata": "Scroll speed,,# of bands;;;2f;si=0",
+    "full": "Funky Plank@Scroll speed,,# of bands;;;2f;si=0",
+    "translation": "时髦木板"
+  },
+  "_data_FX_MODE_2DAKEMI": {
+    "name": "Akemi",
+    "metadata": "Color speed,Dance;Head palette,Arms & Legs,Eyes & Mouth;Face palette;2f;si=0",
+    "full": "Akemi@Color speed,Dance;Head palette,Arms & Legs,Eyes & Mouth;Face palette;2f;si=0",
+    "translation": "明美"
+  },
+  "_data_FX_MODE_2DDISTORTIONWAVES": {
+    "name": "Distortion Waves",
+    "metadata": "!,Scale,,,,Fill,Zoom,Alt;;!;2;pal=0",
+    "full": "Distortion Waves@!,Scale,,,,Fill,Zoom,Alt;;!;2;pal=0",
+    "translation": "扭曲波"
+  },
+  "_data_FX_MODE_2DSOAP": {
+    "name": "Soap",
+    "metadata": "!,Smoothness,Density;;!;2;pal=11",
+    "full": "Soap@!,Smoothness,Density;;!;2;pal=11",
+    "translation": "肥皂泡"
+  },
+  "_data_FX_MODE_2DOCTOPUS": {
+    "name": "Octopus",
+    "metadata": "!,,Offset X,Offset Y,Legs,fasttan;;!;2;",
+    "full": "Octopus@!,,Offset X,Offset Y,Legs,fasttan;;!;2;",
+    "translation": "章鱼"
+  },
+  "_data_FX_MODE_2DWAVINGCELL": {
+    "name": "Waving Cell",
+    "metadata": "!,Blur,Amplitude 1,Amplitude 2,Amplitude 3,,Flow;;!;2;ix=0",
+    "full": "Waving Cell@!,Blur,Amplitude 1,Amplitude 2,Amplitude 3,,Flow;;!;2;ix=0",
+    "translation": "波动细胞"
+  },
+  "_data_FX_MODE_PARTICLEVORTEX": {
+    "name": "PS Vortex",
+    "metadata": "Rotation Speed,Particle Speed,Arms,Flip,Nozzle,Smear,Direction,Random Flip;;!;2;pal=27,c1=200,c2=0,c3=0",
+    "full": "PS Vortex@Rotation Speed,Particle Speed,Arms,Flip,Nozzle,Smear,Direction,Random Flip;;!;2;pal=27,c1=200,c2=0,c3=0",
+    "translation": "粒子漩涡"
+  },
+  "_data_FX_MODE_PARTICLEFIREWORKS": {
+    "name": "PS Fireworks",
+    "metadata": "Launches,Explosion Size,Fuse,Blur,Gravity,Cylinder,Ground,Fast;;!;2;pal=11,ix=50,c1=40,c2=0,c3=12",
+    "full": "PS Fireworks@Launches,Explosion Size,Fuse,Blur,Gravity,Cylinder,Ground,Fast;;!;2;pal=11,ix=50,c1=40,c2=0,c3=12",
+    "translation": "粒子烟花"
+  },
+  "_data_FX_MODE_PARTICLEVOLCANO": {
+    "name": "PS Volcano",
+    "metadata": "Speed,Intensity,Move,Bounce,Spread,AgeColor,Walls,Collide;;!;2;pal=35,sx=100,ix=190,c1=0,c2=160,c3=6,o1=1",
+    "full": "PS Volcano@Speed,Intensity,Move,Bounce,Spread,AgeColor,Walls,Collide;;!;2;pal=35,sx=100,ix=190,c1=0,c2=160,c3=6,o1=1",
+    "translation": "粒子火山"
+  },
+  "_data_FX_MODE_PARTICLEFIRE": {
+    "name": "PS Fire",
+    "metadata": "Speed,Intensity,Flame Height,Wind,Spread,Smooth,Cylinder,Turbulence;;!;2;pal=35,sx=110,c1=110,c2=50,c3=31,o1=1",
+    "full": "PS Fire@Speed,Intensity,Flame Height,Wind,Spread,Smooth,Cylinder,Turbulence;;!;2;pal=35,sx=110,c1=110,c2=50,c3=31,o1=1",
+    "translation": "粒子火焰"
+  },
+  "_data_FX_MODE_PARTICLEPIT": {
+    "name": "PS Ballpit",
+    "metadata": "Speed,Intensity,Size,Hardness,Saturation,Cylinder,Walls,Ground;;!;2;pal=11,sx=100,ix=220,c1=70,c2=180,c3=31,o3=1",
+    "full": "PS Ballpit@Speed,Intensity,Size,Hardness,Saturation,Cylinder,Walls,Ground;;!;2;pal=11,sx=100,ix=220,c1=70,c2=180,c3=31,o3=1",
+    "translation": "粒子球池"
+  },
+  "_data_FX_MODE_PARTICLEWATERFALL": {
+    "name": "PS Waterfall",
+    "metadata": "Speed,Intensity,Variation,Collide,Position,Cylinder,Walls,Ground;;!;2;pal=9,sx=15,ix=200,c1=32,c2=160,o3=1",
+    "full": "PS Waterfall@Speed,Intensity,Variation,Collide,Position,Cylinder,Walls,Ground;;!;2;pal=9,sx=15,ix=200,c1=32,c2=160,o3=1",
+    "translation": "粒子瀑布"
+  },
+  "_data_FX_MODE_PARTICLEBOX": {
+    "name": "PS Box",
+    "metadata": "!,Particles,Tilt,Hardness,Size,Random,Washing Machine,Sloshing;;!;2;pal=53,ix=50,c3=1,o1=1",
+    "full": "PS Box@!,Particles,Tilt,Hardness,Size,Random,Washing Machine,Sloshing;;!;2;pal=53,ix=50,c3=1,o1=1",
+    "translation": "粒子盒子"
+  },
+  "_data_FX_MODE_PARTICLEPERLIN": {
+    "name": "PS Fuzzy Noise",
+    "metadata": "Speed,Particles,Bounce,Friction,Scale,Cylinder,Smear,Collide;;!;2;pal=64,sx=50,ix=200,c1=130,c2=30,c3=5",
+    "full": "PS Fuzzy Noise@Speed,Particles,Bounce,Friction,Scale,Cylinder,Smear,Collide;;!;2;pal=64,sx=50,ix=200,c1=130,c2=30,c3=5",
+    "translation": "粒子模糊噪点"
+  },
+  "_data_FX_MODE_PARTICLEIMPACT": {
+    "name": "PS Impact",
+    "metadata": "Launches,!,Force,Hardness,Blur,Cylinder,Walls,Collide;;!;2;pal=0,sx=32,ix=85,c1=70,c2=130,c3=0,o3=1",
+    "full": "PS Impact@Launches,!,Force,Hardness,Blur,Cylinder,Walls,Collide;;!;2;pal=0,sx=32,ix=85,c1=70,c2=130,c3=0,o3=1",
+    "translation": "粒子冲击"
+  },
+  "_data_FX_MODE_PARTICLEATTRACTOR": {
+    "name": "PS Attractor",
+    "metadata": "Mass,Particles,Size,Collide,Friction,AgeColor,Move,Swallow;;!;2;pal=9,sx=100,ix=82,c1=2,c2=0",
+    "full": "PS Attractor@Mass,Particles,Size,Collide,Friction,AgeColor,Move,Swallow;;!;2;pal=9,sx=100,ix=82,c1=2,c2=0",
+    "translation": "粒子吸引子"
+  },
+  "_data_FX_MODE_PARTICLESPRAY": {
+    "name": "PS Spray",
+    "metadata": "Speed,!,Left/Right,Up/Down,Angle,Gravity,Cylinder/Square,Collide;;!;2v;pal=0,sx=150,ix=150,c1=220,c2=30,c3=21",
+    "full": "PS Spray@Speed,!,Left/Right,Up/Down,Angle,Gravity,Cylinder/Square,Collide;;!;2v;pal=0,sx=150,ix=150,c1=220,c2=30,c3=21",
+    "translation": "粒子喷射"
+  },
+  "_data_FX_MODE_PARTICLEGEQ": {
+    "name": "PS GEQ 2D",
+    "metadata": "Speed,Intensity,Diverge,Bounce,Gravity,Cylinder,Walls,Floor;;!;2f;pal=0,sx=155,ix=200,c1=0",
+    "full": "PS GEQ 2D@Speed,Intensity,Diverge,Bounce,Gravity,Cylinder,Walls,Floor;;!;2f;pal=0,sx=155,ix=200,c1=0",
+    "translation": "粒子 2D 均衡器"
+  },
+  "_data_FX_MODE_PARTICLECIRCULARGEQ": {
+    "name": "PS GEQ Nova",
+    "metadata": "Speed,Intensity,Rotation Speed,Color Change,Nozzle,,Direction;;!;2f;pal=13,ix=180,c1=0,c2=0,c3=8",
+    "full": "PS GEQ Nova@Speed,Intensity,Rotation Speed,Color Change,Nozzle,,Direction;;!;2f;pal=13,ix=180,c1=0,c2=0,c3=8",
+    "translation": "粒子新星均衡器"
+  },
+  "_data_FX_MODE_PARTICLEGHOSTRIDER": {
+    "name": "PS Ghost Rider",
+    "metadata": "Speed,Spiral,Blur,Color Cycle,Spread,AgeColor,Walls;;!;2;pal=1,sx=70,ix=0,c1=220,c2=30,c3=21,o1=1",
+    "full": "PS Ghost Rider@Speed,Spiral,Blur,Color Cycle,Spread,AgeColor,Walls;;!;2;pal=1,sx=70,ix=0,c1=220,c2=30,c3=21,o1=1",
+    "translation": "粒子幽灵骑士"
+  },
+  "_data_FX_MODE_PARTICLEBLOBS": {
+    "name": "PS Blobs",
+    "metadata": "Speed,Blobs,Size,Life,Blur,Wobble,Collide,Pulsate;;!;2v;sx=30,ix=64,c1=200,c2=130,c3=0,o3=1",
+    "full": "PS Blobs@Speed,Blobs,Size,Life,Blur,Wobble,Collide,Pulsate;;!;2v;sx=30,ix=64,c1=200,c2=130,c3=0,o3=1",
+    "translation": "粒子液滴"
+  },
+  "_data_FX_MODE_PARTICLEGALAXY": {
+    "name": "PS Galaxy",
+    "metadata": "!,!,Size,,Color,,Starfield,Trace;;!;2;pal=59,sx=80,c1=1,c3=4",
+    "full": "PS Galaxy@!,!,Size,,Color,,Starfield,Trace;;!;2;pal=59,sx=80,c1=1,c3=4",
+    "translation": "粒子星系"
+  },
+  "_data_FX_MODE_PARTICLEDRIP": {
+    "name": "PS DripDrop",
+    "metadata": "Speed,!,Splash,Blur,Gravity,Rain,PushSplash,Smooth;,!;!;1;pal=0,sx=150,ix=25,c1=220,c2=30,c3=21",
+    "full": "PS DripDrop@Speed,!,Splash,Blur,Gravity,Rain,PushSplash,Smooth;,!;!;1;pal=0,sx=150,ix=25,c1=220,c2=30,c3=21",
+    "translation": "粒子滴落"
+  },
+  "_data_FX_MODE_PSPINBALL": {
+    "name": "PS Pinball",
+    "metadata": "Speed,!,Size,Blur,Gravity,Collide,Rolling,Position Color;,!;!;1;pal=0,ix=220,c2=0,c3=8,o1=1",
+    "full": "PS Pinball@Speed,!,Size,Blur,Gravity,Collide,Rolling,Position Color;,!;!;1;pal=0,ix=220,c2=0,c3=8,o1=1",
+    "translation": "粒子弹球"
+  },
+  "_data_FX_MODE_PARTICLEDANCINGSHADOWS": {
+    "name": "PS Dancing Shadows",
+    "metadata": "Speed,!,Blur,Color Cycle,,Smear,Position Color,Smooth;,!;!;1;sx=100,ix=180,c1=0,c2=0",
+    "full": "PS Dancing Shadows@Speed,!,Blur,Color Cycle,,Smear,Position Color,Smooth;,!;!;1;sx=100,ix=180,c1=0,c2=0",
+    "translation": "粒子舞动阴影"
+  },
+  "_data_FX_MODE_PS_FIREWORKS1D": {
+    "name": "PS Fireworks 1D",
+    "metadata": "Gravity,Explosion,Firing side,Blur,Color,Colorful,Trail,Smooth;,!;!;1;c2=30,o1=1",
+    "full": "PS Fireworks 1D@Gravity,Explosion,Firing side,Blur,Color,Colorful,Trail,Smooth;,!;!;1;c2=30,o1=1",
+    "translation": "粒子烟花 1D"
+  },
+  "_data_FX_MODE_PS_SPARKLER": {
+    "name": "PS Sparkler",
+    "metadata": "Move,!,Saturation,Blur,Sparklers,Slide,Bounce,Large;,!;!;1;pal=0,sx=255,c1=0,c2=0,c3=6",
+    "full": "PS Sparkler@Move,!,Saturation,Blur,Sparklers,Slide,Bounce,Large;,!;!;1;pal=0,sx=255,c1=0,c2=0,c3=6",
+    "translation": "粒子烟花棒"
+  },
+  "_data_FX_MODE_PS_HOURGLASS": {
+    "name": "PS Hourglass",
+    "metadata": "Interval,!,Color,Blur,Gravity,Colorflip,Start,Fast Reset;,!;!;1;pal=34,sx=5,ix=200,c1=140,c2=80,c3=4,o1=1,o2=1,o3=1",
+    "full": "PS Hourglass@Interval,!,Color,Blur,Gravity,Colorflip,Start,Fast Reset;,!;!;1;pal=34,sx=5,ix=200,c1=140,c2=80,c3=4,o1=1,o2=1,o3=1",
+    "translation": "粒子沙漏"
+  },
+  "_data_FX_MODE_PS_1DSPRAY": {
+    "name": "PS Spray 1D",
+    "metadata": "Speed(+/-),!,Position,Blur,Gravity(+/-),AgeColor,Bounce,Position Color;,!;!;1;sx=200,ix=220,c1=0,c2=0",
+    "full": "PS Spray 1D@Speed(+/-),!,Position,Blur,Gravity(+/-),AgeColor,Bounce,Position Color;,!;!;1;sx=200,ix=220,c1=0,c2=0",
+    "translation": "粒子喷射 1D"
+  },
+  "_data_FX_MODE_PS_BALANCE": {
+    "name": "PS 1D Balance",
+    "metadata": "!,!,Hardness,Blur,Tilt,Position Color,Wrap,Random;,!;!;1;pal=18,c2=0,c3=4,o1=1",
+    "full": "PS 1D Balance@!,!,Hardness,Blur,Tilt,Position Color,Wrap,Random;,!;!;1;pal=18,c2=0,c3=4,o1=1",
+    "translation": "粒子 1D 平衡"
+  },
+  "_data_FX_MODE_PS_CHASE": {
+    "name": "PS Chase",
+    "metadata": "!,Density,Size,Hue,Blur,Playful,,Position Color;,!;!;1;pal=11,sx=50,c2=5,c3=0",
+    "full": "PS Chase@!,Density,Size,Hue,Blur,Playful,,Position Color;,!;!;1;pal=11,sx=50,c2=5,c3=0",
+    "translation": "粒子追逐"
+  },
+  "_data_FX_MODE_PS_STARBURST": {
+    "name": "PS Starburst",
+    "metadata": "Chance,Fragments,Size,Blur,Cooling,Gravity,Colorful,Push;,!;!;1;pal=52,sx=150,ix=150,c1=120,c2=0,c3=21",
+    "full": "PS Starburst@Chance,Fragments,Size,Blur,Cooling,Gravity,Colorful,Push;,!;!;1;pal=52,sx=150,ix=150,c1=120,c2=0,c3=21",
+    "translation": "粒子星爆"
+  },
+  "_data_FX_MODE_PS_1D_GEQ": {
+    "name": "PS GEQ 1D",
+    "metadata": "Speed,!,Size,Blur,,,,;,!;!;1f;pal=0,sx=50,ix=200,c1=0,c2=0,c3=0,o1=1,o2=1",
+    "full": "PS GEQ 1D@Speed,!,Size,Blur,,,,;,!;!;1f;pal=0,sx=50,ix=200,c1=0,c2=0,c3=0,o1=1,o2=1",
+    "translation": "粒子 1D 均衡器"
+  },
+  "_data_FX_MODE_PS_FIRE1D": {
+    "name": "PS Fire 1D",
+    "metadata": "!,!,Cooling,Blur;,!;!;1;pal=35,sx=100,ix=50,c1=80,c2=100,c3=28,o1=1,o2=1",
+    "full": "PS Fire 1D@!,!,Cooling,Blur;,!;!;1;pal=35,sx=100,ix=50,c1=80,c2=100,c3=28,o1=1,o2=1",
+    "translation": "粒子火焰 1D"
+  },
+  "_data_FX_MODE_PS_SONICSTREAM": {
+    "name": "PS Sonic Stream",
+    "metadata": "!,!,Color,Blur,Bin,Mod,Filter,Push;,!;!;1f;c3=0,o2=1",
+    "full": "PS Sonic Stream@!,!,Color,Blur,Bin,Mod,Filter,Push;,!;!;1f;c3=0,o2=1",
+    "translation": "粒子音速流"
+  },
+  "_data_FX_MODE_PS_SONICBOOM": {
+    "name": "PS Sonic Boom",
+    "metadata": "!,!,Color,Position,Bin,Mod,Filter,Blur;,!;!;1f;c2=63,c3=0,o2=1",
+    "full": "PS Sonic Boom@!,!,Color,Position,Bin,Mod,Filter,Blur;,!;!;1f;c2=63,c3=0,o2=1",
+    "translation": "粒子音爆"
+  },
+  "_data_FX_MODE_PS_SPRINGY": {
+    "name": "PS Springy",
+    "metadata": "Stiffness,Damping,Density,Hue,Mode,Smear,XL,AR;,!;!;1f;pal=54,c2=0,c3=23",
+    "full": "PS Springy@Stiffness,Damping,Density,Hue,Mode,Smear,XL,AR;,!;!;1f;pal=54,c2=0,c3=23",
+    "translation": "粒子弹簧"
+  },
+  "_data_FX_MODE_SLOW_TRANSITION": {
+    "name": "Slow Transition",
+    "metadata": "Time (min),,,,,,Sweep;!;!;1;pal=2,sx=0,ix=0",
+    "full": "Slow Transition@Time (min),,,,,,Sweep;!;!;1;pal=2,sx=0,ix=0",
+    "translation": "慢速过渡"
+  }
 }
